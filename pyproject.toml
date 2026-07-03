@@ -8,6 +8,7 @@ dependencies = [
     "jupyter>=1.1.1",
     "matplotlib>=3.11.0",
     "networkx>=3.6.1",
+    "openai>=2.44.0",
     "probabilit>=0.4.2",
     "pyagrum>=2.3.2",
     "python-dotenv>=1.2.2",
