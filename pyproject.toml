@@ -10,6 +10,7 @@ dependencies = [
     "networkx>=3.6.1",
     "probabilit>=0.4.2",
     "pyagrum>=2.3.2",
+    "python-dotenv>=1.2.2",
     "seaborn>=0.13.2",
     "sympy>=1.14.0",
 ]
