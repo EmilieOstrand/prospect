@@ -1,0 +1,20 @@
+.env
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+validation/
+outputs/*.json
+outputs/*.csv
+outputs/*.png
+
+# Keep the large official archive out of Git, but allow small, public prompt
+# context exports to be versioned for reproducibility.
+external_data/*
+!external_data/README.md
+!external_data/llm_context/
+external_data/llm_context/*
+!external_data/llm_context/README.md
+!external_data/llm_context/*.md
+!external_data/llm_context/*.txt
+!external_data/llm_context/*.csv
+!external_data/llm_context/*.json

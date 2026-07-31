@@ -1,0 +1,2835 @@
+European Journal of Operational Research 329 (2026) 355–377 
+Contents lists available at ScienceDirect
+European Journal of Operational Research
+journal homepage: www.elsevier.com/locate/eor 
+Invited Review in Celebration of the 50th Anniversary of EURO
+Fifty years of decision analysis in operational research: A review
+Emanuele Borgonovoa
+,∗,1, Victor Richmond R. Joseb
+Ross Shachterc
+,1, Johannes Ulrich Siebertd
+,1, Morgan Knowltonc,1, 
+,1, Canan Ulub
+a Department of Decision Science, Bocconi University, Milan, Italy
+b McDonough School of Business, Georgetown University, Washington DC, USA
+c Department of Management Science and Engineering, Stanford University, Stanford, CA, USA
+d Department for Business and Management, Management Center Innsbruck, Tyrol, Austria
+,1
+A R T I C L E  I N F O
+Keywords:
+Analytics
+Value-focused thinking
+Graphical models
+Belief networks
+Influence diagrams
+Elicitation
+Sensitivity analysis
+Value of information
+A B S T R A C T
+We review the development of research in Decision Analysis (DA) over the past fifty years. After presenting 
+the axiomatic foundations and discussing the DA process, we start with value-focused thinking as a problem 
+structuring method. We then analyze the model building phase, with a focus on graphical models for decision
+making under uncertainty: belief networks, decision trees, and influence diagrams. Next, we analyze how 
+DA research has dealt with uncertainty focusing on the areas of elicitation, aggregation, and evaluation. We 
+then discuss sensitivity analysis, describing local and global techniques, from one-way sensitivity analysis to 
+the value of information. Finally, we review the literature on information acquisition and discuss the role of 
+information value in this context.
+1. Introduction
+An efficient decision-making process is essential for individuals, 
+corporations, and institutions. Over the years, the discipline of Decision 
+Analysis (DA) has developed a set of qualitative and quantitative tools 
+for analyzing decisions. As a structured approach to making complex 
+decisions, DA shares common traits with operational (or operations) 
+research (OR), which is defined as a scientific approach to the solution of 
+problems in the management of complex systems2 or the scientific process 
+of transforming data into insights to making better decisions.3 We aim to 
+provide a summary of the main advances in DA over the past fifty years, 
+without claiming exhaustiveness. In fact, the intersections between OR 
+and DA go beyond the capacity of this manuscript: the subjects of 
+portfolio optimization, behavioral decision-making, and multicriteria 
+decision making are not included in this work, and we refer the reader 
+to the papers of Salo, Doumpos, Liesiö, and Zopounidis (2024), Smith 
+and Dyer (2021), and Greco, Słowiński, and Wallenius (2024), for 
+overviews of the field. We also refer the reader to Insua, Ruggeri, Soyer, 
+and Wilson (2020) for an analysis of the overlap between Bayesian DA 
+and Reliability Theory.
+We first review the axiomatic foundations of DA and discuss the 
+DA process (or DA cycle) (Clemen, 1997). We follow the steps of the 
+∗ Corresponding author.
+cycle and begin with reviewing methods for the problem formulation 
+stage. We then review the main graphical models used in DA, present 
+methods to deal with uncertainty with focus on elicitation, aggregation, 
+and evaluation. We then move to sensitivity analysis, starting from 
+local methods and ending with the value of information. This topic is 
+a bridge to the analysis of information acquisition. For each topic, we 
+also discuss the relationship and connections with other OR methods.
+In our exposition, we will use the conventional DA distinction 
+between decision analysts, decision-makers, and stakeholders. We con
+sider the simplifying assumption in DA, where the ‘‘decision-maker’’ 
+refers to the person or organization with the power/responsibility to 
+make the decision. The decision-maker is often the entity who has to 
+implement the selected strategy. A decision analyst may be another 
+person/entity who helps the decision-maker throughout the process, or 
+on a specific matter or technical aspect. These two roles may be held 
+by the same person/entity. Stakeholders are subjects/entities affected 
+by the decision but who do not have direct decision-making power in 
+the matter at hand. Also, throughout the work, we use a stylized hy
+pothetical example regarding decision-making on the future of nuclear 
+expansion in a European country. The example serves the sole purpose 
+of illustrating various facets of the DA process and of constructing a 
+E-mail addresses: emanuele.borgonovo@unibocconi.it (E. Borgonovo), vrj2@georgetown.edu (V.R.R. Jose), morgank2@stanford.edu (M. Knowlton), 
+shachter@stanford.edu (R. Shachter), johannes.siebert@mci.edu (J.U. Siebert), cu50@georgetown.edu (C. Ulu).
+1 All authors contributed equally to the manuscript.
+2 https://www.euro-online.org/web/pages/301/or-and-euro
+3 https://www.informs.org/Explore/Operations-Research-Analytics
+https://doi.org/10.1016/j.ejor.2025.05.023
+Received 26 March 2024; Accepted 14 May 2025
+Available online 23 May 2025 
+0377-2217/© 2025 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+corresponding toy model that accompanies the more quantitative parts 
+of the work. We refer readers to excellent examples of in-depth DA 
+applications related to energy policy making in Ezbakhe and Pérez
+Foguet (2021), Hämäläinen (1990, 1991, 1992), Horschig and Thrän 
+(2017).
+2. The DA foundations and cycle: a cursory review
+DA traces its origins even before the 50-year horizon of our retro
+spective. Howard (1966) defines DA as applied decision theory, empha
+sizing the connection with the more general study of decision-making 
+under risk and uncertainty. These studies started with the work of 
+scientists such as Pascal, Bernoulli, and Laplace in the 17th, 18th and 
+19th centuries (Kreps, 1988). In the early 20th century, Ramsey (1931) 
+and de Finetti (1937)  pioneered and developed the notion of a subjec
+tive or personal view of probability that has become a central concept 
+in DA and its applications. von Neumann and Morgenstern (1944) 
+proved the existence of Bernoulli’s utility function under three axioms 
+of rationality with given probabilities (see also Huang and Litzenberger 
+(1988)). Savage then merges von Neumann–Morgenstern’s construction 
+with de Finetti’s subjective view of probability (Abdellaoui & Wakker, 
+2020; Fishburn, 1968; Karni, 2008). Savage’s subjective utility repre
+sentation is then at the basis of DA as conceived in the works of Howard 
+(1966, 1968), Pratt, Raiffa, and Schlaifer (1995), Raiffa (1968), Raiffa 
+and Schlaifer (1961). The three main elements of the theory are (i) a 
+state space 𝛺, whose generic element 𝜔𝑖
+ represents a possible state of 
+the world, (ii) a set of consequences 𝖢 = {𝑐1,𝑐2,…,𝑐𝐶}, and (iii) a set of 
+acts 𝖠 = {𝑎1,𝑎2,…,𝑎𝐴}, whose elements are the available alternatives 
+and are measurable functions that map states of the world to conse
+quences. To prove the existence of both a subjective probability over 
+states and a utility function over consequences, Savage’s mathematical 
+derivation rests on seven axioms. Savage’s first axiom postulates that 
+the decision-maker’s preferences define a transitive and complete rela
+tion on the set of acts. The second axiom is the sure-thing principle. Let 
+E be an event and let ∼E its complement. If the decision-maker chooses 
+a given act regardless if event E happens or not, then they should 
+choose this act even without knowledge about E. The principle has been 
+further examined and critiqued in subsequent investigations (Pearl, 
+2016). The third and fourth axioms state, respectively, that knowledge 
+of an event cannot change the preference among consequences and 
+that, established a preference over consequences, the subjective belief 
+in the likelihood of an event does not depend on the exact payoffs. The 
+fifth axiom requires that the decision-maker does not equally prefer 
+all consequences. As Savage observes, the first five axioms allow the 
+construction of qualitative probabilities (i.e., expressions of the type ‘‘E′
+is less likely than E’’), but they do not suffice for a unique quantitative 
+probability assignment. For this, Savage requires two additional axioms 
+regarding the continuity of preferences and some form of monotonicity. 
+Given these axioms, Savage proves that there exists a unique utility 
+function over consequences and subjective probability measure P on 
+(𝛺,(𝛺)) such that act 𝑎𝑖
+ is preferred to 𝑎𝑗
+ if and only if the expected 
+utility of act 𝑎𝑖
+ is greater than the expected utility of act 𝑎𝑗, where the 
+expected utility of an act is defined as 
+�
+�
+∑
+𝐸𝑈𝑖 =
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑖(𝑐𝑘),
+(1)
+where 𝑝𝑖(𝑐𝑘) is the probability of consequence 𝑐𝑘
+ once act 𝑎𝑖
+ is chosen.
+The representation in Eq.  (1) has become fundamental in several 
+disciplines. In financial decision-making, the well-known Markowitz’s 
+mean–variance portfolio selection model can be reformulated in terms 
+of maximizing a quadratic utility function, leading to the well-known 
+variance/return trade-off (Huang & Litzenberger, 1988, Chapter 3, p. 
+59). Markowitz’s portfolio optimization has been widely studied in OR 
+— see the dedicated 60-year anniversary special issue of Zopounidis, 
+Doumpos, and Fabozzi (2014). In operational risk assessment, Bor
+gonovo, Cappelli, Maccheroni, and Marinacci (2018) show that it is 
+possible to map the three frameworks of Kaplan and Garrick’s (1981) 
+into the von Neuman–Morgensten, the Savage, and the Klibanoff, Mari
+nacci, and Mukerji (2005) smooth-ambiguity theory frameworks un
+der the conditions of given, subjective, and ambiguous probabilities, 
+respectively.
+The work of von Neumann and Morgenstern (1944) is foundational 
+for utility theory and is a natural bridge between DA and Game Theory,
+the study of the ways in which interacting choices of economic agents 
+produce outcomes with respect to the preferences (or utilities) of those 
+agents (Ross, 2024, p. 1). OR researchers draw from Game Theory 
+to support the solution of OR problems in which agents compete 
+under limited resources. Anderson, Chen, and Shao (2022), Crönert and 
+Minner (2024), Papier and Thonemann (2021) are examples of a vast 
+literature that address supply chain management and production and 
+operations management problems through game-theoretical settings. 
+Game Theory provides the theoretical basis of multi-agent models al
+lowing OR researchers to simulate complex situations including aspects 
+such as negotiations (Espinasse, Picolet, & Chouraqui, 1997), alterna
+tive organizational scales, multiple decision-makers (Ball, Deshmukh, 
+& Kapadia, 2015; Wernz & Deshmukh, 2010).
+To turn Savage’s framework into a systematic approach that helps 
+decision-makers, Howard (1968) envisions a three-phase process. In 
+the first, called deterministic, the decision analyst builds a model that 
+identifies the main elements of the decision problem. The decision 
+analyst identifies the variables under or outside the decision-maker’s 
+control. These variables refer to alternatives and states, respectively. 
+The deterministic model will be implemented in the form of a computer 
+program (Howard, 1968, p. 251). The probabilistic phase involves 
+the assignment of probabilities and utilities. The informational phase 
+concludes the process providing the decision-maker with insights on the 
+most important variables and the value of acquiring new information.
+Many investigators have revisited the DA cycle. In our discussion, 
+we follow the version of Clemen (1997) (see Fig.  1).
+The first step is the formulation of the decision problem. This 
+mostly qualitative step involves identifying the decision situation, the 
+(possible) multiple objectives and competing viewpoints, the relevant 
+uncertainties, the scenarios, and the consequences. Problem-structuring 
+methods such as value-focused thinking (Section 3) provide a basis 
+for creating a decision-support model. Clemen (1997, Figure 1.1. in) 
+further dissect the model into the model of the problem structure (typ
+ically an Event Tree, Bayesian Networks, Decision Tree, or Influence 
+Diagram — see Section 4), the model of uncertainties (Section 5) and 
+the model of preferences. Following the principles of Decision Theory, 
+preferences are modeled by assessing the decision-maker’s utilities over 
+consequences. However, as (Howard, 1968, p. 213) states, the problem 
+of preference is complicated. In several situations, decision-makers have 
+multiple, conflicting objectives, involving multiple attributes and trade
+offs. As mentioned in the introduction, an analysis of multicriteria 
+decision-making is outside this review’s scope. We refer to Greco et al. 
+(2024) for a recent and thorough coverage of the last 50 years in such 
+subject. After the creation of the model, the next step is sensitivity 
+analysis (Section 6). Through sensitivity analysis, the decision analyst 
+assesses the stability of the results and gains insights into the most 
+important factors affecting the decision. As Clemen (1997) underlines, 
+any of the phases (including the problem formulation itself) can be 
+subject to a sensitivity analysis, whose goal is a critical review of the 
+modeling phases. The process is iterative, with continuous refinements 
+until all the essential elements of the decision situation are captured. 
+Each iteration is, ideally, shared between the analyst and the decision
+maker so that at the end of the process an informed decision regarding 
+the best course of action can be made. In the next section, we start our 
+investigation of the DA cycle, starting with the first two steps.
+356 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 1. The DA process as per Clemen (1997).
+3. Value-focused thinking as a problem structuring method
+This section focuses on the first two steps of the DA process (Fig. 
+1): (1) identifying the decision situation and identifying and struc
+turing objectives, and (2) identifying alternatives. There is a broad 
+range of problem structuring methods supporting these tasks. We re
+fer to Smith and Shaw (2019) and to White (2025) for broad re
+views, and provide a concise overview in the electronic appendix. 
+We present here Value-focused Thinking (VFT) (Keeney, 1992). This 
+problem structuring method has evolved from DA (Keisler, Turcotte, 
+Drew, & Johnson, 2014), and occupies a nuanced intersection between 
+traditional and soft OR methods, combining qualitative data collection 
+with quantitative analytical techniques (Mingers, 2011). 
+3.1. Foundations and core ideas of value-focused thinking
+VFT is outlined by Keeney (1992) as well as in various research 
+papers (Bond, Carlson, & Keeney, 2008; Keeney, 1996, 1999, 2012; 
+Siebert, 2016; Siebert & Keeney, 2015). Keeney (1996) distinguishes 
+between decision situations where decision-makers focus on alterna
+tives and those where they focus on values. He notes that the former 
+approach which is more common in traditional OR practice, often 
+lead decision-makers toward operationally practical and efficient so
+lutions. However, these solutions may not always align with their 
+desired objectives. In contrast, the latter approach strongly emphasizes 
+identifying the values of decision-makers. This focus on values is a 
+defining characteristic of VFT, setting it apart from other OR methods 
+and distinguishes it within the realm of problem structuring methods 
+and soft OR methods.
+Values represent the ultimate outcomes decision-makers aim to 
+achieve through decision-making, reflecting their priorities, aspira
+tions, preferences, and more. While some values are universally ap
+plicable, others are specific to particular decisions. Expressing values 
+as objectives can enhance clarity, making them more easily compre
+hensible. VFT provides examples and guidance to enhance decision
+making by generating improved alternatives, identifying more appeal
+ing decision opportunities, and aligning these decisions with one’s core 
+values (Keeney, 1996).
+Decision-makers often possess a general sense of their fundamental 
+values, yet they often lack clarity about how their decisions directly and 
+indirectly align with these values.  Keeney suggests that thinking about 
+values should guide the decision making process, as they play a critical 
+role in uncovering hidden objectives, creating alternatives, identify
+ing decision opportunities, guiding strategic thinking, interconnecting 
+decisions, guiding informations collection, facilitating involvement in 
+multi-stakeholder decisions, improving communication, and evaluating 
+alternatives  (Keeney, 1992).
+3.2. Core steps of value-focused thinking
+We provide a concise overview of methods and empirical research 
+results related to the three core steps of VFT in the phase of problem 
+structuring: Framing the decision situation, identifying and structuring 
+objectives, and identifying alternatives. We illustrate the VFT approach 
+with the following running example concerning the decision-making 
+process for a decision actually occurred in the past. As mentioned in 
+the introduction, our example has the purpose of evidencing the steps 
+of the decision analysis process and does not want to be an in depth 
+analysis of this case study.
+Example 1.  The Fukushima nuclear accident prompted countries 
+worldwide to reconsider their energy policies. The emotional impact of 
+the event led decision-makers to adopt policies that excluded nuclear 
+power in favor of alternative energy sources. A notable example is Ger
+many, where the phase-out of nuclear power was deemed unavoidable, 
+encapsulated by the phrase ‘‘es ist alternativlos’’ (English: ‘‘there is no 
+alternative’’). This decision could be justified by the singular objective 
+of safeguarding Germany and its residents from nuclear contamination. 
+At the time, this ‘‘one-objective-one-alternative’’ approach appeared 
+inevitable. However, subsequent political developments and technolog
+ical advancements have led Germany and Europe to revisit their stance 
+on nuclear energy. This shift highlights the importance of applying a 
+systematic DA process to navigate such complex decisions. In this pa
+per, we use a realistic, albeit hypothetical setting to illustrate potential 
+implications of using VFT in the first phase of the DA cycle. We are 
+aware that we cannot depict the complex reality, especially not the 
+multi-layered political decision-making process with various players. 
+For this reason, we refer to a DM in the following for simplicity’s sake. 
+We start from the step of framing the decision analysis problem.
+Framing the Decision Situation
+Accurately framing a decision problem is the first step to ensure 
+a successful DA process (Keeney, 2020). This step aims to prevent 
+decision-makers from tackling decision problems that require solving, 
+rather than proactively identifying and controlling decision opportu
+nities (Siebert & Keeney, 2020). To achieve this, the scope of the 
+decision must be carefully determined. Considering various narrowly 
+and broadly formulated decision statements is a simple yet very pow
+erful tool to help decision-makers identify the decision situation they 
+actually want to address (Keeney, 2020). Keeney (2020) recommends 
+summarizing this step with the word decide, typically followed by
+which, what, when, or how. For instance, when someone’s car breaks 
+down  beyond repair, they often arrive at an obvious decision state
+ment, such as ‘‘decide what car to buy’’. A narrower decision statement 
+might be ‘‘decide what used car to buy’’, while a broader perspective 
+could lead to a decision statement like ‘‘decide what means of trans
+portation to use’’. (Siebert, 2023). Let us now explore this further by 
+continuing with our example.
+357 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 2. An example of an objectives hierarchy for Germany’s nuclear power decision problem. The arrows represent relationships between objectives.
+Example 2 (Example  1 Continued). The decision statement was ‘‘decide 
+when Germany should phase out nuclear energy’’. The decision that 
+Germany would phase out nuclear energy was thus already anticipated. 
+This corresponds to a very narrow formulation of the decision situation. 
+A broader and potentially more beneficial formulation could be ‘‘decide 
+what long-term energy mix Germany should adopt’’. Such a decision 
+statement would open the door to a broader range of, and likely 
+superior, alternatives compared to the narrower version with actually 
+only one alternative.
+Identifying Objectives
+A comprehensive, rigorous and well-founded identification of all 
+relevant objectives provides usually the basis for a successful decision 
+analysis. However, most individuals and organizations often overlook 
+the efforts needed to define the relevant objectives. Nevertheless, re
+search reveals that even when decision-makers invest time and effort, 
+they typically identify only half of the relevant objectives and often 
+overlook essential ones (Bond et al., 2008; Bond, Carlson, & Keeney, 
+2010).
+Several textbooks provide guidance on the process of identifying 
+objectives (Gregory et al., 2012; Keeney, 1992). Decision analysts 
+typically identify relevant subjective values through (semi-structured) 
+interviews with decision-makers. Sometimes, an individual decision
+maker may also engage in unguided self-interrogation (Siebert & von 
+Winterfeldt, 2020). Parnell, Conley, Jackson, Lehmkuhl, and Andrew 
+(1998) refer to the formulation of objectives based on stakeholder
+approved documents as the ‘‘gold-standard’’ approach to developing 
+multiple objectives models.  When identifying values, it is important 
+to consider the context in order to minimize the influence of possible 
+biases (Montibeller & von Winterfeldt, 2015).
+Recent research has documented several strategies for creating a 
+comprehensive set list of objectives, whether for individual decision
+makers (Bond et al., 2010) or groups (Aubert, McConville, Schmid, & 
+Lienert, 2022; Haag, Zürcher, & Lienert, 2019; Keeney, 2012). Haag 
+et al. (2019) analyzed how a large number of individuals can be 
+supported to generate objectives without a moderator. Aubert et al. 
+(2022) used gamification to identify objectives in decision situations 
+involving multiple stakeholders. 
+Example 3 (Example  1 Continued). The stated reason for the significant 
+policy shift was the objective to protect Germany and its residents 
+from nuclear contamination. A comprehensive analysis of the decision 
+problem could have also identified other relevant objectives, such as 
+minimize carbon dioxide emissions, costs, dependency on gas from 
+authoritarian countries, economic damage, and gas consumption, as 
+well as maximize Germany’s competitiveness and quality of life and 
+health for its residents, Germany’s reputation, security of supply, and 
+own gas production.
+Structuring Objectives
+The broad search for objectives helps to ensure that no relevant 
+objectives are overlooked. The next step is to structure these objec
+tives in an objective hierarchy to determine the objectives used to 
+evaluate the alternatives. Identifying objectives and structuring them 
+hierarchically is an iterative process which is considered the most chal
+lenging and time-consuming step (Marttunen, Haag, Belton, Mustajoki, 
+& Lienert, 2019; von Winterfeldt, 1980). The structure and size of the 
+hierarchy can significantly influence the outcomes of later assessment 
+phases (Adelman, Sticha, & Donnell, 1986). 
+Decision analysts distinguish between fundamental and means ob
+jectives. Fundamental objectives encompass the desired outcomes that 
+decision-makers value within a specific decision context and are used 
+for evaluating alternatives (Keeney, 1994). In contrast, means objec
+tives are pursued for their impact on attaining more fundamental 
+objectives, providing tactical guidance for specific actions (Siebert & 
+von Winterfeldt, 2020). A simple method to differentiate between 
+instrumental and functional objectives is to ask ‘‘Why is an objective 
+important?’’ If the decision-maker’s answer is ‘‘Because it helps to 
+achieve another objective,’’ it is a means objective. If the decision
+maker‘s answer is ‘‘Because it is,’’ it is a fundamental objective. Whether 
+an objective is fundamental or means depends on the decision-making 
+context (Keeney, 1992).  Keeney (1988) characterized this process 
+as primarily an art rather than a science, i.e. in many cases, there 
+is not exactly one correct interpretation of a value. It is therefore 
+recommended that decision analysts clarify the interpretation of the 
+values in an interactive process with the decision-maker.
+The distinction between fundamental and means objectives is rel
+evant in the practical application of  multi-attribute value theory 
+(MAVT) and multi-attribute utility theory (MAUT). Additive value 
+models are typically preferred over non-additive models due to their 
+simplicity in both construction and utilization. This is also reflected in 
+the practical utilization. All 42 VFT applications reviewed by Parnell 
+et al. (2013) that employ a value or utility model use an additive 
+model. The suitability of employing an additive value model depends, 
+however, on the choice of objectives used within the model. When an 
+appropriate set of fundamental objectives is used, a strong argument 
+can be made in favor of employing an additive value model (Keeney & 
+von Winterfeldt, 2007).
+Example 4 (Example  1 Continued). In actual practice, the objectives 
+hierarchy would be more complex and differentiated. Fig.  2 shows 
+an example of a possible simplified objective structure for Germany’s 
+358 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+nuclear power decision problem. In the top layer, there are four funda
+mental objectives: ‘‘maximize Germany’s competitiveness’’, maximize 
+quality of life’’, and ‘‘maximize health for its residents’’ as well as 
+‘‘minimize dependency on gas from authoritarian countries’’. In our 
+figure, we aim to illustrate examples of plausible means-ends relation
+ships. Why are the objectives of ‘‘minimizing nuclear contamination in 
+Germany’’ and ‘‘minimizing carbon dioxide emissions’’ important? The 
+answer given in our example is ‘‘Because they contribute to achieving 
+the fundamental objective of ‘maximizing the health of Germany’s resi
+dents.’’’ The means-end chain suggests that a means objective was used 
+in the one-objective-one-alternative approach and that the fundamental 
+objectives could therefore only be achieved indirectly.
+Identifying Alternatives
+While it is possible to make decisions without considering objec
+tives and uncertainties, it is impossible without considering available 
+alternatives (Keeney, 1992). Paradoxically, the most analytical effort 
+is often dedicated to evaluating existing alternatives rather than ex
+panding the alternative space. Surprisingly, the literature on identifying 
+viable alternatives is limited, with many decision problems assuming 
+a predetermined set. In practice, however, the identification of viable 
+alternatives is a necessary initial step (Ferretti, Pluchinotta, & Tsoukiàs, 
+2019; Gregory & Keeney, 1994).  Siebert and Keeney (2015) have ana
+lyzed the ability of individuals to identify alternatives empirically. The 
+data suggests that many individuals are unaware of a comprehensive 
+set of relevant alternatives in a decision situation. On average, they 
+identified about seven alternatives without any help and recognized, 
+with the help of a master list of alternatives, an additional eleven 
+alternatives. More than half of the participants did not identify the 
+alternative without help, which they ranked best.
+There are two main approaches to identifying alternatives: decom
+position and using objectives as prompts. Decomposition approaches, 
+such as Zwicky (1967)’s morphological box and Howard (1988)’s strat
+egy table, king down existing alternatives into components and mixing 
+and matching their elements (Tani & Parnell, 2013). Using objectives as 
+prompts is integral to the VFT approach (Keeney, 1992). This method
+ology utilizes values and associated objectives as systematic prompts 
+for developing new and better alternatives. This strategic approach 
+substantially enhances both the quantity and quality of the alterna
+tives (Butler & Scherer, 1997; Gettys, Pliske, Manning, & Casey, 1987; 
+Selart & Johansen, 2011; Siebert, 2016; Siebert & Keeney, 2015).
+Example 5 (Example  1 Continued). Although the situation was framed 
+as ‘‘there is no other alternative’’, there was still the do-nothing option. 
+In addition, Germany could have used its objectives to expand the set of 
+alternatives. In this way, the decision-maker could have identified other 
+alternatives, such as purchasing gas from different countries (e.g., from 
+the US, Norway, Qatar, or Saudi Arabia), owning gas production, 
+reducing gas consumption, expanding renewable energy, extending the 
+lifetime of nuclear power plants, or even building safer power plants. 
+The alternatives mentioned above were only intensively discussed later 
+in 2022/23. Using VFT in 2011, the decision-maker could undoubtedly 
+have identified these alternatives and potentially selected alternative(s) 
+that would have been more beneficial than the decision to phase out 
+nuclear energy. The decision-maker acted reactively concerning its 
+energy policy both ten years ago and today, thinking of a short-term 
+solution. Instead, they could have proactively approached the decision 
+situation and considered it an opportunity to position Germany’s in 
+the long term. This highly simplified example should illustrate the 
+effect of different decision statements and the resulting objectives and 
+alternatives. Following (Howard, 1988), we want to emphasize that the 
+effectiveness of VFT should not be measured by the better decision 
+outcome but rather by the fact that a conscientious value-focused 
+approach leads to comparatively high decision quality, in particular 
+in Howard’s first three elements of decision quality (decision framing, 
+creativity — significant different alternatives, clear values) (Howard, 
+1988). In our view, the recommendation in this example in 2011 to 
+define the decision situation more broadly with the help of VFT would 
+also have made sense if the chosen alternative had ultimately proved 
+to be suboptimal over time due to unanticipated events.
+3.3. Distribution and applications of value-focused thinking
+VFT has found applications across diverse research areas. Parnell 
+et al. (2013) identified and reviewed 58 VFT applications published be
+tween 1992 and 2010. The majority of applications were in the defense 
+(46%), environment/energy (19%), and government (17%) problem 
+domains, followed by corporate (9%), intelligence (7%) and public ser
+vice (2%) domains. Corresponding to the problem domains, decision
+makers were predominantly government/national (44%) and military 
+(38%) leaders, followed by corporate (8%), university (8%), and non
+profit (2%) leaders. To assess the significance of decision problems ad
+dressed with VFT, Parnell et al. (2013) considered their associated mon
+etary values, identifying a notable prevalence of applications involving 
+decisions with a monetary value exceeding $1 billion. Since 2010, there 
+has been a significant expansion in the range of VFT applications, 
+with high-stakes decision problems continuing to play a major role. 
+Besides the defense (de Souza et al., 2022; Small et al., 2017), govern
+ment (Parreiras et al., 2019; Tshering & Gao, 2020), environment (Haag 
+et al., 2019; Karjalainen, Marttunen, Sarkki, & Rytkönen, 2013; Martin 
+et al., 2023; Marttunen et al., 2019; Priori, Alencar, & de Almeida, 
+2018) and energy domains (Bernardo, Gaspar, & Henggeler Antunes, 
+2018; Haydt, Leal, & Dias, 2013; Höfer, von Nitzsch, & Madlener, 
+2020; Hudgens, Hartner, Adams, & Regnier, 2019; Simon, Regnier, & 
+Whitney, 2014), VFT has also been applied in homeland security (Dil
+lon, Lester, John, & Tinsley, 2012; Keeney & von Winterfeldt, 2011; 
+Siebert & von Winterfeldt, 2020; Siebert, von Winterfeldt, & John, 
+2016), and disaster management domains (Brandão Cavalcanti, Berg
+sten Mendes, & Tsugunobu Yoshida Yoshizaki, 2017; Keeney, 2012; 
+McDonald & Prins, 2019; Nachtmann & Pohl, 2013). There have also 
+been numerous applications in industry (Alencar, Priori, & Alencar, 
+2017; Chew Hernández, Viveros-Rosas, & Velazquez-Romero, 2020; 
+Merrick & Grabowski, 2014; Methling et al., 2022), information tech
+nology (Dhillon, Carter, & Abed, 2016; Donalds & Barclay, 2022; 
+Lee & Kim, 2012; Nunes, Dhillon, & Caldeira, 2015; Osei-Bryson, 
+2012; Poleto, Clemente, de Gusmão, Silva, & Costa, 2020), and logis
+tics (Pamučar, 2015; Sodenkamp & Suhl, 2014; Tong, Nachtmann, & 
+Pohl, 2015). Additionally, VFT has been applied in healthcare (Eschen
+brenner & Brenden, 2022; Lipson-Smith, Churilov, Newton, Zeeman, & 
+Bernhardt, 2019; Parekh, Jaffer, Bhanushali, & Shukla, 2021; Shukla, 
+Agarwal, & Shekhar, 2021; Soja, Soja, & Kolkowska, 2023), commu
+nity management (Keisler et al., 2014), and vulnerable communities 
+domains (Françozo, Paucar-Caceres, & Belderrain, 2022; Killemsetty, 
+Johnson, & Patel, 2022; Mwiti & Goulding, 2018).
+3.4. Measurement, trainability, and implications of value-focused thinking
+Lab experiments involving specific decision situations have demon
+strated that VFT interventions contribute to a more precise and com
+prehensive description of a decision situation, such as a more extensive 
+set of objectives or alternatives. However, since the final decisions in 
+these experiments were not implemented, the actual consequences of 
+the decision improved by VFT could not be measured.
+The common scales measuring decision-making behavior (such as 
+the Melbourne Decision-Making Questionnaire by Mann, Burnett, Rad
+ford, and Ford (1997)) or decision-making styles (such as the General 
+Decision-Making Style scale by Scott and Bruce (1995) and the Decision 
+Style Inventory by Rowe and Mason (1987)) do not capture the essence 
+of VFT. For this purpose, Siebert and Kunz (2016) developed the 
+Proactive Decision-Making scale. This multi-dimensional scale mea
+sures proactive cognitive skills derived from VFT and proactive traits 
+derived from proactive behavior.
+359 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 3. Causal model (a) and influence diagram (b) for energy policy objectives.
+Proactive decision-making is grounded in research in DA (Bell, 
+Raiffa, & Tversky, 1988; Howard, 1988; von Winterfeldt & Edwards, 
+1993), with a specific focus on VFT (Bond et al., 2008; Keeney, 2012; 
+Siebert & Keeney, 2015). Additionally, it integrates findings from psy
+chology, particularly regarding proactivity, which encompasses both a 
+dispositional personality trait and an actual behavior (Grant & Ashford, 
+2008; Greenglass, 2002; Parker, Bindl, & Strauss, 2010; Siebert & Kunz, 
+2016). Siebert and Kunz (2016, p. 875) explicitly recognize the two
+dimensional nature of proactivity when defining proactive decision
+making as ‘‘the purposeful use of [proactive] cognitive skills and certain 
+foresighted personality traits of the decision-maker’’. In terms of proac
+tive cognitive skills, which (Siebert & Kunz, 2016) consider as acquired 
+behavioral expressions of proactivity in decision-making, four intercon
+nected cognitive abilities rooted in value-oriented, analytical thinking, 
+and deliberate reasoning processes have been identified. These in
+clude systematic identification of objectives, systematic information 
+search, systematic identification of alternatives, and utilizing a deci
+sion radar. Regarding proactive personality traits, Siebert and Kunz 
+(2016) distinguish between striving for improvement and taking ini
+tiative, considering them as distinct yet complementary aspects of an 
+individual’s commitment to proactive behavior during the decision
+making process. The authors argue that these traits are essential, as 
+they motivate individuals to invest the additional cognitive effort re
+quired for a proactive approach to structuring problems and generating 
+alternatives. Proactive decision-making can be trained with decision 
+analytic interventions such as lectures or workshops (Siebert, Becker, 
+& Oeser, 2023; Siebert, Kunz, & Rolf, 2021).
+Consensus within the field of DA suggests that adhering to a well
+structured decision-making process, guided by decision analytic prin
+ciples, is more likely to result in favorable choices, thus increasing 
+the probability of achieving desired outcomes (Hammond, Keeney, & 
+Raiffa, 2015; Keren & de Bruin, 2003; Larrick, 2009). It is reason
+able to infer that proficient decision-makers tend to be more content 
+with their recent decisions (Anderson, 1992) and the impact of those 
+decisions on various aspects of their lives compared to less efficient 
+decision-makers. For example, Baucells and Sarin (2012) present a 
+comprehensive framework supporting the idea that happiness can be 
+consciously cultivated. Their central argument is that the essence of 
+leading a happier life lies in the power of choice and that individuals 
+can enhance their life satisfaction by intentionally adopting the ‘‘six 
+laws of happiness’’ outlined in their framework (Baucells & Sarin, 
+2013). Proactive decision-making is indirectly positively related to life 
+satisfaction through general self-efficacy and decision satisfaction and 
+connects effective decision-making with subjective well-being (Siebert, 
+Kunz, & Rolf, 2020).
+4. Graphical models
+In this section, we describe methods for building graphical models 
+to represent the uncertain relationships among the decision situation, 
+the available alternatives, and the fundamental objectives from Fig. 
+2. These models facilitate communication among decision-makers, do
+main experts, stakeholders, and decision analysts. They also provide 
+a structure for finding optimal solutions and gaining insights through 
+sensitivity analysis.
+4.1. Decision trees
+The upper half of the decision tree for the example model we will 
+construct is shown in Fig.  7 and corresponds to the influence diagram 
+shown in Fig.  4a. We assume that readers are familiar with classic deci
+sion trees representing a finite state stochastic dynamic program (Raiffa, 
+1968). Distinctions are introduced in the order they will be determined, 
+branching over either the possible states of an uncertain variable 𝑋 or the 
+available alternatives for a decision 𝐷. We assess a measure of expected 
+utility 𝑈 for each leaf of the tree, based on the states and alternatives 
+determined along the branch. We solve such a tree at each branching 
+point, working backwards from the leaves, by computing expectation 
+�
+�[𝑈|𝑋] over the states of uncertain 𝑋 or maximizing 𝐸[𝑈|𝐷] over 
+the alternatives for decision 𝐷. In the process, we determine the best 
+possible 𝐸[𝑈] for the entire decision situation and the preferred choice 
+for each decision, given the states and alternatives that were observed 
+by the time of that decision. In one application of such a decision 
+tree, De Reyck, Degraeve, and Vandenborre (2008) showed how real 
+options analysis in finance could be improved by using decision trees.
+Many of us have learned DA working with decision trees, but alter
+native graph-based representations have some advantages. First, they 
+facilitate communication with decision-makers by focusing attention 
+on the relationships among the uncertainties, decisions, and values 
+in a relatively compact diagram (Smith, 1995). Second, for larger 
+problems with sufficient conditional independence, they can avoid the 
+exponential growth of decision trees, allowing practical models to be 
+solved with tens of thousands of variables.
+4.2. Belief networks
+Formally, a Bayesian belief network is a directed acyclic graph where 
+the 𝑛 nodes represent uncertain variables 𝐗 and the conditional arcs
+define their relationships (Kim & Pearl, 1983; Pearl, 1991). For each 
+node 𝑖, we define the parents of 𝑖, 𝑃𝑎(𝑖), as the nodes directing arcs into 
+�
+�. We associate each uncertain 𝑋𝑖
+ with node 𝑖 and with the conditional 
+probability distribution 𝑃{𝑋𝑖|𝑋𝑃𝑎(𝑖)}, that is, we assess a distribution 
+for each 𝑋𝑖
+ given its parents, 𝑋𝑃𝑎(𝑖). The joint probability distribution 
+for the 𝑛 uncertain variables is the product of these conditional prob
+abilities, 𝑃{𝐗} = ∏𝑛
+𝑖=1 𝑃{𝑋𝑖|𝑋𝑃𝑎(𝑖)}. Many predictive and diagnostic 
+questions can be answered by determining 𝑃{𝑋𝐽|𝑋𝐾 = 𝑥𝐾}, where 𝐽
+and 𝐾 are sets of nodes, and we can determine in linear time from 
+the graph alone which variables must be independent from 𝑋𝐽
+ given 
+�
+�𝐾
+ (Geiger, Verma, & Pearl, 1990). Although belief networks are most 
+intuitive when the arcs are drawn in the causal direction, they do not 
+assume that conditional relationships are necessarily causal.
+When we want to assume that all of the arcs represent causal rela
+tionships, we get a causal model or causal map, such as the one shown in 
+360 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 4. Example influence diagram for analysis, with (b) and without (a) perfect information about ‘‘Demand’’.
+Fig. 5. Influence diagram with multiple energy policy decisions.
+Fig.  3a, based loosely on the objectives hierarchy shown in Fig.  2, but 
+now showing causal relationships among the objectives, represented 
+as uncertain variables (Heckerman & Shachter, 1995; Pearl, 2000). 
+For example, if we could directly manipulate ‘‘Carbon Emissions,’’ it 
+could affect only its descendants and not ‘‘Accident.’’ Wright (1934) 
+developed a structural equation version of this representation called Path 
+Analysis. Nadkarni and Shenoy (2001) show how these causal models 
+can be used, Anderson and Vastag (2004) compare them with structural 
+equation models, and Sahin, Ulengin, and Ulengin (2006) apply them 
+to economic policies on inflation in Turkey.
+4.3. Influence diagrams
+An influence diagram augments the belief network with rectangular
+decision nodes completely under the decision-maker’s control, and a
+value node (shown here as a rounded rectangle) representing their 
+expected utility objective function for those decisions (Howard & Math
+eson, 1984; Shachter, 1986). We construct an influence diagram for our 
+causal model, shown in Fig.  3b, adding decision node ‘‘Energy Policy’’ 
+and making ‘‘Total Value’’ a value node. In an influence diagram the 
+conditional arcs downstream from a decision are causal, so the decision 
+affects its uncertain and value descendants. The diagram represents 
+that ‘‘Energy Policy’’ directly affects ‘‘Accident,’’ ‘‘Carbon Emissions,’’ 
+and ‘‘Economic Growth,’’ and indirectly affects ‘‘Climate and Safety,’’ 
+‘‘Quality of Life,’’ and ‘‘Total Value.’’ Lu and Druzdzel (2009) show how 
+to build a decision model from causal models, and Coyle (1992) shows 
+how to use them to allocate defense expenditures.
+We reformulate our influence diagram to focus on the objective of 
+‘‘Climate and Safety’’ and the uncertainty of ‘‘Demand’’  of electricity. 
+This example diagram is shown in Fig.  4a, and will be analyzed in 
+future sections.
+Another feature of the influence diagram is information arcs are 
+directed into a decision node 𝐷 from the decision and uncertain nodes 
+that will be observed before the decision 𝐷, that is, the decision
+maker will make decision 𝐷 knowing the parents of the decision 
+node. Directed cycles are not permitted because we cannot know the 
+uncertain effects of our decisions before we make them. For example, 
+we could modify our example diagram by assuming that those making 
+the ‘‘Nuclear Decision’’ will have perfect information about ‘‘Demand’’ 
+when doing so, as shown in Fig.  4b, so that we can solve for the 
+changes in value and decisions when decision-makers have access to 
+sample or perfect information. When there is a single rational decision
+maker, we assume that all decisions are totally ordered, and there is ‘‘no 
+forgetting,’’ so that any uncertainties observed or decisions made before 
+a decision will be remembered for all subsequent decisions (Howard & 
+Matheson, 1984). To reduce diagram clutter, such implicit information 
+arcs are not usually drawn. In addition, we can simplify the optimal 
+policy by determining from the graph alone which observations cannot 
+affect the decision (Shachter, 1999).
+We show a more complex influence diagram in Fig.  5, that repre
+sents the effects of different policy decisions, including one, ‘‘Energy 
+Taxes,’’ that we assume can be adjusted after we observe how the 
+earlier policy choices have affected the ‘‘Renewable Supply’’.
+Lauritzen and Nilsson (2001) have introduced influence diagrams 
+with limited information when the decision-maker does not remember 
+all of the information they had available at the time of earlier deci
+sions. These are more challenging to solve, often requiring equilibrium 
+solutions, and Salo, Andelmin, and Oliveira (2022) have developed a 
+mixed-integer approach to solving such diagrams under constraints.
+Some research has focused on tools to help decision-makers con
+struct influence diagrams. McGovern, Samson, and Wirth (1994) de
+velop a method to find the most relevant influence diagrams from 
+a library as a template for the current decision situation. Regan and 
+Holtzman (1995) develop software in which decision-makers can build 
+their models.
+Considerable research effort has developed methods to solve influ
+ence diagrams models. They can be solved directly using graphical 
+361 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 6. Markov decision process (a) and partially observable Markov decision process (b) influence diagrams.
+manipulations such as arc reversal (Olmsted, 1983; Shachter, 1986; 
+Smith, 1989). Smaller models like our example can be converted di
+rectly into decision trees, although some arcs might need to be reversed 
+first. Lauritzen and Spiegelhalter (1988) and Shenoy (1992) showed 
+how problems can be solved more efficiently using undirected chordal 
+graphs, and Andersen, Olesen, Jensen, and Jensen (1989) have devel
+oped software to implement this. Shachter, Andersen, and Szolovits 
+(1994) showed that all of these exact methods for solving influence 
+diagrams are fundamentally equivalent.
+We can solve influence diagrams with multiple value nodes when the 
+total utility is separable, such as a sum, as arises in many problems, 
+including dynamic models (Tatman & Shachter, 1990). (It can also 
+work when the total value is a product, enabling constant risk aversion 
+over sums.) We can build and solve Markov Decision Processes with 
+an observed Markov state that renders past observations and decisions 
+independent of the future, allowing us to make optimal decisions going 
+forward knowing only the current state. For example, we can model 
+our example diagram as a dynamic system as shown in Fig.  6a. This 
+can be extended to a Partially Observable Markov Decision Process, in 
+which a noisy signal about the state is observed instead of the state 
+itself, by recognizing that the decision-maker’s beliefs, ‘‘P{State t},’’ 
+are Markov states, as shown in Fig.  6b, but heuristics are often needed 
+to represent and manage these uncertain beliefs in the model (Chen, 
+Shachter, Kurian, & Rubin, 2017).
+Influence diagrams have been extended to models with continuous 
+variables. Gaussian influence diagrams have multi-variate Gaussian un
+certain variables, continuous decisions, and a quadratic value model 
+with linear or exponential utility (Shachter & Kenley, 1989). This has 
+been extended to mixtures of Gaussians (Poland & Shachter, 1993) 
+and hybrid models with discrete distributions and continuous truncated 
+exponential distributions for both uncertain variables and values (Cobb 
+& Shenoy, 2008).
+Koller and Milch (2003) have developed influence diagrams with 
+multiple agents. Agents can have different beliefs and preferences, dif
+ferent access to observations, and a decision for one agent can be 
+uncertain to others. In general, this requires an equilibrium rather than 
+optimization solution. This has been applied to adversarial games with 
+two agents (González-Ortega, Ríos Insua, & Cano, 2019) and to teams 
+with the same goal but different information (Detwarasiti & Shachter, 
+2005).
+Finally, many problems have an asymmetric structure that makes 
+them challenging to solve as either decision trees or influence diagrams, 
+necessitating some kind of hybrid structure. Kirkwood (1993) proposed 
+an algebraic method that Guo and Shenoy (1996) improved upon 
+while applying it to influence diagrams, and that work has since been 
+extended (Demirer & Shenoy, 2006; Shenoy, 2000). An alternate ap
+proach compiles belief networks into arithmetic circuits for reasoning, 
+exploiting both their asymmetry and conditional independence (Dar
+wiche, 2009). That approach has been extended to decision problems 
+with separable values as decision circuits for formulation and efficient 
+solution, dynamic programming, and sensitivity analysis (Bhattachar
+jya & Shachter, 2007, 2012; Bhattacharjya, Sudarshan, Tuljapurkar, 
+Shachter, & Feldman, 2008; Shachter & Bhattacharjya, 2010).
+Going forward, we expect that graphical models will continue to 
+play a vital role in supporting decision-making. They help decision
+makers, analysts, experts, and stakeholders communicate and learn 
+from each other about the relationships and observations among de
+cisions, values, and uncertain quantities. At the same time, reasonable 
+assumptions of conditional independence can simplify computations, 
+allowing efficient solutions of decision models despite increases in the 
+number of variables. There will continue to be new developments, such 
+as dynamic models, multiple agents, continuous variables, asymmetry, 
+and information-gathering decisions, especially as more AI approaches 
+are applied in decision-making. There has been considerable success in 
+learning belief networks from data, but it will be a greater challenge to 
+construct useful influence diagrams from data, which would be a big 
+step forward in communicating about data-driven decisions.
+362 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+5. Dealing with uncertainty in DA
+Uncertainty plays an important role in the DA process. If we think 
+of a simple decision tree or dynamic model (such as Fig.  6b of Sec
+tion 4.3), the assessment of uncertainties associated with a node or 
+a particular state such as 𝑃{𝑆𝑡𝑎𝑡𝑒 𝑡} is critical in determining how 
+decisions propagate along branches or how a system evolves over time. 
+Poor estimates especially in critical branches or in earlier periods often 
+create a domino effect that may lead to problematic recommendations. 
+Outcomes of interest (e.g., the level of safety in nuclear plants or the 
+health outcomes of a policy) can also be uncertain even when all the 
+incoming inputs (such as decisions, resolution of other uncertainties, 
+etc.) are accounted for.
+In this section, we examine how research in the elicitation and 
+integration of uncertainty in the DA process have evolved in the last 
+fifty years. By drawing tools from the fields of statistics, economics, 
+and psychology, the work on uncertainty quantification and probability 
+elicitation has significantly grown and is reflected in the papers pub
+lished in this journal. We discuss several of these developments such as 
+forecast aggregation, the wisdom of crowds, and forecast reconciliation. 
+Then we examine a few key papers to illustrate these developments 
+with a focus on papers published in this journal. Outside EJOR, there 
+are numerous high quality DA applications with a strong component re
+lated to uncertainty assessment. Some examples are Dyer, Lund, Larsen, 
+Kumar, and Leone (1990), Keeney and von Winterfeldt (1991), Paté
+Cornell and Fischbeck (1994), Winkler and Poses (1993), and Winkler 
+et al. (1995). Keefer, Kirkwood, and Corner (2004)’s review of DA 
+applications provides several more elicitation-focused papers in their 
+Table 4. 
+5.1. Elicitation of uncertainty
+Methods for assessing and quantifying uncertainty with the use 
+of data  is well-established in  statistics. However, in many complex 
+DA problems, historical and secondary data are often difficult to ob
+tain (Jose, 2010). With the theoretical developments in the subjectivist
+view of probability during the 1970s (de Finetti, 1970; Lindley, 1982; 
+Savage, 1972), the adoption of such theory also grew in DA. This 
+supported the wide use of expert judgments in many DA applications.
+Much of the early work in elicitation focused on assessment meth
+ods, which range from technique and uncertainty representation to 
+motivation and sequencing. In DA applications, the early research 
+focused on quantifying uncertainty through the use of binary-event 
+probabilities, e.g., trying to estimate the probability of a nuclear ac
+cident or the probability of carbon emissions exceeding a certain level. 
+This trend still continues today with researchers finding ways to im
+prove on existing elicitation methods. For example, Bottomley and 
+Doyle (2013) examined whether direct rating or point allocation mech
+anisms lead to more valid numerical elicited judgments. This like 
+many other papers surveys existing practices, highlights strengths and 
+weaknesses of competing approaches, and provides insights on  specific 
+scenarios where each approach is likely to be effective.
+Soon after, researchers began assessing more complex quantities 
+such as non-binary event probabilities, parameters for the probability 
+distribution of important variables, and quantiles of continuous out
+comes. These advances improved the quality of information collected 
+but raised additional challenges in eliciting uncertainty from human 
+subjects. Meyer and Booker (2001) and O’Hagan et al. (2006) provide 
+excellent overviews on the history and recent developments in human 
+subject elicitation research.
+Beyond uncertainty and outcomes, many other elements are also 
+important in elicitation. For example, Werner, Bedford, Cooke, Hanea, 
+and Morales-Napoles (2017) discussed the challenges related to in
+corporating expert judgment in dependence modeling. If we consider 
+a simple model such as Fig.  4a, we can consider eliciting say the 
+correlation of two variables connected by an arc but once we consider 
+the larger network, this becomes challenging. One then has to con
+sider if assessments are coherent, consistent and realistic. This can be 
+challenging and daunting to many decision analysts. Expert judgment 
+continues to be used in these complex models alongside data. As an 
+example, de Baets and Harvey (2020)  showed that well-designed 
+forecasting support systems with visual records of past performance 
+allow human experts to select and adjust model-based forecasts well. 
+They provide some evidence that expert judgment can be useful in 
+discerning good from bad models in complex forecasting tasks. 
+Example 6 (Example  1 Continued). (Expert Judgments and Germany’s 
+Energy Demand Estimation.) One of the factors that contributed to Ger
+many’s delay in decommissioning nuclear plants was the uncertainty in 
+energy demands. Many models exist in estimating energy demands but 
+the German Federal Ministry for Economic Affairs and Climate Action 
+(BMWK) knew that recent energy policy changes may not have the 
+relevant data to reflect these recent developments. Internally, BMWK 
+has experts to adjust many of their projections, but often they also 
+hire external experts. In recent energy expansion plans, BMWK was 
+concerned that recent technological developments may not be fully 
+captured in their recent energy projections and decided to hire a 
+German consulting firm with a specialized unit focusing on energy 
+and climate protection (Appunn, 2021). By using experts and complex 
+mathematical models, they made significant adjustments to the initial 
+energy estimates due to factors such as the larger number of electric 
+cars, the higher power needs for heat generation in both industrial 
+processes and houses, and the increase in green hydrogen generation.
+Beyond theoretical innovations in elicitation, research also began 
+tackling more complex applications and problems. Over the past fifty 
+years, works on assessing uncertainty through probability judgments 
+have been applied to areas such as safety engineering (van Steen, 
+1987), project management (Bhola, Cooke, Blaauw, & Kok, 1992), 
+health sciences (Schwartz & Griffin, 2012), and operations manage
+ment (Bansal & Gutierrez, 2020).
+One major development that had a tremendous and lasting impact 
+in the area of elicitation stems from the fact that expert judgments 
+are performed by humans. During the 1970s and 80s, expert judgment 
+naturally found its way in behavioral economics and social sciences 
+research. Psychologists Daniel Kahneman and Amos Tversky showed 
+through a series of seminal papers that humans do not follow eco
+nomic normative theory when dealing with uncertainty (Kahneman & 
+Tversky, 1972, 1979; Tversky & Kahneman, 1992).
+At first, many of these early works focused on the identification 
+of heuristics individuals use in these elicitation tasks as well as the 
+documentation of systematic behavioral biases that individuals demon
+strate. The next wave of work focused on finding ways of reducing, 
+eliminating, or correcting these biases. Many of them are prescriptive 
+in the sense that they highlight what works and does not work in certain 
+environments. For example, Ferretti, Montibeller, and von Winterfeldt 
+(2023) examined the effectiveness (or ineffectiveness) of documented 
+debiasing techniques such as counterfactual argumentation, hypothet
+ical betting, and automatic stretching of initial estimate ranges in 
+reducing overprecision of elicited continuous probability distributions. 
+There is no shortage of papers that address these biases, especially in 
+the psychology and behavioral economics literature. For papers that 
+focus on how these are related to uncertainty elicitation and DA, the 
+interested reader may consider the following recent reviews by Kynn 
+(2008), Montibeller and von Winterfeldt (2015), and Jose (2024).
+Alternative representations of uncertainty have also been devel
+oped and incorporated into the OR and DA literature. However, the 
+use of these in both research and practice has been dwarfed by the 
+applications that still use probabilities.
+363 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+5.2. Aggregation and the wisdom of crowds
+In the DA process, estimates for certain uncertainties can be elicited 
+from multiple sources. Suppose that the vector of reports 𝐑 = (𝑅1,
+…,𝑅𝑘) ∈ R𝑘 represents estimates for the continuous quantity 𝜃1, 
+one well-studied question was to determine an appropriate function 
+ℎ ∶ R𝑘 → R that yields an estimate ℎ(𝐑) for 𝜃1.  One of the earliest 
+and most commonly used solution is the linear opinion pool ℎ(𝐑) ∶=
+∑
+𝑖 𝑤𝑖𝑅𝑖, which provides a simple and easy-to-explain approach to 
+aggregation (Stone, 1961).
+Different modeling approaches for choosing appropriate weights 
+have been proposed (DeGroot & Mortera, 1991; Genest & McConway, 
+1990; McConway, 1981). For example, Bates and Granger (1969) 
+weaved portfolio diversification theory to intuitively provide justifi
+able weights, while Winkler (1981) provided a method to incorporate 
+Bayesian methodology in modeling stochastic dependence among fore
+cast errors. Several approaches have also been proposed to account 
+for historical performance or subjective assessments about forecast
+ing accuracy (Aspinall, 2010; Budescu & Chen, 2015; Cooke, 1991). 
+However, the  performance of these methods varies widely. Numerous 
+papers have documented that a simple, effective method for combining 
+through the simple average, i.e., 𝑤𝑖 = 1∕𝑘 is robust and is often difficult 
+to beat (Clemen, 1989; Genre, Kenny, Meyler, & Timmermann, 2013). 
+The intuition here is that more complex specialized methods often 
+overfit data and fail to perform well out-of-sample in a wide array 
+of problems (Grushka-Cockayne, Jose, & Lichtendahl, 2017; Smith & 
+Wallis, 2009; Winkler & Clemen, 1992). 
+Example 7 (Example  1 Continued). (Working with Multiple Models.) 
+Energy demand forecasting is one of the largest research areas in 
+forecasting and numerous models exist in practice with several of 
+them that have a country specific focus (e.g., EEFA4 and FORECAST & 
+eLOAD5), as well as more general models that can be used for country
+level demand estimation (e.g., MAED-2 (IAEA, 2024) and EnerMed 
+Model (Enerdata, 2024)). When multiple models are available, a policy 
+decision maker can go down two typical paths. First, they can select 
+the best model they think works in their analysis. This can either be 
+through the preference in the approach, historical performance of the 
+method, or some other metric that stakeholders might care about. This 
+is often the case when the government opens a project for proposals 
+and selects one firm to conduct the analysis. Alternatively, if several 
+models are available, combining these forecasts and estimates into a 
+singular or consensus estimate might be a practical alternative.  Often, 
+a simple average is performed. Weighting can also be considered, but 
+the lack of historical performance data or the difficulty in justifying the 
+weights to stakeholders are often cited as concerns.
+Ranjan and Gneiting (2010), Clements and Harvey (2011), and Win
+kler, Grushka-Cockayne, Lichtendahl, and Jose (2019) discussed how 
+these can be extended to the probabilistic setting,  which is relevant 
+in estimating uncertainty in DA applications. In these extensions, it 
+is common to see other criteria aside from forecasting accuracy be 
+considered. These include measures such as calibration (Gneiting, Balab
+daoui, & Raftery, 2007), sharpness (Mitchell & Wallis, 2011), sensitivity 
+to distance (Winkler & Jose, 2008), and economic relevance (Palmer, 
+2002). These have innovative applications in multiple domains such as 
+economics, medicine, epidemiology, energy, and sports, just to name a 
+few (Clemen, Murphy, & Winkler, 1995; Grushka-Cockayne et al., 2017; 
+Taylor & Taylor, 2023; Winkler et al., 2019).
+Beyond linear pooling, alternative functions have gained traction 
+in both point and probability settings such as logarithmic ℎ(𝐑) ∶=
+[∏
+𝑖 𝑅𝛼
+𝑖
+]1∕𝛼 (Abbas, 2009; Genest, McConway, & Schervish, 1986),
+4 https://www.eefa.de/
+5 https://www.forecast-model.eu/
+weighted transformed ℎ(𝐑) ∶= 𝐻−1
+(∑
+𝑖𝑤𝑖𝐻(𝑅𝑖)) (Genest & Zidek, 
+1986), and transformed linear pools ℎ(𝐑) ∶= 𝐺(∑
+𝑖𝑤𝑖𝑅𝑖
+) (Ranjan & 
+Gneiting, 2010) for some appropriate transformation functions 𝐺 and 
+�
+�. These are often more flexible but can be more challenging to 
+properly estimate.
+Aside from choosing a proper functional form, alternative method
+ological approaches have been studied. If we consider sequencing, 
+there are numerous variations possible based on the setting. For exam
+ple, Hendry and Hubrich (2011) discussed how forecasting aggregate 
+quantities can be done by combining disaggregate forecasts or by 
+combining disaggregate information to forecast an aggregate. Gilardoni 
+and Clayton (1993) on the other hand discussed how an aggregate 
+can be obtained through consensus by iterating the pooling method. 
+Expert judgment can also be incorporated in several steps, e.g., in the 
+selection of weights, the assessment of parameters, or the inclusion 
+of expert forecasts. In fact, Cooke’s (1991) classical method which 
+relies heavily on expert judgment remains one of the most popular and 
+continually used approaches in DA. Researchers have also examined 
+how information and reported forecasts can differ and discuss where in 
+the process aggregation can be applied (Huang & Lee, 2010; Wallsten, 
+Budescu, Erev, & Diederich, 1997).
+The use of robust methods has also been popular in recent years 
+since outliers tend to affect averaging methods. Jose and Winkler 
+(2008) show that the small to moderate use of trimmed and Winsorized 
+means can protect from the presence of outliers. Arieli, Babichenko, 
+and Smorodinsky (2018) and Cross, Ramos, Mellers, Tetlock, and Scott 
+(2018) provide a more general approach to the use of robust statistics 
+in forecast aggregation.
+The use and collection of expert judgments in many disciplines have 
+generated substantial research on aggregation methods. In addition, ex
+pert judgment is often used in estimating parameters in many statistical 
+methods and OR models. To highlight some recent streams, we discuss 
+two of these that have grown immensely in the past few years in the OR 
+community – namely, the wisdom of crowds and forecast reconciliation.
+With the growth of data availability, the popular press has re
+introduced the concept of the ‘‘wisdom of crowds’’ (Galton, 1907; 
+Surowiecki, 2005) which has gained traction in both research and 
+practice. The main idea is that the average of large crowds tends 
+to perform better than the average person in this crowd (Mannes, 
+2009). This pushes forward the idea that attempting to identify the 
+best forecaster every time from a pool of experts  is a suboptimal 
+way of generating forecasts in many applications. Most research in this 
+area fundamentally examines what aggregators can do to trigger the 
+wisdom of a crowd (e.g., identifying expertise, encouraging diversity, 
+etc.)  rather than generating suboptimal herding behavior sometimes 
+referred to as the ‘‘madness of crowds’’ (Davis-Stober, Budescu, Dana, & 
+Broomell, 2014; Mollick & Nanda, 2016). Much work has been devoted 
+to exploring areas and topics where this can be applied such as political 
+science, economics, and operations management (Bassamboo, Cui, & 
+Moreno, 2015; Mannes, Soll, & Larrick, 2014; Mellers, McCoy, Lu, 
+& Tetlock, 2023).  Recently, a series of aggregation papers applied 
+to sports found its home in EJOR (Brown & Reade, 2019; Coates & 
+Parshakov, 2022; Müller, Simons, & Weinmann, 2017; O’Leary, 2017).
+Another area that has grown is that of forecast reconciliation. 
+Complex forecasting tasks have led to more sophisticated models that 
+often yield problematic or inconsistent results. Forecast reconciliation 
+aims to adjust forecasts so that they adhere to known constraints related 
+to the forecasting task (Athanasopoulos, Hyndman, Kourentzes, & Pana
+giotelis, 2023; Hollyman, Petropoulos, & Tipping, 2021). For example, 
+when forecasting hierarchical time series for demand, macroeconomic 
+variables, or mortality rates, lower-level hierarchies (e.g., demand at 
+the store level) should eventually add up to the level immediately 
+above it (say demand at the regional level). To address this, papers 
+such as Hyndman, Ahmed, Athanasopoulos, and Shang (2011) and Nys
+trup, Lindström, Pinson, and Madsen (2020) recommend producing 
+base forecasts and later adjust these for coherence based on what 
+364 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+constraints are needed in the context. Instead of updating forecasts to 
+take into account various sources, reconciliation combined forecasts 
+from other levels in a hierarchy to make sure that coherence to known 
+constraints is maintained. Panagiotelis, Gamakumara, Athanasopoulos, 
+and Hyndman (2023) develop a framework to extend this to prob
+abilistic forecasts while Jeon, Panagiotelis, and Petropoulos (2019) 
+and Eckert, Hyndman, and Panagiotelis (2021) provide some recent 
+forecasting studies in electric load and export estimation. Zhang, Kang, 
+Panagiotelis, and Li (2023) discuss how forecast reconciliation can be 
+done properly if some subset of forecasts have to be kept untouched.
+5.3. Evaluation methods and scoring
+A critical part of the elicitation of uncertainty and inputs in DA is 
+the evaluation of these assessments. This step allows a DM to gauge 
+the quality of the inputs, providing valuable information for con
+ducting robustness checks, acquiring additional data, and fostering 
+learning. Armstrong (2001) offers several general principles for evalu
+ating forecasts, particularly in the context of time series and forecasting 
+methodologies.
+In DA, a sequence of research has developed around the notion of 
+scoring rules following the seminal works of Savage (1971) and de 
+Finetti (1981). A scoring rule is a function 𝑆 ∶ 𝑅 × 𝛺 → R that yields 
+a score 𝑆(𝑅,𝜔) when a report 𝑅 is provided and an outcome 𝜔 ∈ 𝛺
+is realized. These functions are often positively oriented, i.e., higher 
+scores imply a better forecast, and referred to as a loss function when 
+negatively oriented. By focusing on certain properties, these functions 
+can normatively suggest certain behaviors for an economically rational 
+agent. For example, if a scoring rule 𝑆 is strictly proper then  the 
+expected score E[𝑆(𝑅,⋅)] is only maximized by reporting the true belief 
+�
+�. Strictly proper implies that using a scoring rule S creates an interim 
+incentive compatible elicitation reward mechanism since truth-telling 
+is the only means of maximizing one’s score.
+Gneiting et al. (2007), Winkler and Jose (2010), and Carvalho 
+(2016) have provided excellent reviews on the general properties, 
+applications, and developments of probability scoring rules within the 
+DA literature. As a generic reward function, the connections to scoring 
+rules can be found in how information is obtained and gathered using 
+information theory and information economics (Jose, Nau, & Winkler, 
+2008).
+In OR,  scoring rules have found applications in various fields such 
+as economics (Önkal & Muradoˇglu, 1994), insurance (Chen, Guo, & 
+Zhao, 2021; Viaene, Ayuso, Guillen, van Gheel, & Dedene, 2007), en
+gineering (Taylor & Jeon, 2018), humanities (Ateca-Amestoy & Prieto
+Rodriguez, 2013) and sports (Flores, Forrest, de Pablo, & Tena, 2015). 
+Most of these applications often use the Brier score due to its ease of 
+use and its close connections to mean squared error, quadratic decom
+positions, and variance measures. More recently, Borgonovo, Hazen, 
+Jose, and Plischke (2021) and Fissler and Pesenti (2023) discussed how 
+scoring rules can be connected to a wider class of scores and concepts 
+related to sensitivity analysis and information value, topics that will be 
+discussed in Sections 6 and 7.
+Evaluation methods for point forecasts have been less studied in DA 
+possibly because of the well-developed literature related to evaluating 
+arithmetic means and many other measures of central tendency. Gneit
+ing (2011) provided an excellent review of the different methods used 
+for examining the point forecasts, highlighting consistency as a parallel 
+notion to strict properness in this setting. Regarding other commonly 
+reported statistics in DA such as quantiles, recent works have shown 
+how these quantities should be properly evaluated and what properties 
+constitute good forecasts (Ehm, Gneiting, Jordan, & Krüger, 2016; 
+Gneiting et al., 2023; Grushka-Cockayne et al., 2017; Jose & Winkler, 
+2009). Additionally, there have been new developments in this area 
+with the rise of machine learning and AI-based models for elicitation.
+5.4. Connections to OR models with uncertainty
+Uncertainty also plays a central role in many OR models; however, 
+the literature in these areas often addresses the developments in model
+ing uncertainty separately. In the DA cycle, uncertainty is incorporated 
+in assessing the likelihood of unknown outcomes (e.g., assessing the 
+probabilities in a chance node in a decision tree, probability distri
+butions for outcomes in a sensitivity analysis, etc.). In this context, 
+probabilities are interpreted according to the Bayesian paradigm as 
+proposed by Savage (1972).
+To provide some better understanding on how uncertainty is treated 
+outside DA, we mention a few prominent ways OR models incorporate 
+uncertainty. The aim is to think about the overlap between DA and 
+these areas and how insights in one domain could potentially be applied 
+to the other. To illustrate, we examine two popular OR models that deal 
+with uncertainty.
+Stochastic optimization refers to optimization methods that incor
+porate random variables in their analysis. Here, uncertainty is often 
+incorporated in the objective function, the constraints, or the solu
+tion procedure (Powell, 2019). In DA, whenever we perform expected 
+value or utility maximization, this analysis falls under the definition 
+of stochastic optimization. However, as a field that has significantly 
+grown, stochastic optimization has looked at many more variations 
+for incorporating uncertainty in a model. DA can benefit from this 
+by looking at stochastic optimization tools that provide fast solutions 
+in the presence of important complex realistic applications as well as 
+theoretical results that ensure optimality and convergence of solution 
+procedures. 
+As another example, robust optimization represents a popular class 
+of OR methods and is a subfield of optimization that ‘‘has come to 
+encompass several approaches to protecting the decision-maker against 
+parameter ambiguity and stochastic uncertainty’’ (Gabrel, Murat, & 
+Thiele, 2014). To highlight the methodological difference, consider a 
+specific approach called distributionally robust optimization (DRO). 
+The goal of DRO is to maximize some function subject to constraints 
+taking into account that the uncertainty is unspecified but belongs to 
+some set of possible probability distributions. In the traditional DA 
+cycle, this is often not the case since probability distributions are 
+often assessed and specified. More recently, some elements of these 
+approaches have began to appear in DA in topics such as scenario 
+analysis and ambiguity models.
+Each of these frameworks have been extensively used in recent 
+years yet the overlap with DA is still relatively small. Several ex
+amples do exist and have started to appear in recent year where 
+insights from these other areas have been incorporated into DA (Leje
+une, 2012; McLay, Rothschild, & Guikema, 2012; Metel, 2018). There 
+is much that DA can learn from these other areas with respect to 
+the incorporation of uncertainty. For example, incorporating bounding 
+methods from robust optimization can help decision analysts have 
+better algorithms in solving large complex decision models as well 
+as attain performance/utility guarantees when considering different 
+possible probability distributions.
+6. Sensitivity analysis
+Sensitivity analysis is the fifth step of Clemen’s DA cycle. In the 
+sensitivity analysis step the modeler is asked to verify several aspects 
+and gain additional insights from the modeling efforts. Analysts may 
+ask questions to assess the robustness of the model (when does the 
+model ‘‘break’’?), the variability in the output (what is the minimum 
+profit we can make, what is the maximum?), the dependence of the 
+output on its inputs (what is the most important factor?). The main 
+questions can be summarized as four main settings. The first setting is 
+known as factor prioritization, the second as stability determination, 
+the third as direction of impact, and the fourth as the quantification of 
+interactions. These settings can be addressed on a local or global scale.
+365 
+E. Borgonovo et al.
+Table 1
+Input parameters for the toy decision problem.
+ Input Meaning Value
+ 𝑥1 Probability of High Demand 0.4  𝑥2 Probability of High Carbon Emissions Given High Demand and Expansion 0.25  𝑥3 Probability of High Carbon Emissions Given Low Demand and Expansion 0.2  𝑥4 Probability of High Carbon Emissions Given High Demand and Phase Out 0.4  𝑥5 Probability of High Carbon Emissions Given Low Demand and Phase Out 0.3  𝑥6 Probability of Accident Given Low Demand and Expansion 0.01  𝑥7 Probability of Accident Given High Demand and Expansion 0.005  𝑥8 Probability of Accident Given High Demand and Phase Out 0.005  𝑥9 Probability of Accident Given Low Demand and Phase Out 0.001  𝑥10 Utility of High Emissions and No Accident 0.5 
+We consider a decision-maker selecting among a set of alternatives 
+={𝑎1,𝑎2,…,𝑎𝐴}.  The decision-maker is comparing the alternatives 
+using a criterion 𝑌 (a payoff, an expected utility, a net present value, 
+etc.) For the moment, we content ourselves in saying that this criterion 
+is computed by a graphical model that evaluates it for each of the 
+alternatives by performing the appropriate mathematical operations. 
+For the purposes of sensitivity analysis, we adopt the same notation 
+as in Oakley (2009) writing: 
+�
+�=𝐠(𝐱)=
+⎧
+⎪
+⎪
+⎨
+⎪
+⎪ ⎩
+𝑌1=𝑔1(𝐱)
+𝑌2=𝑔2(𝐱)
+…
+𝑌𝐴=𝑔𝐴(𝐱)
+, (2)
+where 𝐠(𝐱) is the model, 𝐱=(𝑥1,𝑥2,…,𝑥𝑑) the vector of inputs, 𝑌𝑎=
+𝑔𝑎(𝐱) expresses the dependence of alternative 𝑎 on the model inputs and 
+�
+�=(𝑌1,𝑌2,…,𝑌𝐴) the vector of outputs. The output is the value of the 
+criterion in correspondence of each alternative. The decision problem 
+is then to find  the alternative 𝑎∗ that maximizes the decision-criterion: 
+�
+�∗=argmax
+𝑎∈𝖠
+𝑌𝑎=argmax
+𝑎∈𝖠
+𝑔𝑎(𝐱). (3)
+ We denote by 𝑌𝑎∗=𝑔𝑎∗(𝐱) the value of the criterion in correspondence 
+of the preferred alternative. We call 𝑌𝑎∗ = 𝑔𝑎∗(𝐱) the value of the 
+decision-problem.
+Example 8 (Example  1 Continued).  We consider the simplified ver
+sion of the decision problem in Fig.  4a. The decision-maker needs 
+to select one of two alternatives, Expansion or Phase Out of nu
+clear capacity. Three uncertain events play a relevant role: future 
+energy demand (node Demand in the simplified influence diagram 
+of Fig.  4a), the level of carbon emissions (node Carbon Emissions) 
+and the possibility of an accident (node Accident). The final node, 
+the value node, measures the utility of the consequences. The in
+fluence diagram is expanded into a full decision tree via the soft
+ware Silver Decisions (https://silverdecisions.pl). To make the calcu
+lations reproducible, the model is available at https://github.com/
+emanueleborgonovo/FiftyYearsofDecisionAnalysis. The upper part of 
+the decision tree is reported in Fig.  7. In the notation of Eq.  (2), we have 
+�
+�∗ =argmax𝑎∈1,2𝑌𝑎, where 𝑌1
+ and 𝑌2
+ are, respectively, the expected 
+utilities of Expansion and Phase Out. The upper part of the tree links 
+�
+�1
+ to a set of numerical quantities (the inputs) through a mapping 
+determined by the structure of the tree. The twelve inputs are the 
+utilities and probabilities of the decision problem.
+Of these, we consider as fixed the utilities of consequences “nuclear 
+accident” and the utility of “no nuclear accident and low carbon 
+emissions”, with values 0 and 1, respectively. The remaining inputs 
+(Table  1) are regarded as uncertain and will be subjected to a sensitivity 
+as well as an uncertainty analysis.  All values in the example have the 
+sole purpose of helping us exemplify the methods. For instance, the 
+assigned accident probabilities are way above any realistic threshold a 
+nuclear authority would allow.
+Fig. 7. Upper branches of the decision tree for the simplified nuclear decision problem.
+The most intuitive sensitivity analysis is a one-at-a-time variation 
+of the inputs (Howard, 1988). We fix all inputs at a base case value 
+�
+�0=(𝑥0
+1 ,𝑥0
+2 ,…,𝑥0
+𝑑). We then assign a range of variation to the inputs, 
+so that 𝑥𝑖∈[𝑥−
+𝑖 ,𝑥+
+𝑖 ]. If one takes symmetric variations around the base 
+case, one has 𝑥𝑖 ∈[𝑥0
+𝑖 −𝛥𝑖,𝑥0
+𝑖 +𝛥𝑖]. A one-at-a-time sensitivity then 
+considers the response of the model when the inputs are set individually 
+to their extreme values (Clemen, 1997, see also Borgonovo, 2017, Ch. 
+4).  The sensitivity measures are finite variations of the type 
+�
+�+
+𝑖 𝑌𝑎∗=𝑔𝑎∗(𝑥0
+𝑖 +𝛥𝑖,𝐱0
+−𝑖 )−𝑌∗
+𝑎
+𝛥−
+𝑖 𝑌𝑎∗=𝑔𝑎∗(𝑥0
+𝑖 −𝛥𝑖,𝐱0
+−𝑖 )−𝑌∗
+𝑎 , 𝑖=1,2,…,𝑑, (4)
+where (𝑥𝑖+𝛥𝑖,𝐱0
+−𝑖 ), and (𝑥𝑖−𝛥𝑖,𝐱0
+−𝑖 ) denote, respectively, the points ob
+tained by setting 𝑥𝑖
+ to its upper and lower extreme values while keeping 
+the remaining inputs at their base-case value. The resulting sensitivity 
+measures are often displayed via a tornado diagram (Eschenbach, 1992; 
+Howard, 1988).
+Example 9 (Example  8 Continued).  For our toy model, fixing the inputs 
+at the values in Table  1, Expansion results as the preferred alternative, 
+with an expected utility of 𝑌1 = 0.8838. To create illustrate the 
+application of a Tornado diagram, we consider proportional variations 
+in the inputs assigning the ranges as plus or minus 20% variations, 
+i.e., 𝑥𝑖∈[𝑥0
+𝑖 −𝛥𝑖,𝑥0
+𝑖 +𝛥𝑖] with 𝛥𝑖=0.2𝑥0
+𝑖 . Fig.  8 reports the resulting 
+chart.
+The tornado diagram shows that the expected utility of Expansion 
+is most sensitive to 𝑥10, the utility of the consequence “no-accident and 
+high emissions”, followed by the probability of high carbon emissions 
+given low demand (𝑥3), by the probability of high carbon emissions 
+European Journal of Operational Research 329 (2026) 355–377 
+366 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 8. Tornado diagram for the toy nuclear example decision problem  as produced by the Silver Decision software. The diagram displays the sensitivity of the expected utility 
+of the preferred alternative (Expansion) to one-at-a-time input variations.
+given high demand (𝑥2), by the probability of high demand (𝑥1), and by 
+the probabilities of a nuclear accident in case of high and low demand 
+(𝑥6
+ and 𝑥7, respectively). The bar colors show whether the direction 
+of impact is positive or negative. To illustrate, increasing 𝑋10
+ - first 
+green bar — increases 𝑌1, while increasing any other inputs decreases 
+�
+�1. The absence of sensitivity associated with the remaining inputs may 
+occur for three reasons: (a) the value of 𝑌1
+ is the same at both extremes, 
+(b) the inputs influence only the expected utility of Phase Out (𝑌2) but 
+not of 𝑌1, and (c) the model does not depend on these inputs. Case (a) 
+can happen if the output is a periodic function of 𝑥𝑖
+ and the extreme 
+values of 𝑥𝑖
+ are the end-values of a period (see Borgonovo, Baucells, 
+De Rosa, Plischke, Barr et al. (2025) for an illustration). In this case, 
+we could still have variability within the 𝑥𝑖 ∈ [𝑥0
+𝑖 − 𝛥𝑖,𝑥0
+𝑖 + 𝛥𝑖] range. 
+In case (b), the input variations could lead to a change in the preferred 
+alternative. In either situation, we must complement a tornado analysis 
+with additional sensitivity insights.
+A tornado diagram is a snapshot of variations from the base case to 
+the extremes, but it does not allow us to visualize the  model behavior 
+in-between the extremes. An appropriate technique for this task is the 
+so-called one-way sensitivity analysis.  A one-way sensitivity analysis 
+consists of determining the univariate functions 
+�
+�𝑎(𝑥𝑖, 𝐱0
+−𝑖) = 𝑔𝑎(𝑥𝑖;𝐱0
+−𝑖)
+(5)
+obtained by  letting 𝑥𝑖
+ vary on its support, while fixing all the 
+remaining inputs at the base case 𝐱0. The one-way sensitivity functions 
+can be displayed in alternative graphical forms. The first form is the 
+so-called one-way sensitivity analysis plot. On the horizontal axis, we 
+report the values of 𝑥𝑖 ∈ [𝑥−
+𝑖 ,𝑥+
+𝑖 ], and on the vertical axis we report 
+the function 𝑌𝑎(𝑥𝑖;𝐱0
+−𝑖 ) of each alternative. Each curve displays the 
+dependence of the expected utility of that alternative on 𝑥𝑖. 
+Example 10 (Example  8 Continued). Fig.  9 displays the behavior of the 
+expected utilities of Expansion (continuous) and Phase Out (dashed) as 
+�
+�1
+ varies on [0.4,0.6], while all other inputs are fixed at their base-case 
+value.
+The graph in Fig.  9 shows that 𝑌1(𝑥10;𝐱0
+−10 ) and 𝑌2(𝑥10;𝐱0
+−10 ) are 
+linear in 𝑥10. Also, the two functions do not cross on the variation 
+interval, signaling that Expansion remains the preferred alternative for 
+all values of 𝑥10
+ in the assigned range.
+In a one-way sensitivity plot, we display the dependence of the 
+expected utility of each alternative on a single input. An alternative is 
+to plot the one-way sensitivity functions of the same alternative but as 
+Fig. 9. One-way sensitivity plot of 𝑌1(𝑥10,𝐱0
+−10
+) and 𝑌2(𝑥10,𝐱0
+−10
+).
+functions of all (or several of) the inputs,  that is the plot of 𝑌𝑎(𝑥𝑖;𝐱0
+−𝑖 )
+for 𝑖 = 1,2,…,𝑑. This graphical representation is called a spider-plot 
+in Eschenbach (1992).
+Example 11 (Example  8 Continued). Fig.  10 reports the spider-plot for 
+our running example. On the horizontal axis we find the percentage 
+variation of each input and on the vertical axis the expected utility 
+of Expansion. The diagram indicates that an increase in 𝑥10
+ leads to 
+an increase in the expected utility of Expansion, while an increase 
+in the other inputs decreases the expected utility. The spiderplot also 
+shows that the inputs that were inactive in the tornado diagram of Fig. 
+8 remain inactive also within the variation range. We can therefore 
+exclude case (a), and confirm that we are in case (b), that is, these 
+inputs influence only the expected utility of Phase Out. Their variation 
+might lead to a change in preferred alternative, but does not alter the 
+value of the expected utility of Expansion.
+One-way sensitivity plots can be extended to two-way sensitivity 
+diagrams. These diagrams allow for the simultaneous variation of two 
+variables, say 𝑥𝑖
+ and 𝑥𝑗, in the region [𝑥−
+𝑖 ,𝑥+
+𝑖 ] × [𝑥−
+𝑗 ,𝑥+
+𝑗 ]. The diagram 
+then displays which is the preferred alternative at each point in the 
+region. We refer to Borgonovo (2023) for additional details on two-way 
+sensitivity diagrams.
+A delicate step in building a tornado diagram or in performing a 
+one-way sensitivity analysis, the choice of the input variation ranges 
+367 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 10.  Spiderplot representing the dependence of the expected utility of Expansion on the ten inputs of Table  1.
+plays a crucial role. While this choice does not imply the assignment 
+of distributions, the ranges should be carefully assessed to allow for 
+a thorough inspection of the model behavior and, to the best of the 
+decision analyst’s knowledge, to capture the entire set of values that 
+the input can assume. (For a more general discussion of this issue in 
+the assessment of marginal sensitivity analysis, we refer to Borgonovo 
+et al. (2025).)
+Thus far,  we have discussed sensitivity analysis under a determin
+istic settings, in which one input varies while the others remain fixed. 
+However, for decision-making under risk, a relevant sensitivity question 
+is the value of gathering new information about an uncertain input. 
+This question is answered by information value (VoI, henceforth). 
+VoI has a long tradition in DA, with the intuition dating back to an 
+unpublished note by Frank P. Ramsey (Ramsey, 1926). The notion has, 
+since then, been formalized in works such as Raiffa and Schlaifer (1961) 
+and Howard (1966) and intensively studied. Howard (1968) places a 
+special emphasis on information value analysis, regarding it as the third 
+phase of the decision-analysis process. Works such as Hilton (1981), 
+LaValle (1968a, 1968b), McCardle and Winkler (1992) discuss theoret
+ical properties, and Bratvold, Bickel, and Lohne (2009), Keisler (2014), 
+Zabeo, Keisler, Hristozov, Marcomini, and Linkov (2019) and Mykle
+bust, Eidsvik, Sperstad, and Bhattacharjya (2020) present a review of 
+applications.
+and  the preferred alternative is now conditional on 𝑍 = 𝑧. We denote 
+it as 𝑎∗∗(𝑧) . Then, consider the quantity: 
+�
+�
+∑
+𝜁(𝑧) = max
+𝑎∈𝐴
+𝑘=1
+𝐶
+∑
+𝑢(𝑐𝑘)𝑝𝑎(𝑐𝑘|𝑍 = 𝑧) −
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑎∗(𝑐𝑘) = 𝐸𝑈𝑎∗∗(𝑧) − 𝐸𝑈𝑎∗. (9)
+This quantity is either null or positive, as the preferred alternative may 
+change if 𝐸𝑈𝑎∗∗(𝑧) ≥ 𝐸𝑈𝑎∗. However, because 𝑍 = 𝑧 is just one of the 
+possible statements of the clairvoyant, we need to take the expectation 
+over all the possible statements that the clairvoyant can issue about 𝑍. 
+The VoI of 𝑍 is then defined as the expectation of Eq.  (9): 
+�
+�
+∑
+𝜀𝑍 =E𝑍[max
+𝑎∈𝐴
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑖(𝑐𝑘|𝑍)] − 𝐸𝑈𝑎∗.
+(10)
+The VoI as defined in Eq.  (10) is an expected utility increase. We may 
+also define VoI as a buying price (Howard, 1966, 1968). Let 𝑏 be the 
+buying price of the information and, for simplicity, let us assume that 
+the consequences 𝑐𝑘
+ are measured in monetary amounts. Given a price 
+�
+�, Eq. (10) becomes 
+�
+�
+∑
+𝜀𝑍(𝑏) = E𝑍[max
+𝑎∈𝐴
+𝑘=1
+𝑢(𝑐𝑘 − 𝑏)𝑝𝑖(𝑐𝑘|𝑍)] − 𝐸𝑈𝑎∗.
+(11)
+The VoI is then the value of 𝑏 that makes us indifferent between 
+buying or not the information. It is the value that solves by the implicit 
+equality: 
+To define VoI, we rewrite Eq. (1) in terms of finding the alternative 
+in 𝖠 that maximizes the decision-maker’s expected utility: 
+�
+�
+∑
+max
+𝑎∈𝖠
+{𝐸𝑈𝑎} = max
+𝑎∈𝐴
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑎(𝑐𝑘).
+(6)
+Let 𝑎∗ be a preferred alternative (it can be unique or the decision-maker 
+can be indifferent among some alternatives). Then the quantity 
+�
+�
+∑
+𝐸𝑈𝑎∗ =
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑎∗(𝑐𝑘)
+(7)
+is the expected utility of the preferred alternative and the value of 
+the decision problem with the current degree of belief.  Suppose a 
+clairvoyant can give us perfect information about an uncertain quantity 
+�
+� that is related to the decision-problem (Howard, 1966, 1968). The 
+clairvoyant may tell us any of the possible realizations of 𝑍 and suppose 
+we learn that 𝑍 = 𝑧. The decision-problem in Eq.  (1) becomes 
+�
+�
+∑
+max
+𝑎∈𝐴
+{𝐸𝑈𝑎|𝑍 = 𝑧} = max
+𝑎∈𝐴
+𝑘=1
+𝑢(𝑐𝑘)𝑝𝑎(𝑐𝑘|𝑍 = 𝑧),
+(8)
+𝐶
+∑
+E𝑍[max
+𝑎∈𝐴
+𝑘=1
+𝑢(𝑐𝑘 − 𝑏)𝑝𝑖(𝑐𝑘|𝑍)] = 𝐸𝑈𝑎∗.
+(12)
+VoI can also be defined in terms of certainty equivalent increase, 
+probability price and selling price. These different forms are thor
+oughly analyzed in Hazen and Sounderpandian (1999), who show that 
+expected utility increase, certainty equivalent increase, selling price 
+of information and probability price are ordinally equivalent. In con
+trast, Hazen and Sounderpandian (1999) show that buying price and 
+expected utility increase are equivalent only if the utility function 𝑢(⋅)
+allows for constant risk aversion (linear or exponential utility). Bakır 
+and Klutke (2011) study conditions under which the three definitions 
+of VoI (the expected utility increase, the selling price and the buying 
+price) rank information sources the same.  We discuss other definitions 
+and theoretical aspects of VoI in greater extent in Section 7, while we 
+focus on the role of VoI as a sensitivity measure in the remainder of 
+this section.
+Example 12 (Example  8 Continued). Fig.  11 displays the VoI of the 
+events in the Influence Diagram of Fig.  4a (decision-tree of Fig.  7). In 
+368 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Fig. 11. Expected value of perfect information for the decision tree in Fig.  7 and influence diagram in Fig.  4a.
+this case, Eq. (10) asks us to compare the value of the decision-problem 
+in the situation of Fig.  4b, in which we make the decision after knowing 
+the outcome of a given uncertainty, and the decision-problem of Fig.  4a, 
+in which we decide without such information.
+Carbon emissions given Expansion and low demand, and carbon emis
+sions given phase out and low demand are associated with the highest 
+VoI, followed by carbon emissions given Expansion and high demand
+and carbon emissions given Phase out and high demand. Accident Given 
+Expansion and Low Demand In contrast, the VoI for learning Demand, or
+Accident Given Expansion and High Demand or Accident Given Expansion 
+and Low Demand is zero. This means that knowledge of these two 
+events does not change the preferred alternative. This result does not 
+seem satisfactory. In fact, intuitively, knowing whether there will be or 
+not a nuclear accident seems a decisive information for any nuclear 
+policy. This result suggests limitations in the present model. These 
+limitations may require revising the structure of the model or the values 
+of the assigned probabilities and utilities. These results evidence the 
+importance of the “Further Analysis?” step of the decision analysis cycle 
+in Fig.  1, and the relevance of sensitivity analysis in corroborating and 
+investigating model results.
+Felli and Hazen (1998) and Felli and Hazen (1999) are the first 
+works that propose VoI as a global sensitivity measure. Oakley (2009), 
+Oakley, Brennan, Tappenden, and Chilcott (2010), Strong and Oakley 
+(2013), Strong, Oakley, Brennan, and Breeze (2015) and Myklebust 
+et al. (2020) address several aspects related to the calculation of 
+VoI for complex computer programs, discussing the use of smoothing 
+approaches and once-through Monte Carlo designs. The formulation 
+of VoI requires building a simulator that evaluates and compares al
+ternatives, in the form of Eq.  (2).  However, in several applications, 
+analysts build the model to forecast one or more quantities of interest, 
+without a direct comparison. Regarding 𝐘 and 𝐗 as random vectors 
+on probability space (𝛺,(𝛺),P), the effect of receiving information 
+about 𝑋𝑖
+ is then quantified as follows. The marginal distribution P𝐘
+represents the current degree of belief of the decision-maker about 
+�
+�. Given 𝑋𝑖
+ the degree of belief is represented by the conditional 
+probability distribution P𝐘|𝑋𝑖
+. One can then measure the effect of 
+learning 𝑋𝑖
+ defining as information gain the quantity 
+�
+�𝑑(𝑋𝑖) = 𝑑(P𝐘,P𝐘|𝑋𝑖
+),
+(13)
+where 𝑑(⋅,⋅) is a separation measurement between probability distribu
+tions. As a result, one can define the global sensitivity measure of 𝑋𝑖
+based on 𝑑(⋅,⋅) as 
+[
+𝜉𝑑
+𝑖 = E𝑋𝑖
+]
+𝑑(P𝐘,P𝐘|𝑋𝑖
+)
+.
+(14)
+Eq. (14) is a common rationale for several global sensitivity mea
+sures (Borgonovo, Hazen, & Plischke, 2016). To illustrate, letting V[𝑌]
+denote the variance of 𝑌 and setting 𝜁𝑄𝑢𝑎𝑑(𝑋𝑖) = (𝜇𝑌 − 𝜇𝑌|𝑋𝑖
+)2∕V[𝑌], 
+we obtain as a global sensitivity measure 𝜂2
+𝑖 = E𝑋𝑖
+[𝜁𝑄𝑢𝑎𝑑(𝑋𝑖)], which is 
+Pearson’s correlation ratio (Pearson, 1905), also known as first order 
+Sobol’ index (Homma & Saltelli, 1996).
+Several global sensitivity measures in the common rationale of
+Eq.  (14) share a VoI interpretation. If we consider a specific decision
+making problem in which the decision-maker is asked to faithfully 
+report a statistical quantity of the quantity of interest (e.g., the mean 
+value or a quantile or the density of 𝑌), then the information value 
+under this reporting problem is a global sensitivity measure in the 
+common rationale (see Borgonovo et al. (2021) for the proof). Notable 
+examples are the Pearson correlation ratio and the mutual information, 
+which are information value under a quadratic score and a logarithmic 
+score on densities, respectively. For greater details on scoring functions, 
+we refer to Gneiting and Raftery (2007) and on global sensitivity 
+measures under scoring rules to Borgonovo et al. (2021) and Fissler 
+and Pesenti (2023).
+We conclude by recalling two graphical representations associated 
+with the visualization of VoI. The first is represented by Javelin dia
+grams, introduced in Felli and Hazen (2004), as a way to generalize 
+tornado diagrams to display also VoI. The second is the recent no
+tion of information density (Hazen, Borgonovo, & Lu, 2023), whose 
+associated graphical representation complements the indications of 
+VoI  by displaying the range where an uncertain variable becomes 
+informative (Hazen et al., 2023).
+7. Information acquisition
+The DA field has developed a systematic and rigorous treatment 
+of information acquisition under uncertainty to help guide decision
+makers. Should a patient undergo costly diagnostic testing before 
+surgery? Should a pharmaceutical company collect more information 
+about the potential market size for the drug before investing in research 
+and development for a chemical compound? The question of whether 
+to gather further information before a decision is crucial when decision
+makers operate under uncertainty. Both research on VoI and research 
+on dynamic information-gathering policies have been multidisciplinary 
+and have found audiences in various outlets. We first review the work 
+on VoI as classically applied to a single downstream decision and 
+discuss its properties, as comparing VoI against the cost of information 
+helps the DM with information acquisition decisions, followed by the 
+literature on dynamic information-gathering policies with an explicit 
+information-gathering action.
+7.1. Voi for a single downstream decision
+There are several measures for VoI used in the literature as we out
+lined in Section 6. The VoI, regardless of how it is measured, is always 
+non-negative in the absence of competition because the decision-maker 
+can always ignore the information (see, for example, Levine & Pon
+ssard, 1977; Sakai, 1985, for counterexamples in competitive settings) 
+and higher for an increase in the informativeness of the source in 
+the sense of Blackwell (1951). Consequently, the expected value of 
+perfect information, where the decision-maker learns the underlying 
+state perfectly, is always an upper bound for the value of imperfect (or 
+369 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+sampling) information where the decision-maker observes information 
+that is correlated with the underlying state.
+Below, we list factors VoI is sensitive to, provide references for 
+counterexamples for general properties with respect to these factors, 
+and offer a summary of results that were obtained in special cases.
+Flexibility. Hilton (1981) shows that there is no general monotonic 
+relation between VoI and action flexibility, which is defined as the pos
+sibility of adding and/or eliminating an action from the set of actions 
+available to the decision-maker. Merkhofer (1977) shows the expected 
+value of perfect information in a quadratic decision problem increases 
+in action flexibility. Jones and Ostroy (1984) considers a simple se
+quential setting (two actions and three periods) and studies conditions 
+under which increasing the variability of the decision-maker’s beliefs 
+increases the value of flexible initial positions.
+Risk aversion. The relationship between risk aversion and VoI is per
+haps the connection that is most extensively studied despite the ab
+sence of a general monotone relationship (Hilton, 1981). Freixas and 
+Kihlstrom (1984) and Willinger (1989) show information demand may 
+decrease with the degree of risk aversion. Ohlson (1975) studies a one
+period portfolio selection problem and shows that the more risk averse 
+an investor is, the less they are willing to pay in order to move from 
+a more preferred information source to a less preferred one as long as 
+the investment risks are small. Mehrez (1985) studies an investment 
+problem and shows that the expected value of perfect information 
+for a risk-neutral decision-maker is an upper bound for the value of 
+information for a risk-averse decision-maker if the expected payoff of 
+the investment is negative. Abbas, Bakır, Klutke, and Sun (2013) also 
+study an investment problem and show that if initial deterministic 
+wealth is the same, the value of perfect information decreases with 
+risk aversion when a priori decision is to reject and increases with risk 
+aversion when a priori decision is to accept the investment.
+Wealth. VoI is invariant with respect to wealth for utility functions 
+that exhibit constant risk aversion, and there is no general monotonic 
+relationship between wealth and VoI (LaValle, 1968a). Morris (1974) 
+considers a decision-maker with a logarithmic utility function who is 
+considering a simple portfolio allocation problem and shows there is 
+a threshold wealth level below which it is not optimal to purchase 
+the information. Ohlson (1975) studies conditions under which VoI 
+increases in wealth in a one-period portfolio selection problem. Bell 
+(1988) shows that a decision-maker may be better off by engaging in 
+an independent side bet before choosing between two alternatives, even 
+if the side bet is not attractive in its own right. Resolution of this side 
+bet (by, for example, receiving perfect information about its outcome) 
+creates value for the decision-maker because the value of information 
+is always positive and may increase the value of the alternatives to the 
+decision-maker.
+Changes in prior distribution. Gould (1974) shows that while a mean
+preserving increase in risk in the Rothschild-Stiglitz sense (Rothschild 
+& Stiglitz, 1978) does not necessarily increase VoI in general, it does 
+so when the payoff is linear in the uncertainty. In response to Gould 
+(1974), Laffont (1976) explores other definitions of increase in risk and 
+their effects on the value of information. Hess et al. (1982) considers a 
+concave payoff function and studies conditions under which an increase 
+in risk in the Rothschild-Stiglitz sense increases VoI.
+Additivity and dependent information sources. Samson, Wirth, and Rickard 
+(1989) shows that VoI is not necessarily additive over the multi
+ple sources of uncertainty, even when the uncertainties are inde
+pendent. Keisler (2005) considers the conditions under which VoI 
+in two-action linear loss problems with Normal priors is superad
+ditive when the two uncertainties in the problem are independent. 
+A related research stream considers multiple dependent information 
+sources: Clemen and Winkler (1985) studies the impact of dependence 
+on the precision and VoI, where different sources of information 
+are represented using a conjugate multivariate Normal model, and 
+uses the newsvendor problem to demonstrate that even when the 
+number of information sources goes to infinity, the total value the 
+decision-maker obtains from positively correlated information sources 
+can stay below the value of perfect information. Portfolio problems 
+are another application where the effect of dependence on VoI can 
+be studied. Bhattacharjya, Eidsvik, and Mukerji (2013) provides an 
+analytical representation of the expected value of perfect information in 
+a multivariate Normal setting where a decision-maker chooses a project 
+from a set of available projects whose values are probabilistically 
+dependent and provides comparative statics.
+Number of observations sampled. The marginal value of information, 
+in other words, the increase in expected value as the decision-maker 
+gathers one more observation, has been shown not to have diminishing 
+returns in general (Radner & Stiglitz, 1984). Baker (2006) considers 
+a risk-neutral decision-maker interested in a single risky project, who 
+is trying to minimize a quadratic loss in a model where the sampling 
+distribution and the prior information are modeled using a Normal 
+distribution and shows that VoI exhibits decreasing marginal value. 
+Other settings where the sampling distribution is from an exponen
+tial family and the loss function is convex and symmetric are also 
+discussed. Frazier and Powell (2010) argues that in ranking and se
+lection problems where a risk-neutral decision-maker tries to allocate 
+the information collection budget optimally to choose the best among 
+multiple alternatives, VoI is eventually concave when the number of 
+measurements of each alternative is large enough. In their model, a 
+multivariate normal sampling distribution is used together with prior 
+beliefs characterized by independent Normal distributions.
+In addition to the factors listed above, previous work has identified 
+the indifference between actions a priori as the point at which VoI is 
+maximized. Mehrez and Stulman (1982) studies the decision to accept 
+or reject a risky project and shows that VoI decreases as the mean 
+of the uncertain project value shifts away from zero. If the mean of 
+the uncertain project is 0, the decision-maker is indifferent between 
+accepting and rejecting the project, and VoI is maximized. Delquié 
+(2008) considers the choice between two alternatives with uncertain 
+payoffs in the presence of background risk and studies the expected 
+value of a single information source that provides information on both 
+alternatives. VoI is maximized when the decision-maker is indiffer
+ent between the two risky alternatives. Bhattacharjya et al. (2013) 
+considers observing the project values for a subset of the available 
+projects in a portfolio problem with dependent projects. Under risk 
+neutrality and using a multivariate Gaussian distribution as the joint 
+probability density function for the available projects, the value of 
+observing the actual profits for a subset of the projects is maximized 
+when the prior means of all projects are equal to zero, i.e., when 
+the decision-maker is indifferent between accepting and rejecting each 
+project. Sun, Hupman, and Abbas (2021) studies a risk-neutral firm 
+uncertain about demand who can decide on one of two possible prices. 
+Under certain assumptions about the demand uncertainty and prior 
+beliefs, they obtain a closed-form representation of VoI and show that 
+it is maximized at the demand elasticity where the firm is indifferent 
+between the two prices.
+7.2. Sequential information acquisition
+There are various sequential problems where the decision-makers 
+need to consider how to collect information optimally. Information 
+gathering is generally costly, but additional information can help the 
+decision-maker to reduce their uncertainty and make better decisions 
+downstream. An application that has received interest in the DA com
+munity is technology adoption and how a decision-maker should op
+timally gather information about an innovation. The decision-maker 
+needs to decide whether to adopt (or reject) a technology of uncertain 
+value today or wait and gather additional information that will help up
+date the decision-maker’s beliefs using Bayes’ rule. The decision-maker 
+370 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+will face the same decision in the next period. These problems are an 
+example of partially observed Markov decision processes introduced in 
+Section 4.3 and they can be thought of as a generalization of the two
+action problems that decision analysts consider in the study of VoI as 
+summarized in Section 7.1.
+Jensen (1982) uses a Bernoulli distribution with an unknown suc
+cess parameter to model the information-generating process. The suc
+cess parameter can take two possible values and is used to model 
+the uncertainty in the technology value. The decision-maker decides 
+whether to adopt or wait and gather costless information each period in 
+an infinite-horizon problem. The optimal policy is a threshold-type pol
+icy: if the decision-maker’s belief on the high value of the technology, 
+which is also the posterior mean, is above a certain threshold, it is opti
+mal to adopt. McCardle (1985) introduces information costs, an explicit 
+reject option, and more general information-generating processes and 
+confirms the existence of a threshold-type optimal policy. Lippman and 
+McCardle (1987) focuses on the case when the technology is modeled 
+as the unknown mean of a Normal distribution and studies the effect 
+of cheaper, better, and faster information.
+A stream of follow-up research considers the robustness of the 
+threshold policy structure in similar settings: If the decision-maker 
+has access to both a costless and a costly information source, Jensen 
+(1988) shows that the threshold structure of the optimal policy found 
+in the earlier models may not hold. Lippman and McCardle (1991) 
+embed the uncertainty resolution problem of a single technology in a 
+search problem among infinitely many technologies. The optimal policy 
+continues to have the threshold structure of the uncertainty resolution 
+problem with the rejection value equal to the value that would be 
+generated from continuing the search. Ulu and Smith (2009) generalize 
+the threshold structure to settings where the firm’s current beliefs are 
+not necessarily represented by the mean of the belief distribution and 
+the number of observations already collected. Smith and Ulu (2017) 
+study the problem from the perspective of a risk-averse decision-maker 
+and show that the threshold structure of the optimal policy continues 
+to exist if the decision-maker is not too risk-averse. Baucells and Zorc 
+(2023) consider a setting where a decision-maker engages in a costly 
+search where each observation provides information on the mean and 
+variance of a Normal data-generating process. They prove the optimal
+ity of a standardized threshold rule: stop if and only if the standardized 
+value of the current offer is sufficiently high relative to the standardized 
+search cost.
+DA researchers have studied other applied problems with an ex
+plicit information-gathering decision: Kornish and Keeney (2008) an
+alyze the annual influenza vaccine composition decision: deciding be
+tween strains of the virus to include in the current period or deferring 
+the decision to gather more information. Alizamir, De Véricourt, and 
+Sun (2013) consider how congestion can affect information gathering 
+about a sequence of random decision tasks a decision-maker faces. 
+The decision-maker manages the workload first by making a decision 
+without gathering information to release some congestion and later, by 
+aborting the current search and deciding based on the updated belief.
+OR techniques, including dynamic programming and partially ob
+served Markov decision processes (see, for example, Lovejoy, 1987, 
+1991; Smallwood & Sondik, 1973), are used extensively by researchers 
+to study the properties of optimal information-gathering decisions. The 
+collection of papers summarized in this section demonstrates how the 
+derivation of information value, one of the central topics in DA, can 
+be applied to more complex and realistic problems organizations and 
+decision-makers face. We expect that future research on this topic will 
+continue to consider the benefit of learning in problems possibly with
+out an explicit information gathering option, where decision-makers 
+deciding on, for example, where to explore (Bickel & Smith, 2006; 
+Brown & Smith, 2013), procurement quantities (Ding, Puterman, & Bisi, 
+2002), pricing (Aviv & Pazgal, 2005; Harrison, Keskin, & Zeevi, 2012) 
+or product assortments (Caro & Gallien, 2007) obtain information 
+about the uncertain state of the world. Such problems provide a rich 
+environment where researchers can derive insights into the exploration 
+versus exploitation trade-off faced by the decision-makers.
+8. Conclusions
+This work has focused on selected DA methods and techniques in 
+the last fifty years. This period encompasses almost the entire lifetime 
+of the formalized study of DA. We have described developments in 
+the past, and we look forward to seeing the continuation in the next 
+fifty years. We anticipate that many of these investigations will be 
+connected to artificial intelligence (AI), which can be applied in all six 
+phases of Clemen’s DA process.  For example, Stødle, Flage, Guikema, 
+and Aven (2024) and Collier, Gruss, and Abrahams (2024) describe 
+using large language models (LLMs) to identify risks associated with 
+a written description of a problem; such LLMs could similarly be used 
+to guide decision-makers through a creative process to expand their 
+set of alternatives. As AI technologies advance, it is reasonable to think 
+that machine learning will be used to create graphical models, Bayesian 
+networks and influence diagrams, from data (Zeng, Gimenez, Burnside, 
+Rubin, & Shachter, 2019).
+In future research, value-focused thinking (VFT) methods should 
+be tailored for diverse decision situations, including those involving 
+collective decision-making. Assessing the efficacy and consequences 
+of VFT interventions is crucial at both the individual and organiza
+tional levels, initially through experimental studies and subsequently 
+in real-world settings. The intersection with AI presents a primary 
+area for exploration, with the aim to investigate how AI can support 
+the decision-maker and DA in the various problem structuring tasks. 
+Examples of potential research questions include AI’s capability and 
+reliability in executing subtasks in problem structuring, optimization 
+of the interface between decision-makers, analysts, and AI, and the AI’s 
+ability, alongside VFT, to structure decision contexts compatibly with 
+preferences.
+Similarly, recent literature is highlighting that AI tools need to be 
+interpretable and clearly explained to be successfully used by decision
+makers (Bock et al., 2023). AI also has a lot of potential in improving 
+how decision analysts quantify uncertainty and how those tools can 
+be integrated not solely on the uncertainty quantification component 
+but the entire decision-making process as well. In terms of uncertainty 
+quantification, AI can improve the elicitation process by improving 
+fusion-based models that incorporate information from various sources 
+like databases, images, videos, and text. In addition, uncertainty quan
+tification can also be improved as AI tools learn to transfer knowledge 
+from one domain to another related domain. This would be important 
+in quantifying uncertainty when data is limited or the context is novel.
+There is also an increased awareness that tasks that concern explain
+ability are, in fact, common between sensitivity analysis and machine 
+learning (Molnar, Koenig, Bischl, & Casalicchio, 2020). We expect an 
+increasing number of works that create join paths between machine 
+learning and DA in various sensitivity analysis settings, such as fac
+tor prioritization (see the very recent (Borgonovo, Figalli, Plischke, 
+& Savaré, 2024) suggesting the use of optimal transport theory for 
+creating global sensitivity measures), and direction of impact.
+As AI becomes more embedded in decision-making, it will not only 
+rely on existing research on information acquisition for automated 
+information gathering and decision-making; AI will also provide in
+teresting directions to expand research on information acquisition to 
+possibly consider the biases, lack of transparency, and issues around 
+explainability in this fast and often cheap information source. We ex
+pect that AI will continue to improve and enhance its formal reasoning, 
+but humans will be responsible for providing their values and beliefs 
+for decision-making, and to ensure that AI is behaving ethically and in 
+the interests of humanity. We believe that DA skills are essential to that 
+task.
+In the next fifty years, as in the previous fifty years, the questions 
+that decision analysts tackle need to adapt to reflect new technolo
+gies, societal changes, and other progressions in the developing world. 
+Although the questions will evolve, we anticipate that the core ideas 
+discussed in this paper, such as value-focused thinking, uncertainty 
+371 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+quantification, sensitivity analysis, and information acquisition will 
+persevere as key tenets of the DA process. We believe that the essential 
+concepts developed in the past fifty years of decision analysis will prove 
+useful as we build new tools to answer the important questions that 
+society will face in the next fifty years.
+CRediT authorship contribution statement
+Emanuele Borgonovo: Writing – review & editing, Writing – orig
+inal draft, Conceptualization. Victor Richmond R. Jose: Writing – 
+review & editing, Writing – original draft, Conceptualization. Morgan 
+Knowlton: Writing – review & editing, Writing – original draft, Con
+ceptualization. Ross Shachter: Writing – review & editing, Writing – original draft, Conceptualization. Johannes Ulrich Siebert: Writ
+ing – review & editing, Writing – original draft, Conceptualization. 
+Canan Ulu: Writing – review & editing, Writing – original draft, 
+Conceptualization.
+Appendix A. Supplementary data
+Supplementary material related to this article can be found online 
+at https://doi.org/10.1016/j.ejor.2025.05.023.
+References
+Abbas, A. E. (2009). A Kullback–Leibler view of linear and log-linear pools. Decision 
+Analysis, 6(1), 25–37.
+Abbas, A. E., Bakır, N. O., Klutke, G.-A., & Sun, Z. (2013). Effects of risk aversion on 
+the value of information in two-action decision problems. Decision Analysis, 10(3), 
+257–275.
+Abdellaoui, M., & Wakker, P. P. (2020). Savage for dummies and experts. Journal of 
+Economic Theory, [ISSN: 00220531] 186, Article 104991.
+Adelman, L., Sticha, P. J., & Donnell, M. L. (1986). An experimental investigation of the 
+relative effectiveness of two techniques for structuring multiattributed hierarchies. 
+Organizational Behavior and Human Decision Processes, [ISSN: 0749-5978] 37(2), 
+188–196.
+Alencar, M. H., Priori, L., Jr., & Alencar, L. H. (2017). Structuring objectives based on 
+value-focused thinking methodology: Creating alternatives for sustainability in the 
+built environment. Journal of Cleaner Production, [ISSN: 0959-6526] 156, 62–73.
+Alizamir, S., De Véricourt, F., & Sun, P. (2013). Diagnostic accuracy under congestion. 
+Management Science, 59(1), 157–171.
+Andersen, S. K., Olesen, K. G., Jensen, F. V., & Jensen, F. (1989). HUGIN–a shell for 
+building belief universes for expert systems. In 11th international joint conference on 
+artificial intelligence (pp. 1080–1085).
+Anderson, E. A. (1992). Decision-making style: Impact on satisfaction of the commuter 
+couples’ lifestyle. Journal of Family and Economic Issues, [ISSN: 1573-3475] 13(1), 
+5–21.
+Anderson, E., Chen, B., & Shao, L. (2022). Capacity games with supply function 
+competition. Operations Research, 70, 1969–1983.
+Anderson, R. D., & Vastag, G. (2004). Causal modeling alternatives in operations 
+research: Overview and application. European Journal of Operational Research, [ISSN: 
+03772217] 156(1), 92–109.
+Appunn, K. (2021). German 2030 power use forecast up due to heat pumps, e-cars and 
+hydrogen. Clean Energy Wire.
+Arieli, I., Babichenko, Y., & Smorodinsky, R. (2018). Robust forecast aggregation. 
+Proceedings of the National Academy of Sciences, 115(52), E12135–E12143.
+Armstrong, J. S. (2001). Evaluating forecasting methods. In Principles of forecasting: A 
+handbook for researchers and practitioners (pp. 443–472). Springer.
+Aspinall, W. (2010). A route to more tractable expert advice. Nature, 463(7279), 
+294–295.
+Ateca-Amestoy, V., & Prieto-Rodriguez, J. (2013). Forecasting accuracy of behavioural 
+models for participation in the arts. European Journal of Operational Research, 
+229(1), 124–131.
+Athanasopoulos, G., Hyndman, R. J., Kourentzes, N., & Panagiotelis, A. (2023). Forecast 
+reconciliation: A review. International Journal of Forecasting.
+Aubert, A. H., McConville, J., Schmid, S., & Lienert, J. (2022). Gamifying and evaluating 
+problem structuring: A card game workshop for generating decision objectives. 
+EURO Journal on Decision Processes, [ISSN: 21939438] 10, Article 100021.
+Aviv, Y., & Pazgal, A. (2005). A partially observed Markov decision process for dynamic 
+pricing. Management Science, 51(9), 1400–1416.
+Baker, E. (2006). Increasing risk and increasing informativeness: Equivalence theorems. 
+Operations Research, 54(1), 26–36.
+Bakır, N. O., & Klutke, G.-A. (2011). Information and preference reversals in lotteries. 
+European Journal of Operational Research, 210(3), 752–756.
+Ball, D. R., Deshmukh, A., & Kapadia, N. (2015). An options-based approach to 
+coordinating distributed decision systems. European Journal of Operational Research, 
+240, 706–717.
+Bansal, S., & Gutierrez, G. J. (2020). Estimating uncertainties using judgmental forecasts 
+with expert heterogeneity. Operations Research, 68(2), 363–380.
+Bassamboo, A., Cui, R., & Moreno, A. (2015). Wisdom of crowds in operations: 
+Forecasting using prediction markets. Working Paper. Available at SSRN 2679663.
+Bates, J. M., & Granger, C. W. (1969). The combination of forecasts. Journal of the 
+Operational Research Society, 20(4), 451–468.
+Baucells, M., & Sarin, R. (2012). Engineering happiness: A new approach for building a 
+joyful life. Berkeley: University of California Press, ISBN: 9780520951426.
+Baucells, M., & Sarin, R. K. (2013). Determinants of experienced utility: Laws and 
+implications. Decision Analysis, [ISSN: 1545-8504] 10(2), 135–151.
+Baucells, M., & Zorc, S. (2023). Search in the dark: The normal case. Darden Business 
+School Working Paper.
+Bell, D. E. (1988). The value of pre-decision side bets for utility maximizers. 
+Management Science, 34(6), 797–800.
+Bell, D. E., Raiffa, H., & Tversky, A. (1988). Decision making: Descriptive, normative, and 
+prescriptive interactions. Cambridge University Press, ISBN: 9780521368513.
+Bernardo, H., Gaspar, A., & Henggeler Antunes, C. (2018). A combined value focused 
+thinking-soft systems methodology approach to structure decision support for en
+ergy performance assessment of school buildings. Sustainability, [ISSN: 2071-1050] 
+10(7), 2295.
+Bhattacharjya, D., Eidsvik, J., & Mukerji, T. (2013). The value of information in 
+portfolio problems with dependent projects. Decision Analysis, 10(4), 341–351.
+Bhattacharjya, D., & Shachter, R. D. (2007). Evaluating influence diagrams with 
+decision circuits. In Proceedings of the 23rd conference on uncertainty in artificial 
+intelligence (pp. 9–16).
+Bhattacharjya, D., & Shachter, R. (2012). Formulating asymmetric decision problems 
+as decision circuits. Decision Analysis, 9, 138–145.
+Bhattacharjya, D., Sudarshan, A., Tuljapurkar, S., Shachter, R., & Feldman, M. 
+(2008). How can economic schemes curtail the increasing sex ratio at birth in 
+China? Demographic Research, 19, 1831–1850.
+Bhola, B., Cooke, R., Blaauw, H., & Kok, M. (1992). Expert opinion in project 
+management. European Journal of Operational Research, 57(1), 24–31.
+Bickel, J., & Smith, J. (2006). Optimal sequential exploration: A binary learning model. 
+Decision Analysis, 3(1), 16–32.
+Blackwell, D. (1951). The comparison of experiments. In Proc. second berkeley sympos. 
+math. statist. probab. (pp. 93–102). University of California Press.
+Bock, K. W. D., Coussement, K., Caigny, A. D., Słowiński, R., Baesens, B., Boute, R. 
+N., Choi, T.-M., Delen, D., Kraus, M., Lessmann, S., Maldonado, S., Martens, D., 
+Óskarsdóttir, M., Vairetti, C., Verbeke, W., & Weber, R. (2023). Explainable AI for 
+operational research: A defining framework, methods, applications, and a research 
+agenda. European Journal of Operational Research, 317, 249–272.
+Bond, S. D., Carlson, K. A., & Keeney, R. L. (2008). Generating objectives: Can decision 
+makers articulate what they want? Management Science, [ISSN: 0025-1909] 54(1), 
+56–70.
+Bond, S. D., Carlson, K. A., & Keeney, R. L. (2010). Improving the generation of decision 
+objectives. Decision Analysis, [ISSN: 1545-8504] 7(3), 238–255.
+Borgonovo, E. (2017). Sensitivity analysis: An introduction for the management scientist (I 
+ed.). (p. 293). International Series in Management Science and Operations Research, 
+Springer New York.
+Borgonovo, E. (2023). Sensitivity analysis. INFORMS TutORials, forthcomin, 52–81.
+Borgonovo, E., Baucells, M., De Rosa, A., Plischke, E., Barr, J., & Rabitz, H. (2025). 
+Direction of impact for explainable risk assessment modeling. Risk Analysis.
+Borgonovo, E., Cappelli, V., Maccheroni, F., & Marinacci, M. (2018). Risk analysis and 
+decisin theory: A bridge. European Journal of Operational Research, 264, 280–293.
+Borgonovo, E., Figalli, A., Plischke, E., & Savaré, G. (2024). Global sensitivity analysis 
+via optimal transport. Management Science, (5), 3809–3828.
+Borgonovo, E., Hazen, G. B., Jose, V. R. R., & Plischke, E. (2021). Probabilistic 
+sensitivity measures as information value. European Journal of Operational Research, 
+289, 595–610.
+Borgonovo, E., Hazen, G., & Plischke, E. (2016). A common rationale for global 
+sensitivity measures and their estimation. Risk Analysis, 36, 1871–1895.
+Bottomley, P. A., & Doyle, J. R. (2013). Comparing the validity of numerical judgements 
+elicited by direct rating and point allocation: Insights from objectively verifiable 
+perceptual tasks. European Journal of Operational Research, 228(1), 148–157.
+Brandão Cavalcanti, L., Bergsten Mendes, A., & Tsugunobu Yoshida Yoshizaki, H. 
+(2017). Application of multi-attribute value theory to improve cargo delivery plan
+ning in disaster aftermath. Mathematical Problems in Engineering, [ISSN: 1024-123X] 
+2017, 1–12.
+Bratvold, R., Bickel, J., & Lohne, H. (2009). Value of information in the oil and gas 
+industry: Past, present and future. SPE Reservoir Evaluation and Engineering, 12, 
+630–638.
+Brown, A., & Reade, J. J. (2019). The wisdom of amateur crowds: Evidence from 
+an online community of sports tipsters. European Journal of Operational Research, 
+272(3), 1073–1081.
+Brown, D. B., & Smith, J. E. (2013). Optimal sequential exploration: Bandits, 
+clairvoyants, and wildcats. Operations Research, 61(3), 644–665.
+372 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Budescu, D. V., & Chen, E. (2015). Identifying expertise to extract the wisdom of 
+crowds. Management Science, 61(2), 267–280.
+Butler, A. B., & Scherer, L. L. (1997). The effects of elicitation aids, knowledge, and 
+problem content on option quantity and quality. Organizational Behavior and Human 
+Decision Processes, [ISSN: 0749-5978] 72(2), 184–202.
+Caro, F., & Gallien, J. (2007). Dynamic assortment with demand learning for seasonal 
+consumer goods. Management Science, 53(2), 276–292.
+Carvalho, A. (2016). An overview of applications of proper scoring rules. Decision 
+Analysis, 13(4), 223–242.
+Chen, S., Guo, Z., & Zhao, X. (2021). Predicting mortgage early delinquency with 
+machine learning methods. European Journal of Operational Research, 290(1), 
+358–372.
+Chen, X., Shachter, R., Kurian, A., & Rubin, D. (2017). Dynamic strategy for person
+alized medicine: An application to metastatic breast cancer. Journal of Biomedical 
+Informatics, [ISSN: 15320464] 68.
+Chew Hernández, M. L., Viveros-Rosas, L., & Velazquez-Romero, V. (2020). A novel, 
+Value-Focused-Thinking based approach for modelling agro-industrial decisions 
+under scarce information. International Journal of Industrial Research and Applied 
+Engineering, 4(2).
+Clemen, R. T. (1989). Combining forecasts: A review and annotated bibliography. 
+International Journal of Forecasting, 5(4), 559–583.
+Clemen, R. T. (1997). Making hard decisions: An introduction to decision analysis (p. 664). 
+CA, USA.: Duxbury Press, ISBN: 978-0534260347.
+Clemen, R. T., Murphy, A. H., & Winkler, R. L. (1995). Screening probability forecasts: 
+Contrasts between choosing and combining. International Journal of Forecasting, 
+11(1), 133–145.
+Clemen, R. T., & Winkler, R. L. (1985). Limits for the precision and value of information 
+from dependent sources. Operations Research, 33(2), 427–442.
+Clements, M. P., & Harvey, D. I. (2011). Combining probability forecasts. International 
+Journal of Forecasting, 27(2), 208–223.
+Coates, D., & Parshakov, P. (2022). The wisdom of crowds and transfer market values. 
+European Journal of Operational Research, 301(2), 523–534.
+Cobb, B. R., & Shenoy, P. P. (2008). Decision making with hybrid influence diagrams 
+using mixtures of truncated exponentials. European Journal of Operational Research, 
+[ISSN: 03772217] 186(1), 261–275.
+Collier, Z. A., Gruss, R. J., & Abrahams, A. S. (2024). How good are large language 
+models at product risk assessment? Risk Analysis.
+Cooke, R. (1991). Experts in uncertainty: Opinion and subjective probability in science. USA: 
+Oxford University Press.
+Coyle, R. G. (1992). The optimisation of defence expenditure. European Journal of 
+Operational Research, [ISSN: 03772217] 56(3), 304–318.
+Crönert, T., & Minner, S. (2024). Equilibrium identification and selection in finite 
+games. Operations Research, 72, 816–831.
+Cross, D., Ramos, J., Mellers, B., Tetlock, P. E., & Scott, D. W. (2018). Robust forecast 
+aggregation: Fourier 𝐿2𝐸 regression. Journal of Forecasting, 37(3), 259–268.
+Darwiche, A. (2009). Modeling and reasoning with Bayesian networks (p. 562). Cambridge 
+University Press.
+Davis-Stober, C. P., Budescu, D. V., Dana, J., & Broomell, S. B. (2014). When is a crowd 
+wise? Decision, 1(2), 79.
+de Baets, S., & Harvey, N. (2020). Using judgment to select and adjust forecasts from 
+statistical models. European Journal of Operational Research, 284(3), 882–895.
+de Finetti, B. (1937). La prevision: ses lois logiques, ses sources subjectives. Translated 
+to English by H.E. Kyburg and reprinted in Kyburg and Smokler (1964). Annales 
+de l’ Istitute Henri Poincaré, 7, 1–68.
+de Finetti, B. (1970). Logical foundations and measurement of subjective probability. 
+Acta Psychologica, 34, 129–145.
+de Finetti, B. (1981). The role of ‘Dutch books’ and ‘proper scoring rules’. The British 
+Journal for the Philosophy of Science, 32(1), 55–56.
+De Reyck, B., Degraeve, Z., & Vandenborre, R. (2008). Project options valuation 
+with net present value and decision tree analysis. European Journal of Operational 
+Research, [ISSN: 03772217] 184(1), 341–355.
+de Souza, Y. L., Moreira, M. Â. L., Silva, B. T. R. V., Belderrain, M. C. N., Cerqueira, C. 
+S., dos Santos, M., & Gomes, C. F. S. (2022). Multimethodology exploitation 
+based on value-focused thinking: Drones feasibility analysis for national defense. In 
+J. Machado (Ed.), Innovations in mechatronics engineering II (pp. 245–256). Springer, 
+ISBN: 978-3-031-09385-2.
+DeGroot, M. H., & Mortera, J. (1991). Optimal linear opinion pools. Management Science, 
+37(5), 546–558.
+Delquié, P. (2008). The value of information and intensity of preference. Decision 
+Analysis, 5(3), 129–139.
+Demirer, R., & Shenoy, P. P. (2006). Sequential valuation networks for asymmetric 
+decision problems. European Journal of Operational Research, 169(1), 286–309.
+Detwarasiti, A., & Shachter, R. D. (2005). Influence diagrams for team decision analysis. 
+Decision Analysis, 4(2), 207–228.
+Dhillon, G., Carter, L., & Abed, J. (2016). Defining objectives for securing the internet 
+of things: A value-focused thinking approach. In WISP 2016 Proceedings.
+Dillon, R. L., Lester, G., John, R. S., & Tinsley, C. H. (2012). Differentiating conflicts 
+in beliefs versus value tradeoffs in the domestic intelligence policy debate. Risk 
+Analysis, [ISSN: 1539-6924] 32(4), 713–728.
+Ding, X., Puterman, M. L., & Bisi, A. (2002). The censored newsvendor and the optimal 
+acquisition of information. Operations Research, 50(3), 517–527.
+Donalds, C., & Barclay, C. (2022). Beyond technical measures: A value-focused thinking 
+appraisal of strategic drivers in improving information security policy compliance. 
+European Journal of Information Systems, [ISSN: 0960-085X] 31(1), 58–73.
+Dyer, J. S., Lund, R. N., Larsen, J. B., Kumar, V., & Leone, R. P. (1990). A 
+decision support system for prioritizing oil and gas exploration activities. Operations 
+Research, 38(3), 386–396.
+Eckert, F., Hyndman, R. J., & Panagiotelis, A. (2021). Forecasting swiss exports using 
+Bayesian forecast reconciliation. European Journal of Operational Research, 291(2), 
+693–710.
+Ehm, W., Gneiting, T., Jordan, A., & Krüger, F. (2016). Of quantiles and expectiles: 
+Consistent scoring functions, Choquet representations and forecast rankings. Journal 
+of the Royal Statistical Society. Series B. Statistical Methodology, 78(3), 505–562.
+Enerdata (2024). Country energy demand forecast.
+Eschenbach, T. G. (1992). Spiderplots versus tornado diagrams for sensitivity analysis. 
+Interfaces, 22, 40–46.
+Eschenbrenner, B., & Brenden, R. (2022). Deriving value from big data analytics in 
+healthcare: A value-focused thinking approach. AIS Transactions on Human-Computer 
+Interaction, 14(3), 289–313.
+Espinasse, B., Picolet, G., & Chouraqui, E. (1997). Negotiation support systems: A multi
+criteria and multi-agent approach. European Journal of Operational Research, 103, 
+389–409.
+Ezbakhe, F., & Pérez-Foguet, A. (2021). Decision analysis for sustainable development: 
+The case of renewable energy planning under uncertainty. European Journal of 
+Operational Research, 291, 601–613.
+Felli, J. C., & Hazen, G. B. (1998). Sensitivity analysis and the expected value of perfect 
+information. Medical Decision Making, 18, 95–109.
+Felli, J. C., & Hazen, G. B. (1999). A Bayesian approach to sensitivity analysis. Health 
+Economics, 8, 263–268.
+Felli, J. C., & Hazen, G. B. (2004). Javelin diagrams: A graphical tool for probabilistic 
+sensitivity analysis. Decision Analysis, 1, 93–107.
+Ferretti, V., Montibeller, G., & von Winterfeldt, D. (2023). Testing the effectiveness 
+of debiasing techniques to reduce overprecision in the elicitation of subjective 
+continuous probability distributions. European Journal of Operational Research, 
+304(2), 661–675.
+Ferretti, V., Pluchinotta, I., & Tsoukiàs, A. (2019). Studying the generation of alterna
+tives in public policy making processes. European Journal of Operational Research, 
+273(1), 353–363.
+Fishburn, P. C. (1968). Utility theory. Management Science, [ISSN: 0025-1909] 14, 
+335–378.
+Fissler, T., & Pesenti, S. (2023). Sensitivity measures based on scoring functions. 
+European Journal of Operational Research, 307, 1408–1423.
+Flores, R., Forrest, D., de Pablo, C., & Tena, J. (2015). What is a good result in the 
+first leg of a two-legged football match? European Journal of Operational Research, 
+247(2), 641–647.
+Françozo, R., Paucar-Caceres, A., & Belderrain, M. C. N. (2022). Combining value
+focused thinking and soft systems methodology: A systemic framework to structure 
+the planning process at a special educational needs school in Brazil. Journal of the 
+Operational Research Society, [ISSN: 0160-5682] 73(5), 994–1013.
+Frazier, P. I., & Powell, W. B. (2010). Paradoxes in learning and the marginal value of 
+information. Decision Analysis, 7(4), 378–403.
+Freixas, X., & Kihlstrom, R. (1984). Risk aversion and information demand. In M. Boyer, 
+&R. Kihlstrom (Eds.), Bayesian models in economic theory (pp. 62–77). Amsterdam, 
+Holland: North-Holland Pub. Co..
+Gabrel, V., Murat, C., & Thiele, A. (2014). Recent advances in robust optimization: 
+An overview. European Journal of Operational Research, [ISSN: 0377-2217] 235(3), 
+471–483.
+Galton, F. (1907). Vox populi. Nature, 75(1949), 450–451.
+Geiger, D., Verma, T., & Pearl, J. (1990). Identifying independence in Bayesian 
+networks. Networks, 20(5), 507–534.
+Genest, C., & McConway, K. J. (1990). Allocating the weights in the linear opinion 
+pool. Journal of Forecasting, 9(1), 53–73.
+Genest, C., McConway, K. J., & Schervish, M. J. (1986). Characterization of externally 
+Bayesian pooling operators. The Annals of Statistics, 487–501.
+Genest, C., & Zidek, J. V. (1986). Combining probability distributions: A critique and 
+an annotated bibliography. Statistical Science, 114–135.
+Genre, V., Kenny, G., Meyler, A., & Timmermann, A. (2013). Combining expert 
+forecasts: Can anything beat the simple average? International Journal of Forecasting, 
+29(1), 108–121.
+Gettys, C. F., Pliske, R. M., Manning, C., & Casey, J. T. (1987). An evaluation of human 
+act generation performance. Organizational Behavior and Human Decision Processes, 
+[ISSN: 0749-5978] 39(1), 23–51.
+Gilardoni, G. L., & Clayton, M. K. (1993). On reaching a consensus using DeGroot’s 
+iterative pooling. The Annals of Statistics, 21(1), 391–401.
+Gneiting, T. (2011). Making and evaluating point forecasts. Journal of the American 
+Statistical Association, 106(494), 746–762.
+Gneiting, T., Balabdaoui, F., & Raftery, A. E. (2007). Probabilistic forecasts, calibration 
+and sharpness. Journal of the Royal Statistical Society. Series B. Statistical Methodology, 
+69(2), 243–268.
+373 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Gneiting, T., & Raftery, A. (2007). Strictly proper scoring rules, prediction, and 
+estimation. Journal of the American Statistical Association, 102, 359–377.
+Gneiting, T., Wolffram, D., Resin, J., Kraus, K., Bracher, J., Dimitriadis, T., Hagen
+meyer, V., Jordan, A. I., Lerch, S., Phipps, K., et al. (2023). Model diagnostics and 
+forecast evaluation for quantiles. Annual Review of Statistics and its Application, 10, 
+597–621.
+González-Ortega, J., Ríos Insua, D., & Cano, J. (2019). Adversarial risk analysis for bi
+agent influence diagrams: An algorithmic approach. European Journal of Operational 
+Research, [ISSN: 03772217] 273(3), 1085–1096.
+Gould, J. P. (1974). Risk, stochastic preference, and the value of information. Journal 
+of Economic Theory, 8(1), 64–84.
+Grant, A. M., & Ashford, S. J. (2008). The dynamics of proactivity at work. Research 
+in Organizational Behavior, [ISSN: 0191-3085] 28, 3–34.
+Greco, S., Słowiński, R., & Wallenius, J. (2024). Fifty years of multiple criteria decision 
+analysis: From classical methods to robust ordinal regression. European Journal of 
+Operational Research, 323(2), 351–377.
+Greenglass, E. R. (2002). Proactive coping and quality of life management. In Beyond 
+coping (pp. 37–62). Oxford University Press.
+Gregory, R., Failing, L., Harstone, M., Long, G., McDaniels, T., & Ohlson, D. (2012). 
+Structured decision making: A practical guide to environmental management choices. 
+John Wiley & Sons, ISBN: 9781444398533.
+Gregory, R., & Keeney, R. L. (1994). Creating policy alternatives using stakeholder 
+values. Management Science, [ISSN: 0025-1909] 40(8), 1035–1048.
+Grushka-Cockayne, Y., Jose, V. R. R., & Lichtendahl, K. C., Jr. (2017). Ensembles of 
+overfit and overconfident forecasts. Management Science, 63(4), 1110–1130.
+Guo, R., & Shenoy, P. P. (1996). A note on Kirkwood’s algebraic method for decision 
+problems. European Journal of Operational Research, [ISSN: 03772217] 93(3), 
+628–638.
+Haag, F., Zürcher, S., & Lienert, J. (2019). Enhancing the elicitation of diverse decision 
+objectives for public planning. European Journal of Operational Research, 279(3), 
+912–928.
+Hämäläinen, R. P. (1990). A decision aid in the public debate on nuclear power. 
+European Journal of Operational Research, 48(1), 66–76.
+Hämäläinen, R. P. (1991). Facts or values—how do parliamentarians and experts see 
+nuclear power? Energy Policy, 19(5), 464–472.
+Hämäläinen, R. P. (1992). Decision support for risk analysis in energy policy. European 
+Journal of Operational Research, 56(2), 172–183.
+Hammond, J. S., Keeney, R. L., & Raiffa, H. (2015). Smart choices: A practical guide 
+to making better decisions. Boston, Mass. and London: Harvard Business School and 
+McGraw-Hill, ISBN: 9781633691056.
+Harrison, J. M., Keskin, N. B., & Zeevi, A. (2012). Bayesian dynamic pricing policies: 
+Learning and earning under a binary prior distribution. Management Science, 58(3), 
+570–586.
+Haydt, G., Leal, V., & Dias, L. (2013). Uncovering the multiple objectives behind 
+national energy efficiency planning. Energy Policy, [ISSN: 0301-4215] 54, 230–239.
+Hazen, G. B., Borgonovo, E., & Lu, X. (2023). Information density in decision analysis. 
+Decision Analysis, 20, 89–108.
+Hazen, G. B., & Sounderpandian, J. (1999). Lottery acquisition versus information 
+acquisition: {p}rices and preference reversals. Journal of Risk and Uncertainty, 18, 
+125–136.
+Heckerman, D., & Shachter, R. D. (1995). Decision-theoretic foundations for causal 
+reasoning. Journal of Artificial Intelligence Research, 3, 405–430.
+Hendry, D. F., & Hubrich, K. (2011). Combining disaggregate forecasts or combining 
+disaggregate information to forecast an aggregate. Journal of Business & Economic 
+Statistics, 29(2), 216–227.
+Hess, J., et al. (1982). Risk and the gain from information. Journal of Economic Theory, 
+27(1), 231–238.
+Hilton, R. W. (1981). The determinants of information value: Synthesizing some general 
+results. Management Science, 27, 57–64.
+Höfer, T., von Nitzsch, R., & Madlener, R. (2020). Using value-focused thinking and 
+multicriteria decision making to evaluate energy transition alternatives. Decision 
+Analysis, 17(4), 330–355.
+Hollyman, R., Petropoulos, F., & Tipping, M. E. (2021). Understanding forecast 
+reconciliation. European Journal of Operational Research, 294(1), 149–160.
+Homma, T., & Saltelli, A. (1996). Importance measures in global sensitivity analysis of 
+nonlinear models. Reliability Engineering & System Safety, 52, 1–17.
+Horschig, T., & Thrän, D. (2017). Are decisions well supported for the energy transition? 
+Areview on modeling approaches for renewable energy policy evaluation. Energy, 
+Sustainability and Society, 7, 1–14.
+Howard, R. A. (1966). Decision analysis: Applied decision theory. In Proc. fourth 
+internat. conf. oper. res. New York: Wiley-Interscience.
+Howard, R. A. (1968). The foundations of decision analysis. IEEE Transactions on Systems 
+Science and Cybernetics, 4, 211–219.
+Howard, R. A. (1988). Decision analysis: Practice and promise. Management Science, 
+[ISSN: 0025-1909] 34(6), 679–695.
+Howard, R. A., & Matheson, J. E. (1984). Influence diagrams. In R. A. Howard, & J. 
+E. Matheson (Eds.), The principles and applications of decision analysis: vol. II, (pp. 
+719–762). Menlo Park, CA: Strategic Decisions Group.
+Huang, H., & Lee, T.-H. (2010). To combine forecasts or to combine information? Econo
+metric Reviews, 29(5–6), 534–570.
+Huang, C. F., & Litzenberger, R. H. (1988). Foundations for financial economics. Upper 
+Saddle River, NJ: Prentice Hall.
+Hudgens, B., Hartner, C., Adams, B., & Regnier, E. (2019). Investing in cyber defense: 
+Avalue-focused analysis of investment decisions for microgrids. In Proceedings of 
+the annual Hawaii international conference on system sciences. Hawaii International 
+Conference on System Sciences, ISBN: 9780998133126.
+Hyndman, R. J., Ahmed, R. A., Athanasopoulos, G., & Shang, H. L. (2011). Optimal 
+combination forecasts for hierarchical time series. Computational Statistics & Data 
+Analysis, 55(9), 2579–2589.
+IAEA (2024). Model for analysis of energy demand.
+Insua, D. R., Ruggeri, F., Soyer, R., & Wilson, S. (2020). Advances in Bayesian decision 
+making in reliability. European Journal of Operational Research, 282, 1–18.
+Jensen, R. (1982). Adoption and diffusion of an innovation of uncertain profitability. 
+Journal of Economic Theory, 27(1), 182–193.
+Jensen, R. (1988). Information cost and innovation adoption policies. Management 
+Science, 34(2), 230–239.
+Jeon, J., Panagiotelis, A., & Petropoulos, F. (2019). Probabilistic forecast reconciliation 
+with applications to wind power and electric load. European Journal of Operational 
+Research, 279(2), 364–379.
+Jones, R. A., & Ostroy, J. M. (1984). Flexibility and uncertainty. Review of Economic 
+Studies, 51(1), 13–32.
+Jose, V. R. R. (2010). Assessing probability distributions from data. In Wiley encyclopedia 
+of operations research and management science. Wiley Online Library.
+Jose, V. R. R. (2024). Behavioral biases in the uncertainty quantification process. In 
+F. M. Federspiel, G. Montibeller, & M. Seifert (Eds.), Bayesian decision analysis. 
+Springer.
+Jose, V. R. R., Nau, R. F., & Winkler, R. L. (2008). Scoring rules, generalized entropy, 
+and utility maximization. Operations Research, 56(5), 1146–1157.
+Jose, V. R. R., & Winkler, R. L. (2008). Simple robust averages of forecasts: Some 
+empirical results. International Journal of Forecasting, 24(1), 163–169.
+Jose, V. R. R., & Winkler, R. L. (2009). Evaluating quantile assessments. Operations 
+Research, 57(5), 1287–1297.
+Kahneman, D., & Tversky, A. (1972). Subjective probability: A judgment of 
+representativeness. Cognitive Psychology, 3(3), 430–454.
+Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under 
+risk. Econometrica, 47(2), 263–291.
+Kaplan, S., & Garrick, B. J. (1981). On the quantitative definition of risk. Risk Analysis, 
+1(1), 11–27.
+Karjalainen, T. P., Marttunen, M., Sarkki, S., & Rytkönen, A.-M. (2013). Integrating 
+ecosystem services into environmental impact assessment: An analytic–deliberative 
+approach. Environmental Impact Assessment Review, [ISSN: 0195-9255] 40, 54–64.
+Karni, E. (2008). Savage’s subjective expected utility model. In The new palgrave 
+dictionary of economics (pp. 1–5). London: Palgrave Macmillan UK.
+Keefer, D. L., Kirkwood, C. W., & Corner, J. L. (2004). Perspective on decision analysis 
+applications, 1990–2001. Decision Analysis, 1(1), 4–22.
+Keeney, R. L. (1988). Building models of values. European Journal of Operational 
+Research, [ISSN: 0377-2217] 37(2), 149–157.
+Keeney, R. L. (1992). Value-focused thinking: A path to creative decision-making. Harvard 
+University Press, ISBN: 9780674931978.
+Keeney, R. L. (1994). Using values in operations research. Operations Research, 42(5), 
+793–813.
+Keeney, R. L. (1996). Value-focused thinking: Identifying decision opportunities and 
+creating alternatives. European Journal of Operational Research, 92(3), 537–549.
+Keeney, R. L. (1999). The value of internet commerce to the customer. Management 
+Science, [ISSN: 0025-1909] 45(4), 533–542.
+Keeney, R. L. (2012). Value-focused brainstorming. Decision Analysis, [ISSN: 1545-8504] 
+9(4), 303–313.
+Keeney, R. L. (2020). Give yourself a nudge: Helping smart people make smarter personal 
+and business decisions. Cambridge University Press.
+Keeney, R. L., & von Winterfeldt, D. (1991). Eliciting probabilities from experts in 
+complex technical problems. IEEE Transactions on Engineering Management, 38(3), 
+191–201.
+Keeney, R. L., & von Winterfeldt, D. (2007). M13 practical value models.
+Keeney, R. L., & von Winterfeldt, D. (2011). A value model for evaluating homeland 
+security decisions. Risk Analysis, [ISSN: 1539-6924] 31(9), 1470–1487.
+Keisler, J. M. (2005). Additivity of information value in two-act linear loss decisions 
+with normal priors. Risk Analysis, 25(2), 351–359.
+Keisler, J. M. (2014). Value of information: Facilitating targeted information acquisition 
+in decision processes. Environment Systems and Decisions, 34, 1–2, cited By 0.
+Keisler, J., Turcotte, D. A., Drew, R., & Johnson, M. P. (2014). Value-focused 
+thinking for community-based organizations: objectives and acceptance in lo
+cal development. EURO Journal on Decision Processes, [ISSN: 21939438] 2(3–4), 
+221–256.
+Keren, G., & de Bruin, W. B. (2003). On the assessment of decision quality: 
+Considerations regarding utility, conflict and accountability. In D. Hardman, & 
+L. Macchi (Eds.), Thinking (pp. 347–363). Hoboken, NJ and Chichester: Wiley, ISBN: 
+9780471494577.
+Killemsetty, N., Johnson, M., & Patel, A. (2022). Understanding housing preferences of 
+slum dwellers in India: A community-based operations research approach. European 
+Journal of Operational Research, 298(2), 699–713.
+374 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Kim, J. H., & Pearl, J. (1983). A computational model for causal and diagnostic 
+reasoning in inference engines. In 8th international joint conference on artificial 
+intelligence.
+Kirkwood, C. W. (1993). An algebraic approach to formulating and solving large models 
+for sequential decisions under uncertainty. Management Science, 39(7), 900–913.
+Klibanoff, P., Marinacci, M., & Mukerji, S. (2005). A smooth model of decision making 
+under ambiguity. Econometrica, 73, 1849–1892.
+Koller, D., & Milch, B. (2003). Multi-agent influence diagrams for representing and 
+solving games. Games and Economic Behavior, 45(1), 181–221.
+Kornish, L. J., & Keeney, R. L. (2008). Repeated commit-or-defer decisions with a 
+deadline: The influenza vaccine composition. Operations Research, 56(3), 527–541.
+Kreps, D. M. (1988). Notes on the theory of choice (Undergroun ed.). Boulder, CO, USA: 
+WestView Press.
+Kynn, M. (2008). The ‘heuristics and biases’ bias in expert elicitation. Journal of the 
+Royal Statistical Society Series A: Statistics in Society, 171(1), 239–264.
+Laffont, J.-J. (1976). Risk, stochastic preference, and the value of information: A 
+comment. Journal of Economic Theory, 12(3), 483–487.
+Larrick, R. P. (2009). Broaden the decision frame to make effective decisions. 
+In E. A. Locke (Ed.), Handbook of principles of organizational behavior (pp. 
+461–480). Hoboken, N.J.: Wiley and Chichester : John Wiley [distributor], ISBN: 
+9780470740958.
+Lauritzen, S. L., & Nilsson, D. (2001). Representing and solving decision problems with 
+limited information. Management Science, 47(9), 1235–1251.
+Lauritzen, S. L., & Spiegelhalter, D. J. (1988). Local computations with probabilities on 
+graphical structures and their application to expert systems. Journal of the Royal 
+Statistical Society Series B, 50(2), 157–224.
+LaValle, I. (1968a). On cash equivalents and information evaluation in decisions under 
+uncertainty: Part I: Basic theory. Journal of the American Statistical Association, 63, 
+252–276.
+LaValle, I. (1968b). On cash equivalents and information evaluation in decisions under 
+uncertainty: Part II: Incremental information decisions. Journal of the American 
+Statistical Association, 63, 277–284.
+Lee, J., & Kim, M. S. (2012). Towards a framework for ubiquitous computing tech
+nologies: Analyzing users’ values using value focused thinking approach. Computer 
+Applications for Software Engineering, Disaster Recovery, and Business Continuity, 
+[ISSN: 1865-0937] 340, 452–457.
+Lejeune, M. A. (2012). Game theoretical approach for reliable enhanced indexation. 
+Decision Analysis, 9(2), 146–155.
+Levine, P., & Ponssard, J.-P. (1977). The values of information in some nonzero-sum 
+games. International Journal of Game Theory, 6, 221–229.
+Lindley, D. V. (1982). The subjectivist view of decision-making. European Journal of 
+Operational Research, [ISSN: 0377-2217] 9(3), 213–222.
+Lippman, S. A., & McCardle, K. F. (1987). Does cheaper, faster, or better imply sooner 
+in the timing of innovation decisions? Management Science, 33(8), 1058–1064.
+Lippman, S. A., & McCardle, K. F. (1991). Uncertain search: A model of search among 
+technologies of uncertain values. Management Science, 37(11), 1474–1490.
+Lipson-Smith, R., Churilov, L., Newton, C., Zeeman, H., & Bernhardt, J. (2019). A 
+framework for designing impatient stroke rehabilitation facilities: A new approach 
+using interdisciplinary value-focused thinking. HERD, 12(4), 142–158.
+Lovejoy, W. S. (1987). Some monotonicity results for partially observed Markov 
+decision processes. Operations Research, 35(5), 736–743.
+Lovejoy, W. S. (1991). A survey of algorithmic methods for partially observed Markov 
+decision processes. Annals of Operations Research, 28(1), 47–65.
+Lu, T. C., & Druzdzel, M. J. (2009). Interactive construction of graphical decision 
+models based on causal mechanisms. European Journal of Operational Research, 
+[ISSN: 03772217] 199(3), 873–882.
+Mann, L., Burnett, P., Radford, M., & Ford, S. (1997). The melbourne decision making 
+questionnaire: an instrument for measuring patterns for coping with decisional 
+conflict. Journal of Behavioral Decision Making, [ISSN: 0894-3257] 10(1), 1–19.
+Mannes, A. E. (2009). Are we wise about the wisdom of crowds? The use of group 
+judgments in belief revision. Management Science, 55(8), 1267–1279.
+Mannes, A. E., Soll, J. B., & Larrick, R. P. (2014). The wisdom of select crowds. Journal 
+of Personality and Social Psychology, 107(2), 276.
+Martin, D. M., Goldstein, J. G., Smith, D. R., Musengezi, J., Rountree, J. G., Galga
+muwa, G. A. P., Craig, A., Dietz, M., & Kerr, C. (2023). Creating conservation 
+strategies with value-focused thinking. Conservation Biology, 37(5), Article e14109.
+Marttunen, M., Haag, F., Belton, V., Mustajoki, J., & Lienert, J. (2019). Methods to 
+inform the development of concise objectives hierarchies in multi-criteria decision 
+analysis. European Journal of Operational Research, 277(2), 604–620.
+McCardle, K. F. (1985). Information acquisition and the adoption of new technology. 
+Management Science, 31(11), 1372–1389.
+McCardle, K. F., & Winkler, R. L. (1992). Repeated gambles, learning, and risk aversion. 
+Management Science, 38, 807–818.
+McConway, K. J. (1981). Marginalization and linear opinion pools. Journal of the 
+American Statistical Association, 410–414.
+McDonald, K., & Prins, R. (2019). Developing a consequence management assessment 
+framework. International Journal of Nuclear Safety and Security, [ISSN: 2043-0329] 
+1(1), 53.
+McGovern, J., Samson, D., & Wirth, A. (1994). Using case based reasoning for 
+basis development in intelligent decision systems. European Journal of Operational 
+Research, [ISSN: 03772217] 77(1), 40–59.
+McLay, L., Rothschild, C., & Guikema, S. (2012). Robust adversarial risk analysis: A 
+level-k approach. Decision Analysis, 9(1), 41–54.
+Mehrez, A. (1985). The effect of risk aversion on the expected value of perfect 
+information. Operations Research, 33(2), 455–458.
+Mehrez, A., & Stulman, A. (1982). Some aspects of the distributional properties of the 
+expected value of perfect information (EVPI). Journal of the Operational Research 
+Society, 33(9), 827–836.
+Mellers, B. A., McCoy, J. P., Lu, L., & Tetlock, P. E. (2023). Human and algorithmic 
+predictions in geopolitical forecasting: Quantifying uncertainty in hard-to-quantify 
+domains. Perspectives on Psychological Science, Article 17456916231185339.
+Merkhofer, M. W. (1977). The value of information given decision flexibility. 
+Management Science, 23(7), 716–727.
+Merrick, J. R. W., & Grabowski, M. (2014). Decision performance and safety perfor
+mance: A value-focused thinking study in the oil industry. Decision Analysis, [ISSN: 
+1545-8504] 11(2), 105–116.
+Metel, M. R. (2018). Kelly betting on horse races with uncertainty in probability 
+estimates. Decision Analysis, 15(1), 47–52.
+Methling, F., Borden, S. A., Veeraraghavan, D., Sommer, I., Siebert, J. U., von 
+Nitzsch, R., & Seidler, M. (2022). Supporting innovation in early-stage phar
+maceutical development decisions. Decision Analysis, [ISSN: 1545-8504] 19(4), 
+337–353.
+Meyer, M. A., & Booker, J. M. (2001). Eliciting and analyzing expert judgment: A practical 
+guide. SIAM.
+Mingers, J. (2011). Soft OR comes of age—but not everywhere! Omega, 39(6), 729–741.
+Mitchell, J., & Wallis, K. F. (2011). Evaluating density forecasts: Forecast combinations, 
+model mixtures, calibration and sharpness. Journal of Applied Econometrics, 26(6), 
+1023–1040.
+Mollick, E., & Nanda, R. (2016). Wisdom or madness? Comparing crowds with expert 
+evaluation in funding the arts. Management Science, 62(6), 1533–1553.
+Molnar, C., Koenig, G., Bischl, B., & Casalicchio, G. (2020). Model-agnostic feature 
+importance and effects with dependent features: A conditional subgroup approach. 
+(pp. 1–20). arXiv:2006.0462.
+Montibeller, G., & von Winterfeldt, D. (2015). Cognitive and motivational biases in 
+decision and risk analysis. Risk Analysis, [ISSN: 1539-6924] 35(7), 1230–1251.
+Morris, J. R. (1974). The logarithmic investor’s decision to acquire costly information. 
+Management Science, 21(4), 383–391.
+Müller, O., Simons, A., & Weinmann, M. (2017). Beyond crowd judgments: Data-driven 
+estimation of market value in association football. European Journal of Operational 
+Research, 263(2), 611–624.
+Mwiti, F., & Goulding, C. (2018). Strategies for community improvement to tackle 
+poverty and gender issues: An ethnography of community based organizations 
+(‘Chamas’) and women’s interventions in the Nairobi slums. European Journal of 
+Operational Research, 268(3), 875–886.
+Myklebust, H. O. V., Eidsvik, J., Sperstad, I. B., & Bhattacharjya, D. (2020). Value 
+of information analysis for complex simulator models: Application to wind farm 
+maintenance. Decision Analysis, 17, 134–153.
+Nachtmann, H., & Pohl, E. A. (2013). Transportation readiness assessment and valuation 
+for emergency logistics. International Journal of Emergency Management, [ISSN: 
+1471-4825] 9(1), 18.
+Nadkarni, S., & Shenoy, P. P. (2001). Bayesian network approach to making inferences 
+in causal maps. European Journal of Operational Research, [ISSN: 03772217] 128(3), 
+479–498.
+Nunes, S., Dhillon, G., & Caldeira, M. (2015). Value focused approach to information 
+systems risk management. CAPSI.
+Nystrup, P., Lindström, E., Pinson, P., & Madsen, H. (2020). Temporal hierarchies 
+with autocorrelation for load forecasting. European Journal of Operational Research, 
+280(3), 876–888.
+Oakley, J. (2009). Decision-theoretic sensitivity analysis for complex computer models. 
+Technometrics, 51, 121–129.
+Oakley, J., Brennan, A., Tappenden, P., & Chilcott, J. (2010). Sample sizes for Monte 
+Carlo partial EVPI calculations. Journal of Health Economics, 29, 468–477.
+O’Hagan, A., Buck, C. E., Daneshkhah, A., Eiser, J. R., Garthwaite, P. H., Jenkinson, D. 
+J., Oakley, J. E., & Rakow, T. (2006). Uncertain judgements: Eliciting experts’ 
+probabilities. John Wiley & Sons.
+Ohlson, J. A. (1975). The complete ordering of information alternatives for a class of 
+portfolio-selection models. Journal of Accounting Research, 267–282.
+O’Leary, D. E. (2017). Crowd performance in prediction of the World Cup 2014. 
+European Journal of Operational Research, 260(2), 715–724.
+Olmsted, S. M. (1983). On representing and solving decision problems (Ph.D. thesis), 
+Stanford University.
+Önkal, D., & Muradoˇglu, G. (1994). Evaluating probabilistic forecasts of stock prices in a 
+developing stock market. European Journal of Operational Research, 74(2), 350–358.
+Osei-Bryson, K.-M. (2012). A context-aware data mining process model based frame
+work for supporting evaluation of data mining results. Expert Systems with 
+Applications, [ISSN: 0957-4174] 39(1), 1156–1164.
+Palmer, T. N. (2002). The economic value of ensemble forecasts as a tool for risk 
+assessment: From days to decades. Quarterly Journal of the Royal Meteorological 
+Society, 128(581), 747–774.
+Pamučar, D. (2015). Development of an integrated transport system in distribution 
+centres: a FA’WOT analysis. Tehnicki Vjesnik-Technical Gazette, [ISSN: 13303651] 
+22(3), 649–658.
+375 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Panagiotelis, A., Gamakumara, P., Athanasopoulos, G., & Hyndman, R. J. (2023). 
+Probabilistic forecast reconciliation: Properties, evaluation and score optimisation. 
+European Journal of Operational Research, 306(2), 693–706.
+Papier, F., & Thonemann, U. W. (2021). The effect of social preferences on sales and 
+operations planning. Operations Research, 69, 1368–1395.
+Parekh, J., Jaffer, A., Bhanushali, U., & Shukla, S. (2021). Disintermediation in medical 
+tourism through blockchain technology: An analysis using value-focused thinking 
+approach. Information Technology & Tourism, [ISSN: 1943-4294] 23(1), 69–96.
+Parker, S. K., Bindl, U. K., & Strauss, K. (2010). Making things happen: A model of 
+proactive motivation. Journal of Management, 36(4), 827–856.
+Parnell, G. S., Conley, H. W., Jackson, J. A., Lehmkuhl, L. J., & Andrew, J. M. 
+(1998). Foundations 2025: A value model for evaluating future air and space forces. 
+Management Science, [ISSN: 0025-1909] 44(10), 1336–1350.
+Parnell, G. S., Hughes, D. W., Burk, R. C., Driscoll, P. J., Kucik, P. D., Morales, B. L., & 
+Nunn, L. R. (2013). Invited review-survey of value-focused thinking: Applications, 
+research developments and areas for future research. Journal of Multi-Criteria 
+Decision Analysis, [ISSN: 10579214] 20(1–2), 49–60.
+Parreiras, R. O., Kokshenev, I., Carvalho, M., Willer, A., Dellezzopolles, C. F., Nacif, D. 
+B., & Santana, J. A. (2019). A flexible multicriteria decision-making methodology to 
+support the strategic management of Science, Technology and Innovation research 
+funding programs. European Journal of Operational Research, [ISSN: 0377-2217] 
+272(2), 725–739.
+Paté-Cornell, M.-E., & Fischbeck, P. S. (1994). Risk management for the tiles of the 
+space shuttle. Interfaces, 24(1), 64–86.
+Pearl, J. (1991). Probabilistic reasoning in intelligent systems (2nd ed.). San Mateo, CA: 
+Morgan Kaufmann.
+Pearl, J. (2000). Causality: Models, reasoning, and inference. Cambridge University Press.
+Pearl, J. (2016). The sure-thing principle (pp. 1–8). Los Angeles: University of California.
+Pearson, K. (1905). On the general theory of skew correlation and non-linear regression: 
+vol. XIV, London: Dulau & Co..
+Poland, W. B., & Shachter, R. D. (1993). Mixtures of Gaussians and minimum relative 
+entropy techniques for modeling continuous uncertainties. In Uncertainty in artificial 
+intelligence: proceedings of the ninth conference (pp. 183–190). San Mateo, CA: Morgan 
+Kaufmann.
+Poleto, T., Clemente, T. R. N., de Gusmão, A. P. H., Silva, M. M., & Costa, A. P. C. S. 
+(2020). Integrating value-focused thinking and FITradeoff to support information 
+technology outsourcing decisions. Management Decision, [ISSN: 0025-1747] 58(11), 
+2279–2304.
+Powell, W. B. (2019). A unified framework for stochastic optimization. European Journal 
+of Operational Research, [ISSN: 0377-2217] 275(3), 795–821.
+Pratt, J., Raiffa, H., & Schlaifer, R. (1995). Introduction to statistical decision theory. 
+Cambridge Massachusetts (USA): MIT Press, ISBN: 978-0262662062.
+Priori, L., Alencar, M. H., & de Almeida, A. T. (2018). Coping with climate change 
+effects on urban infrastructure—problem structuring based on value-focused think
+ing methodology. Lifelong Learning and Education in Healthy and Sustainable Cities, 
+[ISSN: 2199-7381] 3–20.
+Radner, R., & Stiglitz, J. (1984). A nonconcavity in the value of information. Bayesian 
+Models in Economic Theory, 5, 33–52.
+Raiffa, H. (1968). Lecture notes in decision analysis. New York: Random House.
+Raiffa, H., & Schlaifer, R. (1961). Applied statistical decision theory. Boston: Harvard 
+University Press, Reprinted by John Wiley&Sons, 2000.
+Ramsey, F. P. (1926). Weight or the value of knowledge. (pp. 1–4). Personal Un
+published Note; Reprinted in the British Journal for the Philosophy of Science 
+(1990)-41.
+Ramsey, F. P. (1931). Truth and probability. In R. B. Braithwaite (Ed.), The foundations 
+of mathematics and other logical essays: vol. 1, (pp. 156–198). London: Kegan, Paul, 
+Trench, Trubner & Co. Ltd.
+Ranjan, R., & Gneiting, T. (2010). Combining probability forecasts. Journal of the Royal 
+Statistical Society. Series B. Statistical Methodology, 72(1), 71–91.
+Regan, P. J., & Holtzman, S. (1995). R&D Decision Advisor: An interactive approach 
+to normative decision system model construction. European Journal of Operational 
+Research, [ISSN: 03772217] 84(1), 116–133.
+Ross, D. (2024). Game theory. In Stanford encyclopedia of philosophy.
+Rothschild, M., & Stiglitz, J. E. (1978). Increasing risk: I. A definition. In Uncertainty 
+in economics (pp. 99–121). Elsevier.
+Rowe, A. J., & Mason, R. O. (1987). Managing with style: A guide to understanding, 
+assessing, and improving decision making. Jossey-Bass.
+Sahin, S. O., Ulengin, F., & Ulengin, B. (2006). A Bayesian causal map for inflation 
+analysis: The case of Turkey. European Journal of Operational Research, [ISSN: 
+03772217] 175(2), 1268–1284.
+Sakai, Y. (1985). The value of information in a simple duopoly model. Journal of 
+Economic Theory, 36(1), 36–54.
+Salo, A., Andelmin, J., & Oliveira, F. (2022). Decision programming for mixed
+integer multi-stage optimization under uncertainty. European Journal of Operational 
+Research, [ISSN: 03772217] 299(2), 550–565.
+Salo, A., Doumpos, M., Liesiö, J., & Zopounidis, C. (2024). Fifty years of portfolio 
+optimization. European Journal of Operational Research, forthcomin, N/A.
+Samson, D., Wirth, A., & Rickard, J. (1989). The value of information from multiple 
+sources of uncertainty in decision analysis. European Journal of Operational Research, 
+39(3), 254–260.
+Savage, L. J. (1971). Elicitation of personal probabilities and expectations. Journal of 
+the American Statistical Association, 66(336), 783–801.
+Savage, L. J. (1972). The foundations of statistics. Courier Corporation.
+Schwartz, S., & Griffin, T. (2012). Medical thinking: The psychology of medical judgment 
+and decision making. Springer Science & Business Media.
+Scott, S. G., & Bruce, R. A. (1995). Decision-making style: The development and 
+assessment of a new measure. Educational and Psychological Measurement, 55(5), 
+818–831.
+Selart, M., & Johansen, S. T. (2011). Understanding the role of value-focused thinking in 
+idea management. Creativity and Innovation Management, [ISSN: 1467-8691] 20(3), 
+196–206.
+Shachter, R. D. (1986). Evaluating influence diagrams. Operations Research, 34(6), 
+871–882.
+Shachter, R. D. (1999). Efficient value of information computation. In Uncertainty 
+in artificial intelligence: proceedings of the fifteenth conference (pp. 594–601). San 
+Francisco, CA: Morgan Kaufmann.
+Shachter, R. D., Andersen, S. K., & Szolovits, P. (1994). Global conditioning for 
+probabilistic inference in belief networks. In R. Lopez de Mantaras, & D. Poole 
+(Eds.), Uncertainty in artificial intelligence: proceedings of the tenth conference (pp. 
+514–522). San Mateo, CA: Morgan Kaufmann.
+Shachter, R., & Bhattacharjya, D. (2010). Dynamic programming in influence diagrams 
+with decision circuits. In Proceedings of the 26th conference on uncertainty in artificial 
+intelligence. ISBN: 9780974903965.
+Shachter, R. D., & Kenley, C. R. (1989). Gaussian influence diagrams. Management 
+Science, 35(May), 527–550.
+Shenoy, P. P. (1992). Valuation-based systems for Bayesian decision analysis. Operations 
+Research, 40(3), 463–484.
+Shenoy, P. P. (2000). Valuation network representation and solution of asymmetric 
+decision problems. European Journal of Operational Research, [ISSN: 03772217] 
+121(3), 579–608.
+Shukla, R. G., Agarwal, A., & Shekhar, V. (2021). Leveraging blockchain technology 
+for Indian healthcare system: An assessment using value-focused thinking approach. 
+Journal of High Technology Management Research, [ISSN: 1047-8310] 32(2), Article 
+100415.
+Siebert, J. U. (2016). Can novices create alternatives of the same quality as 
+experts? Decision Analysis, [ISSN: 1545-8504] 13(4), 278–291.
+Siebert, J. U. (2023). How to become your own decision architect and make better 
+career decisions.
+Siebert, J. U., Becker, M., & Oeser, N. (2023). Making a good career choice: A 
+decision–analytical intervention to enhance proactive decision–making and career 
+choice self–efficacy in high school students. Decision Sciences Journal of Innovative 
+Education, [ISSN: 1540-4595] 21(1), 10–25.
+Siebert, J. U., & Keeney, R. L. (2015). Creating more and better alternatives for 
+decisions using objectives. Operations Research, 63(5), 1144–1158.
+Siebert, J. U., & Keeney, R. L. (2020). Decisions: Problems or opportunities? How you 
+can prevent unpleasant decision situations, scientific contributions.
+Siebert, J. U., & Kunz, R. (2016). Developing and validating the multidimensional 
+proactive decision-making scale. European Journal of Operational Research, 249(3), 
+864–877.
+Siebert, J. U., Kunz, R. E., & Rolf, P. (2020). Effects of proactive decision making on 
+life satisfaction. European Journal of Operational Research, 280(3), 1171–1187.
+Siebert, J. U., Kunz, R. E., & Rolf, P. (2021). Effects of decision training on individuals’ 
+decision-making proactivity. European Journal of Operational Research, 294(1), 
+264–282.
+Siebert, J. U., & von Winterfeldt, D. (2020). Comparative analysis of terrorists’ 
+objectives hierarchies. Decision Analysis, [ISSN: 1545-8504] 17(2), 97–114.
+Siebert, J. U., von Winterfeldt, D., & John, R. (2016). Identifying and structuring the 
+objectives of the Islamic State of Iraq and the Levant (ISIL) and ots followers. 
+Decision Analysis, [ISSN: 1545-8504].
+Simon, J., Regnier, E., & Whitney, L. (2014). A value-focused approach to energy 
+transformation in the United States Department of Defense. Decision Analysis, [ISSN: 
+1545-8504] 11(2), 117–132.
+Small, C., Parnell, G., Pohl, E., Goerger, S. R., Cottam, B., Specking, E., & 
+Wade, Z. (2017). Engineered resilient systems with value focused thinking. INCOSE 
+International Symposium, [ISSN: 2334-5837] 27(1), 1371–1385.
+Smallwood, R. D., & Sondik, E. J. (1973). The optimal control of partially observable 
+Markov processes over a finite horizon. Operations Research, 21(5), 1071–1088.
+Smith, J. Q. (1989). Influence diagrams for Bayesian decision analysis. European Journal 
+of Operational Research, [ISSN: 03772217] 40(3), 363–376.
+Smith, J. Q. (1995). Handling multiple sources of variation using influence diagrams. 
+European Journal of Operational Research, [ISSN: 03772217] 86(2), 189–200.
+Smith, J. E., & Dyer, J. S. (2021). Innovations in the science and practice of decision 
+analysis: The role of management science. Management Science, 67, 5364–5378.
+Smith, C. M., & Shaw, D. (2019). The characteristics of problem structuring methods: 
+A literature review. European Journal of Operational Research, [ISSN: 0377-2217] 
+274(2), 403–416.
+Smith, J. E., & Ulu, C. (2017). Risk aversion, information acquisition, and technology 
+adoption. Operations Research, 65(4), 1011–1028.
+Smith, J., & Wallis, K. F. (2009). A simple explanation of the forecast combination 
+puzzle. Oxford Bulletin of Economics and Statistics, 71(3), 331–355.
+376 
+E. Borgonovo et al.
+European Journal of Operational Research 329 (2026) 355–377 
+Sodenkamp, M. A., & Suhl, L. (2014). A multi-criteria vendor selection and order 
+allocation GDSS using a mixed alternative and value focused thinking approach. In 
+M. Tavana (Ed.), Advances in business information systems and analytics, Analytical 
+approaches to strategic decision-making (pp. 108–138). Hershey PA: Business Science 
+Reference, ISBN: 9781466659582.
+Soja, E., Soja, P., & Kolkowska, E. (2023). Proceedings of the 56th annual Hawaii 
+international conference on system sciences. Department of IT Management, Shidler 
+College of Business, University of Hawaii.
+Stødle, K., Flage, R., Guikema, S., & Aven, T. (2024). Artificial intelligence for 
+risk analysis—A risk characterization perspective on advances, opportunities, and 
+limitations. Risk Analysis.
+Stone, M. (1961). The linear opinion pool. Annals of Mathematical Statististics, 32, 
+1339–1342.
+Strong, M., & Oakley, J. (2013). An efficient method for computing partial expected 
+value of perfect information for correlated inputs. Medical Decision-Making, 33, 
+755–766.
+Strong, M., Oakley, J. E., Brennan, A., & Breeze, P. (2015). Estimating the expected 
+value of sample information using the probabilistic sensitivity analysis sample: 
+A fast, nonparametric regression-based method. Medical Decision Making, 35, 
+570–583.
+Sun, Z., Hupman, A. C., & Abbas, A. E. (2021). The value of information for price 
+dependent demand. European Journal of Operational Research, 288(2), 511–522.
+Surowiecki, J. (2005). The wisdom of crowds. Anchor.
+Tani, N. S., & Parnell, G. S. (2013). Design creative alternatives. In Handbook of decision 
+analysis (pp. 149–165). John Wiley & Sons, Ltd.
+Tatman, J., & Shachter, R. D. (1990). Dynamic programming and influence diagrams. 
+IEEE Transactions on Systems, Man and Cybernetics, 20(2), 365–379.
+Taylor, J. W., & Jeon, J. (2018). Probabilistic forecasting of wave height for off
+shore wind turbine maintenance. European Journal of Operational Research, 267(3), 
+877–890.
+Taylor, J. W., & Taylor, K. S. (2023). Combining probabilistic forecasts of COVID-19 
+mortality in the united states. European Journal of Operational Research, 304(1), 
+25–41.
+Tong, J., Nachtmann, H., & Pohl, E. A. (2015). Value-focused assessment of cargo value 
+decreasing rates. Engineering Management Journal, [ISSN: 1042-9247] 27(2), 73–84.
+Tshering, G., & Gao, S. (2020). Understanding security in the government’s use of 
+blockchain technology with value focused thinking approach. Journal of Enterprise 
+Information Management, [ISSN: 1741-0398] 33(3), 519–540.
+Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative 
+representation of uncertainty. Journal of Risk and Uncertainty, 5, 297–323.
+Ulu, C., & Smith, J. E. (2009). Uncertainty, information acquisition, and technology 
+adoption. Operations Research, 57(3), 740–752.
+van Steen, J. F. (1987). Expert opinion use for probability assessment in safety studies: 
+Main topics and elements of an application-oriented research program. European 
+Journal of Operational Research, 32(2), 225–230.
+Viaene, S., Ayuso, M., Guillen, M., van Gheel, D., & Dedene, G. (2007). Strategies for 
+detecting fraudulent claims in the automobile insurance industry. European Journal 
+of Operational Research, 176(1), 565–583.
+von Neumann, J., & Morgenstern, O. (1944). Theory of Games and Economic Behavior. 
+Princeton, NJ.: Princeton University Press.
+von Winterfeldt, D. (1980). Structuring decision problems for decision analysis. Acta 
+Psychologica, [ISSN: 0001-6918] 45(1–3), 71–93.
+von Winterfeldt, D., & Edwards, W. (1993). Decision analysis and behavioral research.
+Wallsten, T. S., Budescu, D. V., Erev, I., & Diederich, A. (1997). Evaluating and 
+combining subjective probability estimates. Journal of Behavioral Decision Making, 
+10(3), 243–268.
+Werner, C., Bedford, T., Cooke, R. M., Hanea, A. M., & Morales-Napoles, O. (2017). 
+Expert judgement for dependence in probabilistic modelling: A systematic literature 
+review and future research directions. European Journal of Operational Research, 
+258(3), 801–819.
+Wernz, C., & Deshmukh, A. (2010). Multiscale decision-making: Bridging organizational 
+scales in systems with distributed decision-makers. European Journal of Operational 
+Research, 202, 828–840.
+White, L. (2025). Fifty years of soft operational research: The contribution of euro and 
+ejor to its foundation and development. European Journal of Operational Research, 
+(in press).
+Willinger, M. (1989). Risk aversion and the value of information. Journal of Risk and 
+Insurance, 104–112.
+Winkler, R. L. (1981). Combining probability distributions from dependent information 
+sources. Management Science, 27(4), 479–488.
+Winkler, R. L., & Clemen, R. T. (1992). Sensitivity of weights in combining forecasts. 
+Operations Research, 40(3), 609–614.
+Winkler, R. L., Grushka-Cockayne, Y., Lichtendahl, K. C., Jr., & Jose, V. R. R. 
+(2019). Probability forecasts and their combination: A research perspective. Decision 
+Analysis, 16(4), 239–260.
+Winkler, R. L., & Jose, V. R. (2008). Comments on: Assessing probabilistic forecasts 
+of multivariate quantities, with an application to ensemble predictions of surface 
+winds. Test, 17(2), 251.
+Winkler, R. L., & Jose, V. R. R. (2010). Scoring rules. In Wiley encyclopedia of operations 
+research and management science. Wiley Online Library.
+Winkler, R. L., & Poses, R. M. (1993). Evaluating and combining physicians’ prob
+abilities of survival in an intensive care unit. Management Science, 39(12), 
+1526–1543.
+Winkler, R. L., Wallsten, T. S., Whitfield, R. G., Richmond, H. M., Hayes, S. R., 
+&Rosenbaum, A. S. (1995). An assessment of the risk of chronic lung injury 
+attributable to long-term ozone exposure. Operations Research, 43(1), 19–28.
+Wright, S. (1934). The method of path coefficients. Annals of Mathematical Statistics, 5, 
+161–215.
+Zabeo, A., Keisler, J. M., Hristozov, D., Marcomini, A., & Linkov, I. (2019). Value of 
+information analysis for assessing risks and benefits of nanotechnology innovation. 
+Environmental Sciences Europe, 31, 1–8.
+Zeng, J., Gimenez, F., Burnside, E. S., Rubin, D. L., & Shachter, R. (2019). A probabilis
+tic model to support radiologists’ classification decisions in mammography practice. 
+Medical Decision Making, 39(3), 208–216.
+Zhang, B., Kang, Y., Panagiotelis, A., & Li, F. (2023). Optimal reconciliation with 
+immutable forecasts. European Journal of Operational Research, 308(2), 650–660.
+Zopounidis, C., Doumpos, M., & Fabozzi, F. J. (2014). Preface to the special issue: 60 
+years following Harry Markowitz’s contributions in portfolio theory and operations 
+research. European Journal of Operational Research, 234, 343–345.
+Zwicky, F. (1967). The morphogical approach to discovery, invention, research and 
+construction. In New methods of thought and procedure (pp. 273–297). Berlin, 
+Heidelberg: Springer.
+377 

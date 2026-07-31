@@ -1,0 +1,7 @@
+{
+  "source": {
+    "data_doi": "10.4121/a6333b17-bab2-476f-a636-61244b5c6f9e.v1"
+  },
+  "status": "Optional target-level human GL/EQ quantiles. Populate automatically from the official dataset or manually after verification.",
+  "rows": []
+}

@@ -1,0 +1,17 @@
+{
+  "method_note": "The three configurations are independent LLM assessors. They receive the same questions and study context, but use different professional perspectives. Keep the model snapshot fixed for a reproducible comparison.",
+  "experts": [
+    {
+      "name": "LLM Expert 1",
+      "profile": "Statistical hydrologist specializing in flood-frequency analysis, uncertainty quantification, and extreme-value inference."
+    },
+    {
+      "name": "LLM Expert 2",
+      "profile": "Catchment hydrologist specializing in rainfall-runoff processes, basin scaling, hydrograph timing, soils, land use, and tributary response."
+    },
+    {
+      "name": "LLM Expert 3",
+      "profile": "Flood-risk engineer specializing in design discharges, model uncertainty, extrapolation to rare events, and conservative risk assessment."
+    }
+  ]
+}

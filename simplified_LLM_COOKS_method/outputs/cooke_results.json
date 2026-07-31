@@ -1,0 +1,694 @@
+{
+  "scores": [
+    {
+      "expert": "LLM Expert 1",
+      "statistical_accuracy": 0.006289187781229111,
+      "information_all": 0.6741877630326797,
+      "information_seed": 0.8302992719783602,
+      "combined_unthresholded": 0.005221908036089729,
+      "combined_score": 0.005221908036089729,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 1,
+      "bin_q50_q95": 4,
+      "bin_above_q95": 3,
+      "weight": 0.00939645221019383
+    },
+    {
+      "expert": "LLM Expert 2",
+      "statistical_accuracy": 0.6828162249236398,
+      "information_all": 0.559675379927817,
+      "information_seed": 0.2927571000160283,
+      "combined_unthresholded": 0.19989929785253688,
+      "combined_score": 0.19989929785253688,
+      "bin_below_q05": 0,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 5,
+      "bin_above_q95": 1,
+      "weight": 0.3597045727617232
+    },
+    {
+      "expert": "LLM Expert 3",
+      "statistical_accuracy": 0.191746013717217,
+      "information_all": 1.004406959718804,
+      "information_seed": 0.6001726670674126,
+      "combined_unthresholded": 0.1150807164522068,
+      "combined_score": 0.1150807164522068,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 2,
+      "bin_q50_q95": 5,
+      "bin_above_q95": 1,
+      "weight": 0.20707956650798573
+    },
+    {
+      "expert": "LLM Expert 4",
+      "statistical_accuracy": 0.06084512551915311,
+      "information_all": 0.5623932996518418,
+      "information_seed": 0.31673818091224026,
+      "combined_unthresholded": 0.019271974374313484,
+      "combined_score": 0.019271974374313484,
+      "bin_below_q05": 3,
+      "bin_q05_q50": 3,
+      "bin_q50_q95": 4,
+      "bin_above_q95": 0,
+      "weight": 0.034678547563989526
+    },
+    {
+      "expert": "LLM Expert 5",
+      "statistical_accuracy": 0.0637361307436215,
+      "information_all": 0.7680926816617769,
+      "information_seed": 0.6016052899958444,
+      "combined_unthresholded": 0.038343993419229463,
+      "combined_score": 0.038343993419229463,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 3,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 3,
+      "weight": 0.06899728973043626
+    },
+    {
+      "expert": "LLM Expert 6",
+      "statistical_accuracy": 0.31351841945850567,
+      "information_all": 0.7480469542487742,
+      "information_seed": 0.5262253755723613,
+      "combined_unthresholded": 0.16498134802840525,
+      "combined_score": 0.16498134802840525,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 2,
+      "weight": 0.29687220487381794
+    },
+    {
+      "expert": "LLM Expert 7",
+      "statistical_accuracy": 0.01397357181070713,
+      "information_all": 1.0028550904441873,
+      "information_seed": 0.9255071150327254,
+      "combined_unthresholded": 0.012932640133230174,
+      "combined_score": 0.012932640133230174,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 3,
+      "bin_q50_q95": 2,
+      "bin_above_q95": 3,
+      "weight": 0.023271366351853538
+    }
+  ],
+  "dm_scores": [
+    {
+      "name": "GL_all",
+      "statistical_accuracy": 0.31351841945850567,
+      "information_all": 0.6550352912052637,
+      "information_seed": 0.4396264774377837,
+      "combined_score": 0.13783099835840434,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 2
+    },
+    {
+      "name": "GL_0.05",
+      "statistical_accuracy": 0.31351841945850567,
+      "information_all": 0.6506843293619937,
+      "information_seed": 0.4284264132140557,
+      "combined_score": 0.1343195719251474,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 2
+    },
+    {
+      "name": "EQ",
+      "statistical_accuracy": 0.31351841945850567,
+      "information_all": 0.6676153173493774,
+      "information_seed": 0.538963409888199,
+      "combined_score": 0.1689749564141149,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 2
+    },
+    {
+      "name": "GL_opt",
+      "statistical_accuracy": 0.6828162249236398,
+      "information_all": 0.559675379927817,
+      "information_seed": 0.2927571000160283,
+      "combined_score": 0.19989929785253688,
+      "bin_below_q05": 0,
+      "bin_q05_q50": 4,
+      "bin_q50_q95": 5,
+      "bin_above_q95": 1
+    }
+  ],
+  "weights": {
+    "GL_all": {
+      "LLM Expert 1": 0.00939645221019383,
+      "LLM Expert 2": 0.3597045727617232,
+      "LLM Expert 3": 0.20707956650798573,
+      "LLM Expert 4": 0.034678547563989526,
+      "LLM Expert 5": 0.06899728973043626,
+      "LLM Expert 6": 0.29687220487381794,
+      "LLM Expert 7": 0.023271366351853538
+    },
+    "GL_0.05": {
+      "LLM Expert 1": 0.0,
+      "LLM Expert 2": 0.37185217205016113,
+      "LLM Expert 3": 0.21407285985271274,
+      "LLM Expert 4": 0.03584967835189706,
+      "LLM Expert 5": 0.07132740030200467,
+      "LLM Expert 6": 0.30689788944322444,
+      "LLM Expert 7": 0.0
+    },
+    "EQ": {
+      "LLM Expert 1": 0.14285714285714285,
+      "LLM Expert 2": 0.14285714285714285,
+      "LLM Expert 3": 0.14285714285714285,
+      "LLM Expert 4": 0.14285714285714285,
+      "LLM Expert 5": 0.14285714285714285,
+      "LLM Expert 6": 0.14285714285714285,
+      "LLM Expert 7": 0.14285714285714285
+    },
+    "GL_opt": {
+      "LLM Expert 1": 0.0,
+      "LLM Expert 2": 1.0,
+      "LLM Expert 3": 0.0,
+      "LLM Expert 4": 0.0,
+      "LLM Expert 5": 0.0,
+      "LLM Expert 6": 0.0,
+      "LLM Expert 7": 0.0
+    }
+  },
+  "optimized_alpha": 0.6828162249236398,
+  "target_dm_quantiles": [
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_CHAUDFONTAINE",
+      "q05": 282.10133059827655,
+      "q50": 604.8316118050984,
+      "q95": 1541.2123252795577,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_CHOOZ",
+      "q05": 1078.187289388767,
+      "q50": 2174.3120738427583,
+      "q95": 4965.439653526452,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_GENDRON",
+      "q05": 307.0581074222977,
+      "q50": 749.0776757733975,
+      "q95": 1952.5373468569937,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_MARTINRIVE",
+      "q05": 186.14175215165002,
+      "q50": 469.23412892899194,
+      "q95": 1270.8721996553525,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_SALZINNES",
+      "q05": 845.393126749674,
+      "q50": 1703.0489776193629,
+      "q95": 4011.4207770006683,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_TABREUX",
+      "q05": 225.9718679780996,
+      "q50": 656.9612789707307,
+      "q95": 1722.479431384707,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_MEMBRE",
+      "q05": 62.526742419209675,
+      "q50": 192.45685187779654,
+      "q95": 582.6149973717716,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_STAH",
+      "q05": 75.5953293023019,
+      "q50": 209.4940495297145,
+      "q95": 566.3766625822419,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_MEERSSEN",
+      "q05": 385.60628065166185,
+      "q50": 946.2849785507705,
+      "q95": 2382.1931291584438,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "T1000_GOCH",
+      "q05": 154.26055629628812,
+      "q50": 445.95181188755635,
+      "q95": 1273.362882989338,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_BORGHAREN_T10",
+      "q05": 0.7116356591236195,
+      "q50": 0.8711971993994807,
+      "q95": 0.996084108581747,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_BORGHAREN_T1000",
+      "q05": 0.8283194216008024,
+      "q50": 0.970377502510836,
+      "q95": 1.1357061400788993,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_ROERMOND_T10",
+      "q05": 0.7028349692584387,
+      "q50": 0.8670035281914966,
+      "q95": 1.0094385071543965,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_ROERMOND_T1000",
+      "q05": 0.8404683673726872,
+      "q50": 0.9932284671962517,
+      "q95": 1.1947262910913048,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_GENNEP_T10",
+      "q05": 0.7004006423507895,
+      "q50": 0.8755884820909419,
+      "q95": 1.0471792761034768,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_all",
+      "item_id": "FACTOR_GENNEP_T1000",
+      "q05": 0.8451662979281581,
+      "q50": 1.0209240824895705,
+      "q95": 1.260723264485812,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_CHAUDFONTAINE",
+      "q05": 284.3882893117652,
+      "q50": 607.6319920690353,
+      "q95": 1546.9071539154272,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_CHOOZ",
+      "q05": 1082.7705118957026,
+      "q50": 2158.084266053907,
+      "q95": 4872.900345780805,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_GENDRON",
+      "q05": 310.9050567917577,
+      "q50": 756.0095035361853,
+      "q95": 1969.671887638654,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_MARTINRIVE",
+      "q05": 184.67510431817888,
+      "q50": 464.4956692723849,
+      "q95": 1257.6327052065167,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_SALZINNES",
+      "q05": 848.3604485217272,
+      "q50": 1697.8320842424955,
+      "q95": 3978.035423643412,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_TABREUX",
+      "q05": 231.1838164631978,
+      "q50": 672.3751639871913,
+      "q95": 1761.3126755496623,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_MEMBRE",
+      "q05": 63.38008813499778,
+      "q50": 194.36272199080247,
+      "q95": 587.0708258225288,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_STAH",
+      "q05": 76.74203629120319,
+      "q50": 211.72562352943126,
+      "q95": 569.5442126907571,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_MEERSSEN",
+      "q05": 393.05908706330246,
+      "q50": 963.2356326221687,
+      "q95": 2420.546366487065,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "T1000_GOCH",
+      "q05": 155.61184668671297,
+      "q50": 447.27216737791974,
+      "q95": 1277.320209823938,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_BORGHAREN_T10",
+      "q05": 0.7117971222771504,
+      "q50": 0.8707101877372753,
+      "q95": 0.9942633125901938,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_BORGHAREN_T1000",
+      "q05": 0.8285586238355613,
+      "q50": 0.970343954122385,
+      "q95": 1.1349737614125923,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_ROERMOND_T10",
+      "q05": 0.7014918169667994,
+      "q50": 0.8646863396239783,
+      "q95": 1.0063801509105357,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_ROERMOND_T1000",
+      "q05": 0.8389436109434435,
+      "q50": 0.9917923785053742,
+      "q95": 1.1935768144088017,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_GENNEP_T10",
+      "q05": 0.6968055827550417,
+      "q50": 0.8718726641407636,
+      "q95": 1.0432212238059837,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_0.05",
+      "item_id": "FACTOR_GENNEP_T1000",
+      "q05": 0.8421116432762592,
+      "q50": 1.0182536061264063,
+      "q95": 1.2589111590750408,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_CHAUDFONTAINE",
+      "q05": 231.42857142857144,
+      "q50": 550.0,
+      "q95": 1431.4285714285713,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_CHOOZ",
+      "q05": 857.1428571428572,
+      "q50": 1957.1428571428569,
+      "q95": 4914.285714285714,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_GENDRON",
+      "q05": 211.42857142857142,
+      "q50": 564.2857142857142,
+      "q95": 1540.7142857142856,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_MARTINRIVE",
+      "q05": 202.85714285714286,
+      "q50": 528.5714285714286,
+      "q95": 1508.5714285714284,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_SALZINNES",
+      "q05": 785.7142857142857,
+      "q50": 1771.4285714285713,
+      "q95": 4528.571428571428,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_TABREUX",
+      "q05": 145.71428571428572,
+      "q50": 431.42857142857144,
+      "q95": 1200.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_MEMBRE",
+      "q05": 49.99999999999999,
+      "q50": 162.85714285714283,
+      "q95": 542.8571428571428,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_STAH",
+      "q05": 64.99999999999999,
+      "q50": 188.57142857142858,
+      "q95": 570.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_MEERSSEN",
+      "q05": 438.57142857142856,
+      "q50": 1088.5714285714284,
+      "q95": 2892.8571428571427,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "T1000_GOCH",
+      "q05": 271.4285714285714,
+      "q50": 771.4285714285713,
+      "q95": 2128.5714285714284,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_BORGHAREN_T10",
+      "q05": 0.6999999999999998,
+      "q50": 0.8714285714285714,
+      "q95": 1.0185714285714287,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_BORGHAREN_T1000",
+      "q05": 0.8357142857142857,
+      "q50": 0.9785714285714285,
+      "q95": 1.1599999999999997,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_ROERMOND_T10",
+      "q05": 0.7000000000000001,
+      "q50": 0.877142857142857,
+      "q95": 1.0342857142857143,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_ROERMOND_T1000",
+      "q05": 0.8571428571428571,
+      "q50": 1.004285714285714,
+      "q95": 1.2,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_GENNEP_T10",
+      "q05": 0.7257142857142856,
+      "q50": 0.907142857142857,
+      "q95": 1.0871428571428572,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "EQ",
+      "item_id": "FACTOR_GENNEP_T1000",
+      "q05": 0.8828571428571428,
+      "q50": 1.0499999999999998,
+      "q95": 1.2714285714285714,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_CHAUDFONTAINE",
+      "q05": 600.0,
+      "q50": 1200.0,
+      "q95": 3000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_CHOOZ",
+      "q05": 2000.0,
+      "q50": 3500.0,
+      "q95": 7000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_GENDRON",
+      "q05": 600.0,
+      "q50": 1200.0,
+      "q95": 3000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_MARTINRIVE",
+      "q05": 350.0,
+      "q50": 800.0,
+      "q95": 2000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_SALZINNES",
+      "q05": 1500.0,
+      "q50": 2500.0,
+      "q95": 5000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_TABREUX",
+      "q05": 400.0,
+      "q50": 1000.0,
+      "q95": 2500.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_MEMBRE",
+      "q05": 100.0,
+      "q50": 300.0,
+      "q95": 900.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_STAH",
+      "q05": 80.0,
+      "q50": 250.0,
+      "q95": 700.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_MEERSSEN",
+      "q05": 150.0,
+      "q50": 400.0,
+      "q95": 1000.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "T1000_GOCH",
+      "q05": 60.0,
+      "q50": 200.0,
+      "q95": 600.0,
+      "unit": "m3/s"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_BORGHAREN_T10",
+      "q05": 0.7,
+      "q50": 0.85,
+      "q95": 0.95,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_BORGHAREN_T1000",
+      "q05": 0.8,
+      "q50": 0.95,
+      "q95": 1.1,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_ROERMOND_T10",
+      "q05": 0.75,
+      "q50": 0.9,
+      "q95": 1.02,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_ROERMOND_T1000",
+      "q05": 0.85,
+      "q50": 1.0,
+      "q95": 1.2,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_GENNEP_T10",
+      "q05": 0.7,
+      "q50": 0.88,
+      "q95": 1.05,
+      "unit": "dimensionless"
+    },
+    {
+      "dm": "GL_opt",
+      "item_id": "FACTOR_GENNEP_T1000",
+      "q05": 0.8,
+      "q50": 0.98,
+      "q95": 1.25,
+      "unit": "dimensionless"
+    }
+  ]
+}

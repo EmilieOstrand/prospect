@@ -1,0 +1,934 @@
+Environmental Modelling & Software 63 (2015) 24e31
+Contents lists available at ScienceDirect
+Environmental Modelling & Software
+journal homepage: www.elsevier.com/locate/envsoft
+Review
+An overview of methods to evaluate uncertainty of deterministic
+models in decision support
+Laura Uusitalo a,*, Annukka Lehikoinen b, Inari Helle c, Kai Myrberg a
+a Finnish Environment Institute SYKE, Marine Research Centre, Mechelininkatu 34a, FI-00251 Helsinki, Finland
+b University of Helsinki, Department of Environmental Sciences, Fisheries and Environmental Management Group FEM, Kotka Maritime Research Centre,
+Heikinkatu 7, FI-48100 Kotka, Finland
+c University of Helsinki, Department of Environmental Sciences, Fisheries and Environmental Management Group FEM, P.O. Box 65, FI-00014 University of
+Helsinki, Finland
+art i cle info
+Article history:
+Received 7 November 2013
+Received in revised form
+18 September 2014
+Accepted 22 September 2014
+Available online 10 October 2014
+Keywords:
+Environmental modelling
+Deterministic
+Probabilistic
+Uncertainty
+Decision support
+abstract
+There is an increasing need for environmental management advice that is wide-scoped, covering various
+interlinked policies, and realistic about the uncertainties related to the possible management actions. To
+achieve this, efficient decision support integrates the results of pre-existing models. Many environmental
+models are deterministic, but the uncertainty of their outcomes needs to be estimated when they are
+utilized for decision support. We review various methods that have been or could be applied to evaluate
+the uncertainty related to deterministic models' outputs. We cover expert judgement, model emulation,
+sensitivity analysis, temporal and spatial variability in the model outputs, the use of multiple models, and
+statistical approaches, and evaluate when these methods are appropriate and what must be taken into
+account when utilizing them. The best way to evaluate the uncertainty depends on the definitions of the
+source models and the amount and quality of information available to the modeller.
+© 2014 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND
+license (http://creativecommons.org/licenses/by-nc-nd/3.0/).
+1. Introduction
+Environmental problems like climate change, overfishing,
+erosion, and reduction of biodiversity, are typical textbook exam
+ples of “wicked problems” (Rittel and Webber, 1973; Churchman,
+1967). They are difficult to define, unique, their results are not
+true/false but rather better/worse, and the possible discrepancy
+regarding the problem or its parts can have several plausible ex
+planations. Nevertheless, many environmental problems are
+proving their urgency, and despite the difficulty, we must aim to
+find solutions to these problems.
+The research community has embraced the challenge and re
+searchers around the world are working to shed light on the
+complex interactions of the environmental systems. Modelling in
+its various forms is an increasingly popular method to approach
+these problems (e.g. Hilborn and Mangel,1997; Jackson et al., 2000;
+EPA, 2008; Aguilera et al., 2011; Laniak et al., 2013). The common
+wayto build a quantitative environmental model is to describe the
+* Corresponding author. Tel.: þ358 295 251 719.
+E-mail addresses: laura.uusitalo@iki.fi, laura.uusitalo@ymparisto.fi (L. Uusitalo),
+Annukka.lehikoinen@helsinki.fi (A. Lehikoinen), Inari.helle@helsinki.fi (I. Helle),
+kai.myrberg@ymparisto.fi (K. Myrberg).
+http://dx.doi.org/10.1016/j.envsoft.2014.09.017
+relationships between model variables using mathematical equa
+tions with deterministic values (Jackson et al., 2000). These values
+are found either in literature, by fitting equations to data, or, if no
+such information is available, through iterative search in which the
+model outputs are compared to observed system behaviour
+(Jackson et al., 2000). Modelling can clarify our understanding of
+the humanenatureinteractions, pointoutwherethelargestgapsin
+our knowledge lies, and distinguish between competing
+hypotheses.
+In natural resource management, understanding the average
+processes is often not sufficient, however, and decision-makers are
+increasingly interested to understand the uncertainties of the
+models (O'Hagan, 2012). Several divergent, imperfectly known
+processes (physical, biological and social), will affect the events,
+and it is impossible to predict with certainty what the result of each
+management decision will be (Dietz, 2003; Reichert and Borsuk,
+2005). In all non-trivial cases, in the heart of the management
+problem there is a trade-off between maximizing the human
+benefit while minimizing the harm caused to the nature and
+avoiding disastrous outcomes such as extinctions, stock collapses,
+loss of ecosystem services, etc. (Burgman, 2005; Fenton and Neil,
+2012).
+In environmental decision-making, potential risks may include
+irreversible damage such as destruction of habitats or even
+1364-8152/© 2014 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/3.0/).
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+25
+extinction of unique populations or species, or other ecologically
+severe and economically expensive consequences. The aim of
+probabilistic modelling and decision analysis is to explicitly spell
+out these risks. By evaluating the nature and extent of the un
+certainties in the system, the model can provide decision-makers
+with a realistic picture of the possible outcomes (Burgman, 2005;
+Power and McCarty, 2006). Formal decision analysis can be help
+ful in structuring the problems, integrating knowledge, and visu
+alizing the results (Kiker et al., 2005). They ease the work of
+decision-makers by helping them make consistent and justifiable
+choices. In recent decades, decision support and analysis tools have
+increasingly been applied to management of natural resources (e.g.
+Varis, 1997; Marcot et al., 2001; Borsuk et al., 2004; Dorner et al.,
+2007; McIntosh et al., 2011).
+The probabilistic, integrative decision support models can
+derive their data from three types of sources: first-hand data,
+expert knowledge, or pre-existing (probabilistic or deterministic)
+models. Of these approaches, using field-observation data is in
+many cases straightforward, and expert elicitation has been
+covered by excellent reviews, e.g. by O'Hagan (2012) and Martin
+et al. (2012). Probabilistic modelling, i.e. modelling approaches
+that incorporate uncertainty into the model calculations at all
+stages of the modelling, are increasing in popularity (e.g. Aguilera
+et al., 2011; Mantyniemi et al., 2013). Yet, a large part of existing
+ecological models does not incorporate uncertainty directly, and
+the uncertainty related to their output must be evaluated sepa
+rately. While literature exists proposing methodology to do this
+(e.g. Bates et al., 2003; Gronewold and Borsuk, 2009; Baroni and
+Tarantola, 2014; Gal et al., 2014), we are not aware of an overview
+reviewing the various methods that exist (however see Bennett
+et al. (2013) for a review of methods to evaluate the performance
+of environmental models).
+Therefore, this paper reviews methods to evaluate the uncer
+tainty that is associated with the results of deterministic models.
+The aim is to give an overview of methodology that has been or
+could be applied for this purpose, and give sufficient references so
+that worked examples of these methods can be found in the liter
+ature. In chapter 2, we explore the definition of uncertainty, in
+chapter 3, justify why uncertainty has to be accounted for in de
+cision support modelling, and in chapter 4, review various ways to
+do this. Chapter 5 draws short conclusions.
+2. What is uncertainty?
+From the management point of view, uncertainty is, quite sim
+ply, the lack of exact knowledge, regardless of what is the cause of
+this deficiency (Refsgaard et al., 2007). Each decision or set of
+decisions has associated gains or losses which are usually depen
+dent on several random factors and thus highly uncertain (Fenton
+and Neil, 2012). Typically, uncertainty is present on every step of
+the environmental management analysis, from the randomness in
+the environmental response to the society's definition of risk, op
+portunity, and whose gains or losses should be considered in
+decision-making. Burgman (2005) states that “in most circum
+stances, the best use of modelsis to interrogateoptions, resulting in
+choices that are robust to a range of assumptions and un
+certainties”. Decision analysis should aim to provide the decision
+maker with as realistic picture of the current knowledge and its
+deficiencies as possible, by utilising all the relevant information
+available. Uncertainty is often expressed in the form of probability
+distribution that indicates how likely each of the possible outcomes
+is (Fig. 1).
+Divergent, overlapping uncertainty classifications can be found
+in literature, the typology varying remarkably depending on the
+context and scope (see e.g. Regan et al., 2002; Walker et al., 2003;
+Refsgaard et al., 2007; Skinner et al., 2014). It is common to divide
+uncertainty into two or three categories according to their basic
+nature: aleatory uncertainty, i.e. inherent randomness and natural
+variability; epistemic uncertainty, resulting from imperfect
+knowledge,andlinguisticuncertainty, arising fromlanguage issues.
+The first is typically seen as irreducible, whereas the two latter can
+be quantified and reduced.
+Uncertainty stems from various sources. Following the classifi
+cation of Regan et al. (2002), uncertainty (excluding linguistic un
+certainty) can be divided into 6 classes:- Inherent randomness. However well we know the process and
+the initial (starting) conditions, we cannot be more certain of
+what the outcome will be. This randomness-type of uncertainty
+can be thought as being inherent to nature. Randomness can
+often be quantified very well, and is easy to deal with in prob
+abilistic models.- Measurement error. Measurement error causes uncertainty
+about the value of the measured quantity. The measurement
+error can be estimated by statistical methods, if several samples
+are taken. If the extent of the measurement error can be esti
+mated, it can be relatively easily dealt with in probabilistic
+models.- Systematic error in the measurements results from a bias in the
+sampling, and is more difficult to quantify, or even notice. If
+systematic error goes unnoticed, it may have cumulative effects
+in the models that are built on the data.- Natural variation. The natural systems change in time and place,
+and so do the parameters of interest. Therefore, despite
+Decrease No change Increase
+Probability
+0.0 0.2 0.4-20-10 0 10 20 30
+0.000 0.015 0.030
+Change
+Fig. 1. Probability distributions for discrete and continuous case. The distribution in the discrete case (left), states that there is 40% probability that the value will decrease and 10%
+probability that it will increase; however no change is most likely with 50% probability. The continuous probability density function (right) says, roughly, that values below zero are
+more likely than values above it, but that values around zero and slightly below are the most likely. A probability distribution always sums up to 1 (100%), stating that one of the
+outcomes covered (on the x-axis) will certainly come true. (The continuous probability density function (on the right) is a normal distribution which tails continue to both di
+rections; the axis in the Figure is cut.)
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+26
+measurements, there is always uncertainty about natural con
+ditions. This kind of uncertainty can be quantified, but it re
+quires some careful consideration; we need to estimate the
+possible range and relative probabilities of the unknown
+quantities.- Modeluncertainty. Models are always abstractions of the natural
+system. Some less important variables and interactions are left
+out, and the shapes of the functions are always abstractions of
+the real processes. Science mayalso haveinsufficient knowledge
+about the relevant processes, the shapes of the functions and
+their parameter values. Uncertainty of the model parameters
+can be accounted for inprobabilistic models much the same way
+as natural variation, with careful consideration of the range of
+possible values and their probabilities; while uncertainty about
+the model's structure, i.e. uncertainty about the cause-and
+effect relationships, is often very difficult to quantify.- Subjective judgement based uncertainty occurs due to interpre
+tation of data, especially when thedataarescarceorerrorprone.
+When constructing an environmental decision analysis model,
+many types of uncertainty are typically present, and it is often
+impossible to distinguish, let alone separate, the various types of
+uncertainty from each other conclusively. Being aware of the
+various sources of uncertainty may, however, help the modeller
+make justified decisions about how to account for this uncertainty.
+3. Accounting for uncertainty in decision support models
+Decision support models are built to help the decision-maker
+evaluate the consequences of various management alternatives
+(Borsuk et al., 2004; Fenton and Neil, 2012; Holzkamper et al.,
+2012). In order to be most useful, the decision support model
+should also include information about the uncertainties related to
+each of the decision options,asthecertaintyof thedesiredoutcome
+may be a central criterion on the selection of the management
+policy. In addition, an otherwise attractive management scheme
+may also include an increased probability of an extremely unde
+sired outcome (such as the collapse of a habitat-building species),
+and the decision maker may prefer to choose another decision
+option that reduces this risk even if the expected benefits would
+decrease as well. Estimates of the probabilities of possible out
+comes are required to evaluate these trade-offs.
+The policy and management options that are of interest to the
+decision-maker are often influenced by environmental factors
+which cover a wide range of processes and dynamic interactions in
+various temporal and geographical scales, such as short and long
+term ecosystem state, a general geographical overview and certain
+hot spots, etc., which are rarely covered by one, coordinated
+research project (Borsuk et al., 2004; Barton et al., 2012). Separate
+models describing the different parts of the system, and operating
+on different temporal and geographical scales, often exist. These
+models' outputs can be combined in the decision support model so
+that it serves as a meta-model that draws together the predictions
+of the various dynamic models and summarizes their combined
+message (Borsuk et al., 2004; Jolma et al., 2011; 2014).
+When utilizing outputs of the existing models, the decision
+support modeller may face a difficult problem, however. The
+existing models are often deterministic, giving just a single output
+value for each variable (possibly repeated over several time steps
+and spatial units), without any indication of the amount of uncer
+tainty or expected variation around this value. The modeller/ana
+lyst then needs to come up with an uncertaintyestimatetogoalong
+with each of the model predictions. This task is of crucial impor
+tance, since it has a large impact on how the decision support
+model will behave, and therefore has potential for changing the
+management recommendations that are drawn from the model.
+This problem is, to some extent, analogous to uncertainty analysis
+or sensitivity analysis of a single modelling framework: all sources
+of uncertainty need to be identified and characterized using all
+available information, including measurements, expert opinion,
+and boundary considerations (Baroni and Tarantola, 2014).
+There is, however, an additional challenge when utilizing the
+results of one model as an input in another one. It is crucial to
+understand whether the definitions of the variables in the two
+models actually are compatible or not. If the model gives an esti
+mate of Chlorophyll a concentration, what do we actually get? Is it
+the value in a specific point in time and space, or is it an estimate of
+the average Chlorophyll a concentration? If so, average of what
+exactly: over a time period in a single point in space, over a defined
+area but a single point in time, or an average over both time and
+space? These questions can be critical in correctly defining the
+probability distributions, or the uncertainties, in the probabilistic
+model. The variability present in the outcomes of the deterministic
+model may vary widely depending on the exact quantity being
+modelled, and how the probability distributions are defined based
+on that output should vary accordingly. Therefore, examining the
+models' definitions should be the first step in these exercises in
+order to avoid answering the wrong question, as suggested also by
+Bennett et al. (2013) for model performance evaluations.
+There is no clear-cut answer how to estimate uncertainties in
+any cases more complex than a well-known random process such
+as coin toss. Below, we present some approaches that have been or
+could be employed in order to estimate the uncertainty related to
+the outcomes of deterministic models. Forawider-scope reviewsof
+uncertainty in environmental modelling in general, see e.g.
+Refsgaard et al. (2007), Matott et al. (2009), and Tebaldi and Knutti
+(2007). As with model performance evaluation (Bennett et al.,
+2013), the most fitting choice is always case-dependent, depend
+ing on the available models as well as the decision problem athand.
+4. Approaches
+4.1. Expert assessment
+Expert assessment is an established methodology for obtaining
+estimates of relationships that cannot be or are too expensive or
+impractical to be observed directly, such as hypothetical scenarios
+(e.g. Krueger et al., 2012 and references therein). It can also be used
+to obtain estimates of the variance around model parameters
+(O'Hagan, 2012) and model-predicted values, although estimating
+variance or variability is a challenging task, especially if there are
+several conditioning environmental factors that need to be taken
+into account simultaneously (O'Hagan et al., 2006).
+Expert assessment is used for example in the general framework
+for uncertainty and global sensitivity analysis proposed by Baroni
+and Tarantola (2014) in an informal manner in conjunction with
+data; they state that “In particular, the uncertainty of each source
+should be characterized using all available information: measure
+ments, estimations, physical bounds considerations and expert
+opinion”, and define the uncertainties of the model components by
+evaluating field-collected data. If such data is available, it may be
+used to help the experts evaluate also the uncertainties related to
+the model outputs; however, if the modelling results are based on
+scenarios that have not yet taken place, the experts need to be
+careful on how much they rely on current data in evaluating these
+yet-unseen conditions.
+When using expert knowledge to estimate the uncertainty
+around model-predicted values, the following aspects need to be
+considered (see also O'Hagan, 2012): Which experts to choose? The
+modellers who have made the original deterministic model, or
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+27
+other scientists, who are familiar with the domain, but not neces
+sarily with the model? Knowledge of the workings of the deter
+ministic source model is not necessary for the estimation task; the
+relevant thing is to understand the dynamics of the system and
+factors that may affect it. On the other hand, it is important that the
+expert understands the definitions of the variables and the general
+description of the system as represented in the models; otherwise,
+they may evaluate a different quantity from that intended to be
+represented in the decision support model. To guarantee this, the
+decision modeller and the domain expert need to take enough time
+for the task and discuss the assumptions and restrictions of the
+decision support model. Several experts can be used, and each of
+them can evaluate the uncertainties related to their area of exper
+tise. Then again, if several experts separately estimate the uncer
+tainty of the same variable, a technique for combining these
+estimates need to be decided. Several techniques for interviewing
+the experts and combining expert estimates have been proposed;
+we refer the reader to, for example, Morgan and Henrion (1990),
+O'Hagan et al. (2006), and O'Hagan (2012). It is also possible to
+include the various views of the experts as a set of distributions
+(Rinderknechtetal., 2012) oras anauxiliaryvariable(Uusitaloetal.,
+2005; Lehikoinen et al., 2012), which enables the analysis of the
+relevance of the difference in expert opinions from the decision
+analytic point of view.
+Expert judgement as the source of uncertainty estimates can
+easily be criticized as subjective. However, lacking data to estimate
+the variances by, the experts who have devoted their careers to
+study these questions might be better sources of information than
+any hasty quantitative models made for this purpose. Various
+methods exist to help and support the experts in the evaluation
+task. However,thefacilitator also has to be careful tomakesurethat
+the experts in fact evaluate the desired quantity, not something
+related but distinct (O'Hagan et al., 2006). The experts' task may be
+eased by investigating areas, species, or cases that are deemed
+sufficiently similar, and uponwhich data exists. Forexample, values
+from adjacent but separate watersheds, forests, or sea areas may be
+useful here. The range of values that have been observed in distinct
+but ecologically relevant cases informs about the plausible range of
+values this variable can get, and therefore may also indicate how
+large uncertainty is associated to the prediction of the deterministic
+model.
+Anexample of this situation fromourownexperience is the case
+of salmon (Salmo salar) density in their juvenile areas in rivers
+(Uusitalo et al., 2005). Although in this research the expert
+knowledge were used to estimate the whole probability distribu
+tions, and no modelling results were available to set the averages,
+the question is essentially the same. In Baltic Sea rivers, the esti
+mates of maximum salmon smolt densities have been in the range
+of 0.3e1.5 individuals/100 m2, whereas in Atlantic Canada, 3 in
+dividuals/100 m2 is considered as an average. The much higher
+densities in Canadian rivers, which are climatologically and
+geographically roughly equivalent, cast some doubt to the Baltic
+estimates; it is possible that the maximum density in the Baltic
+could be much higher, as well. This would suggest a high variance,
+indicating high uncertainty about the true value of the maximum
+density.
+4.2. Model sensitivity analysis
+The probable range of values of the model output can also be
+examined by analysing how the output value would behave if some
+other, fixed variable values were changed within their reasonable
+range or assigned a probability distribution. The most compre
+hensive option is to conduct an uncertainty analysis (UA) on the
+model output. UA is a method that is used to quantify the
+uncertainty in model outputs induced by uncertainty in inputs
+(O'Hagan, 2006). The simplest way to conduct a UA is to apply
+Monte Carlo(MC)methodsinwhichconfigurationsofmodelinputs
+are drawn randomlyfrom theirdistribution, and the resulting setof
+model outputs can be seen as a random sample of the distribution
+of the output of interest (Kennedy and O'Hagan, 2001). This,
+however, requires usually a large number of model runs.
+Another option is to apply sensitivity analysis (SA), which is a
+commonwaytoexploreanymodel.ThegoalofSAistocharacterize
+how model outputs respond to changes in input, with an emphasis
+on finding the input parameters to which outputs are the most
+sensitive (Saltelli et al., 2000; Kennedy and O'Hagan, 2001). This
+can be achieved by using various approaches ranging from simple
+one-factor-at-a-time methods to more comprehensive approaches,
+usually based on MC methods (e.g. Saltelli et al., 2005; Cariboni
+et al., 2007; Yang, 2011).
+The basic idea of the SA is to alter model input values (e.g. Chu
+Agor et al., 2011) and/or parameters (e.g. Tomassini et al., 2007)of
+the model and study the subsequent changes in model output. If
+the output value changes only little, the output is robust to
+changes in parameter values within the model. In that case, it
+seems probable that the uncertainty about the value is relatively
+small. If, on the other hand, the value of the variable under interest
+changes markedly when we change some parameters in the model
+within their reasonable range, this indicates that there is large
+uncertainty about the variable's value. This is because it is unre
+alistic to assume that the values used in the model would be
+exactly those that take place in the nature, and if small differences
+in these values cause large differences in the outcome, the
+outcome is bound to be rather uncertain. However, as with UA,
+making a reasonably thorough sensitivity analysis through the
+process of altering the parameter and initial values may require a
+large number of model runs (Saltelli et al., 2010; Baroni and
+Tarantola, 2014). Furthermore, it is advisable to examine the
+different parameter values not one by one, but also combinations
+of them, as parameter combinations may include non-linear in
+teractions, performing a global rather than local sensitivity anal
+ysis (Baroni and Tarantola, 2014). However, the number of the
+combinations increases exponentially as the number of these pa
+rameters and their possible values increase, and if the model takes
+a long time to run, this may render the process infeasible.
+In order to minimize the number of model runs, some tech
+niques can be used. The number of required model runs can, to
+some extent, be reduced by making a preliminary sensitivity
+analysis, and based on its resultfocussing on the variables that have
+a stronger effect on the response variable and using a sparser grid of
+values for the less influential variables. E.g. (Morris, 1991) pre
+sented awell-known screening method that ranks the input factors
+in order of importance. This method has been later revised and its
+sampling strategy improved (Campolongo et al., 2007).
+These approaches, however, account only for the uncertainty in
+the model's input values and parameters (such as the slope and
+intercept of a linear function), not in the model's structure (i.e.
+existence and functional form of dependencies between variables,
+etc.) (e.g. O'Hagan, 2012). The structural uncertainty can be evalu
+ated by comparing model results and real observations; however,
+there may not be enough data for this to be conclusive, and
+therefore expert assessment is seen as a key method for evaluating
+structural uncertainty (O'Hagan, 2012).
+Model sensitivity analysis can be combined with expert
+assessment: the final variance estimates would be crafted by ex
+perts, aided by the results of the sensitivity analysis. This approach
+would combine the advantages of expert and model sensitivity
+assessments, namely, the quantitative rigour of the model, and the
+insight about the potentially relevant factors outside the model.
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+28
+4.3. Model emulation
+As mentioned above, conducting proper sensitivity or uncer
+tainty analysis for complex simulation models requires usually a
+high number of model runs, which, however, can be unfeasible to
+conduct due to the limited time and/or other resources. In recent
+years, a growing number of studies have tackled the problem by
+using model emulation. Generally speaking, an emulator is a
+low-order approximation of the more complex model (Castelletti
+et al., 2012). O'Hagan (2006) defines an emulator to be a statis
+tical approximation of the original simulation model. If this
+approximation is precise enough, the emulator can be used as a
+substitute for the original model, and e.g. sensitivity and uncer
+tainty analyses can be based on the emulator instead of the more
+complex simulation model (O'Hagan, 2006). Although the results
+obtained with the emulator differ from the results that would
+have been obtained with the original model, the emulator as a
+statistical approximation offers a probability distribution for the
+possible outcome values of the model and thus quantifies the
+uncertainty related to emulator itself (O'Hagan, 2006; O'Hagan,
+2012).
+A common approach when building an emulator is to apply
+Gaussian processes (GP) (O'Hagan, 2006; O'Hagan, 2012), although
+other options are available as well (Villa-Vialaneix et al., 2012). GPs
+are statistical processes that define a probability distribution for a
+set of functions. More precisely, a GP is a distribution for a function,
+where each function value has a normal distribution, and a set of
+function values has a multivariate normal distribution (O'Hagan,
+2012). Thus GPs have the same, mathematically convenient prop
+erties that the normal distribution. When building an emulator, a
+GP prior is assigned to describe the original model, after which the
+Bayes theorem is applied to update the prior with a set of model
+runs. The resulting posterior distribution is the emulator (Kennedy
+et al., 2006).
+In the context of environmental modelling, emulators based on
+GPs have been used especially for sensitivity analyses of complex
+models covering e.g. global atmospheric aerosol dynamics (Lee
+et al., 2011), denitrification and decomposition processes (Qin
+et al., 2013), multiple physical processes in soil/vegetation/atmo
+sphere continuum (Petropoulos et al., 2009), and the response of
+bird populations to landscape change (Parry et al., 2013). Kennedy
+et al. (2008) produced uncertainty maps overcarbon fluxestimates
+for England and Wales based on a complex deterministic model.
+They applied emulators in sensitivity analysis in order to find the
+most important variables affecting the model output, after which
+the uncertainty of the model outputs was quantified. As there was
+no field measurement data available, the approach covered only
+uncertainties stemming from input parameters, ignoring e.g. the
+uncertainty related to the model structure. A comprehensive
+analysis taking into account uncertainty related to the input vari
+ables as well as the model inadequacy has been presented by
+Kennedy and O'Hagan (Kennedyand O'Hagan, 2001) in the context
+of probabilistic model calibration.
+Sometimes it may not be feasible to conduct a complete prob
+abilistic analysis for the model (i.e. eliciting prior distributions for
+parameters and updating them with the training set). Vanhatalo
+et al. (2013) studied the effectiveness of different nutrient loading
+reduction scenarios on water quality in the Gulf of Finland. They
+estimated the uncertainty related to the outputs of a deterministic
+ecosystem model by treating the parameters of the deterministic
+model as known and fixed, and assessing the uncertainty arising
+from model inadequacy, residual variation, and observation error.
+The approach applied GPs, which were updated with spatiotem
+poral monitoring data to produce uncertainty estimates for the
+original model.
+4.4. Temporal or spatial variability in the deterministic models
+It is usual that the source models describing the system give
+results on a finer temporal or spatial scale than that used in the
+decision support model. The models describing the processes are
+developed on a fine spatial and temporal grid, while the manage
+ment approach often concentrate on larger areas (lakes, river ba
+sins, gulfs, protected areas, cities, etc.) and longer-time (seasonal,
+yearly) averages. It is common to use observation averages as
+proxies for the unknown mean (Cha and Stow, 2014) and this
+approach has been expanded and applied to model-predicted
+spatial and/or temporal variability as an estimate of the possible
+variance, and therefore as a proxy for the uncertainty (Lehikoinen
+et al., 2014). The benefit of this approach is the relative straight
+forwardness e the results needed for the estimation can often be
+obtained directly, without any extra effort on running several it
+erations of the deterministic process model. The procedure of using
+the model-derived values (the frequency distribution of the
+modelling results) as the probability distribution is also easy to
+understand even for those not familiar with probabilistic
+modelling.
+However, before applying this approach, the modeller needs to
+consider carefully whether the spatiotemporal variance, i.e. the
+natural variance in time and space, actually is a good proxy for the
+uncertainty of the interest variable; it mightequallywellturn outto
+be an under- or over-estimate of the uncertainty, depending on the
+definition of the variable in the probabilistic model. We mayend up
+with an underestimate of the uncertainty (i.e. the real uncertainty
+is larger than our model indicates), if the variable in the decision
+support model describes the value at a single point in time and
+space, i.e. the value of a single observation we might see if wewent
+out to get a sample. This is because the uncertainty related to each
+of these model-generated spatio-temporal observations should be
+included in the estimate as well (see also discussion in Cha and
+Stow, 2014). On the other hand, if the variable in our probabilistic
+model represents the average value over space and time, this
+approach is likely to overestimate the uncertaintye the Law of
+Large Numbers kicks in, and the uncertainty about the mean may
+be rather narrow even if the variance of the observations were
+large.
+Lehikoinen et al. (2014) used the results of a deterministic
+ecosystem model to predict the likely ecosystem status classes
+within four large water areas on the Finnish coast of the Gulf of
+Finland, Eastern Baltic Sea in year 2015, given certain nutrient
+abatement scenarios on the catchment area. A deterministic
+ecosystem model provided point estimates of water quality vari
+ables for each cell in a 5 5 km grid (Kiirikki et al., 2001, 2006).
+Each cell-specific value within a larger area was treated as one
+possible observation under the defined nutrient load conditions,
+and the probability distributions for the large areas were formed
+based on these values.
+4.5. Multiple models
+The system and model uncertainties can, to some extent, be
+addressed by using multiple models developed to describe the
+same domain. Simplifications, assumptions about dependencies
+between the variables, and various parameterizations are always
+made whenever a model is constructed. If these choices are made
+independently for each model, there is a possibility to use these
+separate models in structural uncertainty assessment (e.g. Tebaldi
+and Knutti, 2007; Bormann et al., 2009; Kronvang et al., 2009;
+Exbrayat et al., 2010).
+If different models end up with very different estimates for the
+same scenario and similar parameterization, it may be a safe
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+29
+assumption that the structural uncertainty related to the estimate
+is large. However, it is again crucial to make sure that the variables
+presented in the model are equal or reasonably comparable. If the
+models give very similar results, it can be concluded that the un
+certainty is small; however, caution is advised in making this
+conclusion. The model parameters have been fitted to predict the
+observed data well, so depending on which kinds of scenarios are
+tested, it may only be natural that the model predictions are rela
+tively similar. This also might be due to the improper description of
+some key processes in the model, and due to lack of such param
+eterizations, the model is insensitive for the manipulation of some
+parameters which it includes.
+While qualitative analysis of modelling results can give us an
+idea of the extent of uncertainty related to them, various ways have
+been proposed in the literature to combine several models. The
+term ensemble modelling is used both for running a single model
+multiple times with different sets of initial values (single model
+ensemble), and for using multiple models (multiple model
+ensemble). Ensemblemodelling hasmainly beenusedintwoways:
+to produce one “best” predictive model (e.g. Kronvang et al., 2009;
+Grenouillet et al., 2011; Trolle et al., 2014), and to evaluate the
+predictive uncertainty (e.g. Georgakakos et al., 2004; Gal et al.,
+2014).
+The models can also be weighed according to their likelihood,
+which is evaluated using observed data(HilbornandMangel,1997).
+Bayesian model averaging (Hoeting et al., 1999) can be used to
+combine and weigh several Bayesian models using their posterior
+probability as the weighting factor. An extension of this approach,
+applicable to deterministic models has been proposed (Raftery
+et al., 2005; McLean Sloughter et al., 2013). However, as in these
+methods the weighing is based on models' performance over a
+training period, applying them mayrequire a substantial amount of
+model runs.
+The weighting of models can also be based on expert opinion.
+Lehikoinen etal. (2012) evaluated the environmental risk caused by
+oil shipping. In their work, the uncertainty arising from multiple
+alternative models that predictied the emergence of hull breach in
+the case of a tanker collision was considered. The model-specific
+zero-leak probability estimates, the sources of which varied from
+statistical models to sophisticated dynamic impact models, were
+weighed based on an expert opinion, taking into account e.g. the
+specifications of the models and their suitability to the study area.
+4.6. Data-based approaches
+In some cases, e.g. within the meteorological and hydrological
+domains, enough data are available about the modelled phenom
+enon that a statistical assessment of the uncertainty related to the
+model outputs canbeperformed(VanSteenbergenetal.,2012).Itis
+also possible to utilize data from cases that are not similar, but
+where some commonality can be assumed, such as across species
+or geographical areas. This approach has been used for estimating
+the parameter values, i.e. the probability distributions (e.g. Borsuk
+et al., 2001; Pulkkinen et al., 2011), but can similarly be used to
+evaluate the expected uncertainty around the model-predicted
+expected value. Model performance testing methods such as
+cross-validation and bootstrapping can also be considered to
+explore the variability in the model predictions and hence the
+model's robustness to variability in the data (see e.g. Bennett et al.,
+2013).
+The data-based approach requires that the data utilized can be
+assumed to be representative of the modelled variable and situa
+tion. Therefore, this approach must be used with care with models
+that simulate the consequences of yet-unseen management op
+tions, climate scenarios, etc.
+5. Conclusions
+Decision support models can prove very valuable in the man
+agement of complex environmental problems, as they may effec
+tively summarize and bring together various, distinct consequences
+related to alternative management measures. As the decisions
+should be made based on prevailing knowledge but also acknowl
+edging the gaps in it, transparent representation of uncertainty is
+recommendable on each level of these models. Those decision
+support models that include the uncertainties related to the man
+agement options may be of considerable added value for the de
+cision maker. Here, the decision support modeller has to be very
+careful, however, to account for the uncertainties as honestly as
+possible. Including part of the uncertainties while ignoring others
+may lead to results that are not only incorrect but also severely
+misleading for the decision maker, and therefore lead to unin
+tended and undesirable management decisions. Therefore, it needs
+to be considered carefully whether the new model is actually an
+improvement to how the decisions have been made previously. If
+incomplete or biased decision support model replaces the use of
+common sense and caution exercised earlier, the result might
+actually be for worse rather than for the better. Therefore, when
+moving from deterministic to uncertainty-specific environmental
+decision support models, it is important to evaluate the extent of
+uncertainties in a way that is justified and transparent, and to
+consider carefully the assumptions behind both the decision
+support model and the models that are used to provide inputs to
+it, to make sure that the variables in the models are compatible. In
+this paper, we have provided guidelines as to what these ap
+proaches could be, and what needs to be taken into account when
+applying them.
+Every model is just “a stylized representation or a generalized
+description used in analysing or explaining something” (Hilborn
+and Mangel, 1997). Thus, how much effort and resources should
+be put on translating a deterministic model to probabilistic form is
+clearly a case specific question. A cost-effective solution might be
+some kind of tiered approach, segregating the analysis in tiers
+where the level of model complexity or resolution is gradually
+increased (Smith et al., 2007; Hobdayet al., 2011; Tighe et al., 2013).
+It could also mean starting with only light prior assumptions about
+the qualitative causalities in the model. With the simpler model
+version(s) the decision modeller could then analyse, e.g. by con
+ducting avalue of information analysis (Clemen andWinkler,1985),
+whatelements in the model actuallyare those affecting the ranking
+order of the analysed decisions most. That result could be used for
+directing the resources during the rest of the project.
+Acknowledgements
+The writing of this paper was partly supported by the TALENTS
+project at the Finnish Environment Institute and the project MIMIC
+at the University of Helsinki, which is gratefully acknowledged. The
+authors wish to express their gratitude to Dr. Mark Borsuk and
+three anonymous reviewers for insightful and constructive com
+ments that helped improve the manuscript considerably, and to Dr.
+Jarno Vanhatalo for checking the model emulation sub-chapter.
+References
+Aguilera, P.A., Fernandez, A., Fernandez, R., Rumí, R., Salmeron, A., 2011. Bayesian
+networks in environmental modelling. Environ. Model. Softw. 26, 1376e1388.
+Baroni, G., Tarantola, S., 2014. A general probabilistic framework for uncertainty and
+global sensitivity analysis of deterministic models: a hydrological case study.
+Environ. Model. Softw. 51, 26e34.
+Barton, D.N., Kuikka, S., Varis, O., Uusitalo, L., Henriksen, H.J., Borsuk, M., de la
+Hera, A., Farmani, R., Johnson, S., Linnell, J.D., 2012. Bayesian networks in
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+30
+environmental and resource management. Integr. Environ. Assess. Manag. 8,
+418e429.
+Bates, S.C., Cullen, A., Raftery, A.E., 2003. Bayesian uncertainty assessment in mul
+ticompartment deterministic simulation models for environmental risk
+assessment. Environmetrics 14, 355e371.
+Bennett, N.D., Croke, B.F.W., Guariso, G., Guillaume, J.H.A., Hamilton, S.H.,
+Jakeman, A.J., Marsili-Libelli, S., Newham, L.T.H., Norton, J.P., Perrin, C.,
+Pierce, S.A., Robson, B., Seppelt, R., Voinov, A.A., Fath, B.D., Andreassian, V., 2013.
+Characterising performance of environmental models. Environ. Model. Softw.
+40, 1e20.
+Bormann, H., Breuer, L., Graff, T., Huisman, J.A., Croke, B., 2009. Assessing the impact
+of land use change on hydrology by ensemble modelling (LUCHEM) IV: model
+sensitivity to data aggregation and spatial (re-)distribution. Adv. Water Resour.
+32, 171e192.
+Borsuk, M.E., Higdon, D., Stow, C.A., Reckhow, K.H., 2001. A Bayesian hierarchical
+model to predict benthic oxygen demand from organic matter loading in es
+tuaries and coastal zones. Ecol. Model. 143, 165e181.
+Borsuk, M.E., Stow, C.A., Reckhow, K.H., 2004. A Bayesian network of eutrophication
+models for synthesis, prediction, and uncertainty analysis. Ecol. Model. 173,
+219e239.
+Burgman, M.A., 2005. Risks and Decisions for Conservation and Environmental
+Management. Ecology, Biodiversity and Conservation. Cambridge University
+Press.
+Campolongo, F., Cariboni, J., Saltelli, A., 2007. An effective screening design for
+sensitivity analysis of large models. Environ. Model. Softw. 22, 1509e1518.
+Cariboni, J., Gatelli, D., Liska, R., Saltelli, A., 2007. The role of sensitivity analysis in
+ecological modelling. Ecol. Model. 203, 167e182.
+Castelletti, A., Galelli, S., Ratto, M., Soncini-Sessa, R., Young, P.C., 2012. A general
+framework for dynamic emulation modelling in environmental problems. En
+viron. Model. Softw. 34, 5e18.
+Cha, Y., Stow, C.A., 2014. A Bayesian network incorporating observation error to
+predict phosphorus and chlorophyll a in Saginaw Bay. Environ. Model. Softw.
+57, 90e100.
+Chu-Agor, M.L., Mu~ noz-Carpena, R., Kiker, G., Emanuelsson, A., Linkov, I., 2011.
+Exploring vulnerability of coastal habitats to sea level rise through global
+sensitivity and uncertainty analyses. Environ. Model. Softw. 26, 593e604.
+Churchman, C.W., 1967. Free for all. Guest editorial. Manag. Sci. 14, 141e142.
+Clemen, R.T., Winkler, R.L., 1985. Limits for the precision and value of information
+from dependent sources. Oper. Res. 33, 427e442.
+Dietz, T., 2003. What is a good decision? Criteria for environmental decision
+making. Hum. Ecol. Rev. 10, 33e39.
+Dorner, S., Shi, J., Swayne, D., 2007. Multi-objective modelling and decision support
+using a Bayesian network approximation to a non-point source pollution
+model. Environ. Model. Softw. 22, 211e222.
+EPA, 2008. Integrated Modelling for Integrated Environmental Decision Making.
+EPA-100-R-08e010. Washington DC, U.S.A.
+Exbrayat, J.F., Viney, N.R., Seibert, J., Wrede, S., Frede, H.G., Breuer, L., 2010. Ensemble
+modelling of nitrogen fluxes: data fusion for a Swedish meso-scale catchment.
+Hydrol. Earth Syst. Sci. 14, 2383e2397.
+Fenton, N., Neil, M., 2012. Risk Assessment and Decision Analysis with Bayesian
+Networks. CRC Press.
+Gal, G., Makler-Pick, V., Shachar, N., 2014. Dealing with uncertainty in ecosystem
+model scenarios: application of the single-model ensemble approach. Environ.
+Model. Softw..
+Georgakakos, K.P., Seo, D.-J., Gupta, H., Schaake, J., Butts, M.B., 2004. Towards the
+characterization of streamflow simulation uncertainty through multimodel
+ensembles. J. Hydrol. 298, 222e241.
+Grenouillet, G., Buisson, L., Casajus, N., Lek, S., 2011. Ensemble modelling of species
+distribution: the effects of geographical and environmental ranges. Ecography
+34, 9e17.
+Gronewold, A.D., Borsuk, M.E., 2009. A software tool for translating deterministic
+model results into probabilistic assessments of water quality standard
+compliance. Environ. Model. Softw. 24, 1257e1262.
+Hilborn, R., Mangel, M., 1997. The Ecological Detective: Confronting Models with
+Data. Princeton University Press.
+Hobday, A.J., Smith, A.D.M., Stobutzki, I.C., Bulman, C., Daley, R., Dambacher, J.M.,
+Deng, R.A., Dowdney, J., Fuller, M., Furlani, D., Griffiths, S.P., Johnson, D.,
+Kenyon, R., Knuckey, I.A., Ling, S.D., Pitcher, R., Sainsbury, K.J., Sporcic, M.,
+Smith, T., Turnbull, C., Walker, T.I., Wayte, S.E., Webb, H., Williams, A., Wise, B.S.,
+Zhou, S., 2011. Ecological risk assessment for the effects of fishing. Fish. Res.108,
+372e384.
+Hoeting, J.A., Madigan, D., Raftery, A.E., Volinsky, C.T., 1999. Bayesian model aver
+aging: a tutorial. Stat. Sci. 14, 382e417.
+Holzkamper, A., Kumar, V., Surridge, B.W., Paetzold, A., Lerner, D.N., 2012. Bringing
+diverse knowledge sources togetherea meta-model for supporting integrated
+catchment management. J. Environ. Manage. 96, 116e127.
+Jackson, L.J., Trebitz, A.S., Cottingham, K.L., 2000. An introduction to the practice of
+ecological modeling. BioScience 50, 694e706.
+Jolma, A., Lehikoinen, A., Helle, I., Venesj€ arvi, R., 2014. A software system for
+assessing the spatially distributed ecological risk posed by oil shipping. Environ.
+Model. Softw. 61, 1e11. http://dx.doi.org/10.1016/j.envsoft.2014.06.023.
+Jolma, A., Lehikoinen, A., Helle, I., 2011. Coupling Bayesian networks and geospatial
+software for environmental risk assessment. (Invited paper). In: MODSIM2011,
+19th International Congress on Modelling and Simulation. Modelling and
+Simulation Society of Australia and New Zealand, pp. 1881e1887.
+Kennedy, M.C., O'Hagan, A., 2001. Bayesian calibration of computer models. J. R.
+Stat. Soc. Ser. B Stat. Methodol. 63, 425e464.
+Kennedy, M.C., Anderson, C.W., Conti, S., O'Hagan, A., 2006. Case studies in Gaussian
+process modelling of computer codes. Reliab. Eng. Syst. Saf. 91, 1301e1309.
+Kennedy, M., Anderson, C., O'Hagan, A., Lomas, M., Woodward, I., Gosling, J.P.,
+Heinemeyer, A., 2008. Quantifying uncertainty in the biospheric carbon flux for
+England and Wales. J. R. Stat. Soc. Ser. A (Stat. Soc. 171, 109e135.
+Kiirikki, M., Inkala, A., Kuosa, H., Pitk€ anen, H., Kuusisto, M., Sarkkula, J., 2001.
+Evaluating the effects of nutrient load reductions on the biomass of toxic
+nitrogen-fixing cyanobacteria in the Gulf of Finland, Baltic Sea. Boreal Environ.
+Res. 6, 131e146.
+Kiirikki, M., Lehtoranta, J., Inkala, A., Pitkanen, H., Hietanen, S., Hall, P.O.J.,
+Tengberg, A., Koponen, J., Sarkkula, J., 2006. A simple sediment process
+description suitable for 3D-ecosystem modelling e development and testing in
+the Gulf of Finland. J. Mar. Syst. 61, 55e66.
+Kiker, G.A., Bridges, T.S., Varghese, A., Seager, T.P., Linkov, I., 2005. Application of
+multicriteria decision analysis in environmental decision making. Integr. En
+viron. Assess. Manag. 1, 95e108.
+Kronvang, B., Behrendt, H., Andersen, H.E., Arheimer, B., Barr, A., Borgvang, S.A.,
+Bouraoui, F., Granlund, K., Grizzetti, B., Groenendijk, P., Schwaiger, E., Hejzlar, J.,
+Hoffmann, L., Johnsson, H., Panagopoulos, Y., Lo Porto, A., Reisser, H.,
+Schoumans, O., Anthony, S., Silgram, M., Venohr, M., Larsen, S.E., 2009.
+Ensemble modelling of nutrient loads and nutrient load partitioning in 17
+European catchments. J. Environ. Monit. 11, 572e583.
+Krueger, T., Page, T., Hubacek, K., Smith, L., Hiscock, K., 2012. The role of expert
+opinion in environmental modelling. Environ. Model. Softw. 36, 4e18.
+Laniak, G.F., Olchin, G., Goodall, J., Voinov, A., Hill, M., Glynn, P., Whelan, G.,
+Geller, G., Quinn, N., Blind, M., Peckham, S., Reaney, S., Gaber, N., Kennedy, R.,
+Hughes, A., 2013. Integrated environmental modeling: a vision and roadmap for
+the future. Environ. Model. Softw. 39, 3e23.
+Lee, L.A., Carslaw, K.S., Pringle, K.J., Mann, G.W., Spracklen, D.V., 2011. Emulation of a
+complex global aerosol model to quantify sensitivity to uncertain parameters.
+Atmos. Chem. Phys. 11, 12253e12273.
+Lehikoinen, A., Luoma, E., H€ anninen, M., Storga
+rd, J., Kuikka, S., 2012. Probabilistic
+risk assessment and decision support tools for the evaluation of oil transport in
+the Gulf of Finland, North-Eastern Baltic Sea. In: International Environmental
+Modelling and Software Society (iEMSs). International Congress on Environ
+mental Modelling and Software. Managing Resources of a Limited Planet, Sixth
+Biennial Meeting, Leipzig, Germany.
+Lehikoinen, A., Helle, I., Klemola, E., M€ antyniemi, S., Kuikka, S., Pitk€ anen, H., 2014.
+Evaluating the impact of nutrient abatement measures on the ecological status
+of coastal waters: a Bayesian network for decision analysis. Int. J. Multicriteria
+Decis. Mak. 4, 114e134.
+Mantyniemi, S., Uusitalo, L., Peltonen, H., Haapasaari, P., Kuikka, S., 2013. Integrated,
+age-structured, length-based stock assessment model with uncertain process
+variances, structural uncertainty, and environmental covariates: case of Central
+Baltic herring. Can. J. Fish. Aq. Sci. 70, 1317e1326.
+Marcot, B.G., Holthausen, R.S., Raphael, M.G., Rowland, M.M., Wisdom, M.J., 2001.
+Using Bayesian belief networks to evaluate fish and wildlife population viability
+under land management alternatives from an environmental impact statement.
+For. Ecol. Manag. 153, 29e42.
+Martin, T.G., Burgman, M.A., Fidler, F., Kuhnert, P.M., Low-Choy, S., McBride, M.,
+Mengersen, K., 2012. Eliciting expert knowledge in conservation science. Con
+serv. Biol. 26, 29e38.
+Matott, L.S., Babendreier, J.E., Purucker, S.T., 2009. Evaluating uncertainty in inte
+grated environmental models: a review of concepts and tools. Water Resour.
+Res. 45, W06421.
+̊
+McIntosh, B.S., Ascough Ii, J.C., Twery, M., Chew, J., Elmahdi, A., Haase, D., Harou, J.J.,
+Hepting, D., Cuddy, S., Jakeman, A.J., Chen, S., Kassahun, A., Lautenbach, S.,
+Matthews,K.,Merritt,W.,Quinn,N.W.T.,Rodriguez-Roda,I.,Sieber,S.,Stavenga,M.,
+Sulis, A., Ticehurst, J., Volk, M., Wrobel, M., van Delden, H., El-Sawah, S., Rizzoli, A.,
+Voinov, A., 2011. Environmental decision support systems (EDSS) development e
+challenges and best practices. Environ. Model. Softw. 26,1389e1402.
+McLean Sloughter, J., Gneiting, T., Raftery, A.E., 2013. Probabilistic wind vector
+forecasting using ensembles and bayesian model averaging. Mon. Weather Rev.
+141, 2107e2119.
+Morgan, M.G., Henrion, M., 1990. Uncertainty. A Guide to Dealing with Uncertainty
+in Quantitative Risk and Policy Analysis. Cambridge University Press.
+Morris, M.D., 1991. Factorial sampling plans for preliminary computational exper
+iments. Technometrics 33, 161e174.
+O'Hagan, A., 2006. Bayesian analysis of computer code outputs: a tutorial. Reliab.
+Eng. Syst. Saf. 91, 1290e1300.
+O'Hagan, A., 2012. Probabilistic uncertainty specification: overview, elaboration
+techniques and their application to a mechanistic model of carbon flux. Environ.
+Model. Softw. 36, 35e48.
+O'Hagan, A., Buck, C.E., Daneshkhah, A., Eiser, J.R., Garthwaite, P.H., Jenkinson, D.J.,
+Oakley, J.E., Rakow, T., 2006. Uncertain Judgements e Eliciting Experts' Proba
+bilities. Wiley.
+Parry, H.R., Topping, C.J., Kennedy, M.C., Boatman, N.D., Murray, A.W.A., 2013.
+A Bayesian sensitivity analysis applied to an agent-based model of bird popu
+lation response to landscape change. Environ. Model. Softw. 45, 104e115.
+Petropoulos, G., Wooster, M.J., Carlson, T.N., Kennedy, M.C., Scholze, M., 2009.
+A global Bayesian sensitivity analysis of the 1d SimSphere
+soilevegetationeatmospheric transfer (SVAT) model using Gaussian model
+emulation. Ecol. Model. 220, 2427e2440.
+L. Uusitalo et al. / Environmental Modelling & Software 63 (2015) 24e31
+31
+Power, M., McCarty, L.S., 2006. Environmental risk management decision-making in
+a societal context. Hum. Ecol. Risk Assess. An Int. J. 12, 18e27.
+Pulkkinen, H., M€ antyniemi, S., Kuikka, S., Levontin, P., 2011. More knowledge with
+the same amount ofdata:advantageof accounting for parametercorrelations in
+hierarchical meta-analyses. Mar. Ecol. Prog. Ser. 443, 29e37.
+Qin, X., Wang, H., Li, Y. e, Li, Y., McConkey, B., Lemke, R., Li, C., Brandt, K., Gao, Q.,
+Wan, Y., Liu, S., Liu, Y., Xu, C., 2013. A long-term sensitivity analysis of the
+denitrification and decomposition model. Environ. Model. Softw. 43, 26e36.
+Raftery, A.E., Gneiting, T., Balabdaoui, F., Polakowski, M., 2005. Using bayesian
+model averaging to calibrate forecast ensembles. Mon. Weather Rev. 133,
+1155e1174.
+Refsgaard, J.C., van der Sluijs, J.P., Højberg, A.L., Vanrolleghem, P.A., 2007. Uncer
+tainty in the environmental modelling process e a framework and guidance.
+Environ. Model. Softw. 22, 1543e1556.
+Regan, H.M., Colyvan, M., Burgman, M.A., 2002. A taxonomy and treatment of un
+certainty for ecology and conservation biology. Ecol. Appl. 12, 618e628.
+Reichert, P., Borsuk, M.E., 2005. Does high forecast uncertainty preclude effective
+decision support? Environ. Model. Softw. 20, 991e1001.
+Rinderknecht, S.L., Borsuk, M.E., Reichert, P., 2012. Bridging uncertain and ambig
+uous knowledge with imprecise probabilities. Environ. Model. Softw. 36,
+122e130.
+Rittel, H.W.J., Webber, M.M., 1973. Dilemmas in a general theory of planning. Policy
+Sci. 4, 155e169.
+Saltelli, A., Chan, K., Scott, E. M. e., 2000. Sensitivity Analysis. John Wiley & Sons,
+Chichester.
+Saltelli, A., Ratto, M., Tarantola, S., Campolongo, F., 2005. Sensitivity analysis for
+chemical models. Chem. Rev. 105, 2811e2828.
+Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., Tarantola, S., 2010.
+Variance based sensitivity analysis of model output. Design and estimator for
+the total sensitivity index. Comput. Phys. Commun. 181, 259e270.
+Skinner, D.J.C., Rocks, S.A., Pollard, S.J.T., Drew, G.H., 2014. Identifying uncertainty in
+environmental risk assessments: the development of a novel typology and its
+implications for risk characterization. Hum. Ecol. Risk Assess. 20, 607e640.
+Smith, A.D.M., Fulton, E.J., Hobday, A.J., Smith, D.C., Shoulder, P., 2007. Scientific
+tools to support the practical implementation of ecosystem-based fisheries
+management. ICES J. Mar. Sci. J. du Conseil 64, 633e639.
+Tebaldi, C., Knutti, R., 2007. The use of the multi-model ensemble in probabilistic
+climate projections. Phil. Trans. R. Soc. A: Math. Phys. Eng. Sci. 365, 2053e2075.
+Tighe, M., Pollino, C.A., Wilson, S.C., 2013. Bayesian networks as a screening tool for
+exposure assessment. J. Environ. Manage 123, 68e76.
+Tomassini, L., Reichert, P., Knutti, R., Stocker, T.F., Borsuk, M.E., 2007. Robust
+bayesian uncertainty analysis of climate system properties using Markov Chain
+Monte Carlo methods. J. Clim. 20, 1239e1254.
+Trolle, D., Elliott, J.A., Mooij, W.M., Janse, J.H., Bolding, K., Hamilton, D.P.,
+Jeppesen, E., 2014. Advancing projections of phytoplankton responses to
+climate change through ensemble modelling. Environ. Model. Softw..
+Uusitalo, L., Kuikka, S., Romakkaniemi, A., 2005. Estimation of Atlantic Salmon smolt
+carrying capacity of rivers using expert knowledge. ICES J. Mar. Sci. 62, 708.
+Van Steenbergen, N., Ronsyn, J., Willems, P., 2012. A non-parametric data-based
+approach for probabilistic flood forecasting in support of uncertainty commu
+nication. Environ. Model. Softw. 33, 92e105.
+Vanhatalo, J.P., Tuomi, L.M., Inkala, A.T., Helle, S.I., Pitkanen, J.H., 2013. Probabilistic
+ecosystem model for predicting the nutrient concentrations in the Gulf of
+Finland under diverse management actions. Environ. Sci. Technol. 47, 334e341.
+Varis, O., 1997. Bayesian decision analysis for environmental and resource man
+agement. Environ. Model. Softw. 12, 177e185.
+Villa-Vialaneix, N., Follador, M., Ratto, M., Leip, A., 2012. A comparison of eight
+metamodeling techniques for the simulation of N2O fluxes and N leaching from
+corn crops. Environ. Model. Softw. 34, 51e66.
+Walker, W.E., Harremo€ es, P., Rotmans, J., van der Sluijs, J.P., van Asselt, M.B.A.,
+Janssen, P., Krayer von Krauss, M.P., 2003. Defining uncertainty: a conceptual
+basis for uncertainty management in model-based decision support. Integr.
+Assess. 4, 5e17.
+Yang, J., 2011. Convergence and uncertainty analyses in Monte-Carlo based sensi
+tivity analysis. Environ. Model. Softw. 26, 444e457.

@@ -1,0 +1,7 @@
+,resource_volume_mmboe,recovery_factor,capex_musd,opex_musd_per_year,price_usd_per_boe,schedule_years
+resource_volume_mmboe,1.0,-0.25,0.45,0.2,0.0,0.0
+recovery_factor,-0.25,1.0,0.0,0.0,0.0,0.0
+capex_musd,0.45,0.0,1.0,0.35,0.0,0.55
+opex_musd_per_year,0.2,0.0,0.35,1.0,0.0,0.0
+price_usd_per_boe,0.0,0.0,0.0,0.0,1.0,-0.1
+schedule_years,0.0,0.0,0.55,0.0,-0.1,1.0

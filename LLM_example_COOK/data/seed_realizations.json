@@ -1,0 +1,55 @@
+{
+  "warning": "SYNTHETIC DEMONSTRATION ONLY \u2014 not the published Meuse realizations.",
+  "realizations": [
+    {
+      "item_id": "T10_CHAUDFONTAINE",
+      "value": 320,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_CHOOZ",
+      "value": 980,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_GENDRON",
+      "value": 290,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_MARTINRIVE",
+      "value": 360,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_SALZINNES",
+      "value": 310,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_TABREUX",
+      "value": 520,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_MEMBRE",
+      "value": 430,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_STAH",
+      "value": 410,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_MEERSSEN",
+      "value": 150,
+      "unit": "m3/s"
+    },
+    {
+      "item_id": "T10_GOCH",
+      "value": 95,
+      "unit": "m3/s"
+    }
+  ]
+}

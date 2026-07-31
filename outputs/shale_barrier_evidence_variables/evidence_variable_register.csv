@@ -1,0 +1,5 @@
+variable,evidence_variable,unit,q05,q50,q95,favorable_direction,interpretation
+cbl_amplitude_mV,CBL amplitude,mV,4.0,8.0,18.0,lower,Lower CBL amplitude supports better bonding and less free-pipe response.
+usi_acoustic_impedance_MRayl,USI acoustic impedance,MRayl,4.8,6.6,8.9,inside_range,Impedance inside the shale/bonded-material range supports annular barrier interpretation.
+leakoff_pressure_bar,Leak-off pressure,bar,45.0,85.0,130.0,higher,Higher leak-off pressure supports pressure containment.
+continuous_good_bond_length_m,Continuous good-bond length,m,32.0,68.0,105.0,higher,Longer continuous good-bond length supports qualifying a 50 m barrier.

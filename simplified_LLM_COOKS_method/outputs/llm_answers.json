@@ -1,0 +1,1328 @@
+{
+  "created_at_utc": "2026-07-30T11:43:17.589193+00:00",
+  "experts": [
+    {
+      "name": "LLM Expert 1",
+      "profile": "Risk analyst for storm-surge barriers and river flood systems, specializing in extreme-value analysis, climate change, and scenario-based uncertainty quantification.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 80,
+          "q50": 150,
+          "q95": 280,
+          "rationale": "Vesdre at Chaudfontaine is a flashy upland tributary with a moderate catchment. Under a stationary climate I judge a 10-year peak discharge likely to be on the order of a few 10s to a few 100s m3/s. Wide bounds reflect uncertainty in rainfall-runoff response, spatial variability of extreme rainfall and extrapolation to a 10-year event."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 250,
+          "q50": 450,
+          "q95": 900,
+          "rationale": "The French Meuse at Chooz integrates a substantial upstream area. A median in the mid-hundreds m3/s is plausible for a 10-year event. I include a broad 90% interval to reflect uncertainty in upstream contributions, event synchronization and rating/extrapolation uncertainties."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 40,
+          "q50": 80,
+          "q95": 170,
+          "rationale": "The Lesse at Gendron is a relatively small karst-influenced catchment prone to flashy responses. I expect 10-year peaks typically below a few 100s m3/s; the interval accounts for strong event-to-event variability and limited extrapolation confidence."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 120,
+          "q50": 220,
+          "q95": 420,
+          "rationale": "The Amblève is a medium-sized tributary with steep terrain and relatively rapid runoff. A median around a few 100s m3/s is my best estimate; larger upper bound covers uncertainty from extreme convective storms and possible ungauged contributions."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 350,
+          "q50": 650,
+          "q95": 1200,
+          "rationale": "The Sambre at Salzinnes drains a large area and can produce substantial floods. Median in the high hundreds m3/s is plausible for a 10-year event. The wide upper tail expresses uncertainty in spatial storm clustering, flood wave routing and potential ungauged tributary contributions."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 150,
+          "q50": 300,
+          "q95": 600,
+          "rationale": "The Ourthe at Tabreux is a significant tributary with mixed response characteristics. A median of a few hundred m3/s for a 10-year event is reasonable; the uncertainty range accounts for variability in basin wetness, storm timing and extrapolation to the T=10 level."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 80,
+          "q50": 180,
+          "q95": 360,
+          "rationale": "The Semois at Membre is a moderate-sized, fairly responsive basin. Median around the low hundreds m3/s is plausible. Interval widened to reflect uncertainty in extreme rainfall patterns, channel storage and measurement/extrapolation errors."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 60,
+          "q50": 130,
+          "q95": 300,
+          "rationale": "The Rur (Roer) at Stah is a small-to-moderate basin with mixed regulation and attenuation. A median around 100–150 m3/s is my best estimate for a 10-year event; the 90% interval reflects uncertainty in flood timing, catchment response and potential upstream contributions."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 15,
+          "q50": 40,
+          "q95": 90,
+          "rationale": "The Geul at Meerssen is a relatively small catchment with modest absolute flows. A median of a few 10s m3/s for a 10-year peak is plausible. The interval accommodates uncertainty from intense convective storms, karst/soil heterogeneity and limited extrapolation data."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 30,
+          "q50": 80,
+          "q95": 200,
+          "rationale": "The Niers at Goch is a small-to-moderate tributary; 10-year peaks are likely in the tens to low hundreds m3/s. The broader upper bound covers uncertainty due to storm clustering, catchment wetness and potential contributions from ungauged subcatchments."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 250,
+          "q50": 700,
+          "q95": 1800,
+          "rationale": "Chaudfontaine is a relatively small–to–medium tributary upstream of Liège. Under a stationary climate, a 1000‑yr peak is subject to large extrapolation uncertainty (limited record length, rainfall run‑off nonlinearities). I adopt a median in the hundreds of m3/s with a wide upper tail to reflect extreme storm clustering and model/extrapolation uncertainty; lower bound allows for conservative interpretation of local flood attenuation and measurement uncertainty."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 800,
+          "q50": 1800,
+          "q95": 4500,
+          "rationale": "Chooz lies on a larger reach of the Meuse; expect substantially larger extreme peaks. The distribution reflects substantial epistemic uncertainty in extreme‑value extrapolation and possible catchment synchronisation for very rare events. Median reflects a large catchment contribution; the 95th percentile allows for severe compound events and model uncertainty."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 300,
+          "q50": 900,
+          "q95": 2300,
+          "rationale": "Gendron is a medium tributary station. I assume a median in the low‑hundreds to low‑thousands for a 1000‑yr event with wide tails to represent uncertainty in flood generation, timing and limited direct observations. The upper tail allows for exceptional synoptic storms and possible upstream contributions not fully characterised."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 600,
+          "q50": 1500,
+          "q95": 3800,
+          "rationale": "Martinrive likely collects flow from a substantial upstream area; 1000‑yr peaks are therefore large but uncertain. The range captures uncertainty in hydrological nonlinearity, timing of tributary peaks and potential for extreme rainfall events; the 95th percentile accommodates very extreme compound floods."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 900,
+          "q50": 2000,
+          "q95": 5000,
+          "rationale": "Salzinnes (near Namur) is close to major confluences on the Meuse and hence has comparatively large potential extremes. I set a broad distribution reflecting large catchment scale, possible contributions from multiple tributaries, and substantial extrapolation uncertainty for 1000‑yr events."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 150,
+          "q50": 400,
+          "q95": 1000,
+          "rationale": "Tabreux is a smaller tributary site; median 1000‑yr peak is likely in the low hundreds. Wide relative uncertainty is included because of short records and sensitivity to spatial variability of extreme precipitation and local attenuation effects."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 80,
+          "q50": 250,
+          "q95": 700,
+          "rationale": "Membre appears to be a relatively small catchment gauge. I adopt a low median with wide uncertainty reflecting data paucity, strong sensitivity to storm location and nonlinear runoff response that can produce occasional very large peaks relative to typical floods."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 120,
+          "q50": 350,
+          "q95": 900,
+          "rationale": "Stah is likely a small–to–medium tributary. The median reflects modest catchment size; the wide upper tail accounts for uncertainty in extreme storm translation, potential local saturation and limited observational constraints for 1000‑yr extrapolation."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 400,
+          "q50": 1000,
+          "q95": 2600,
+          "rationale": "Meerssen is downstream near the Dutch border and collects substantial upstream flow. A median around 1000 m3/s for a 1000‑yr event is plausible; wide uncertainty accounts for timing of tributary peaks, channel routing and the potential for very large, rare events."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 100,
+          "q50": 300,
+          "q95": 800,
+          "rationale": "Goch represents a smaller subcatchment on the lower Meuse/Roer system. Median values are modest, but I include a broad upper tail to acknowledge epistemic uncertainty, possible upstream contributions and limited extreme‑event data for reliable extrapolation."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.6,
+          "q50": 0.85,
+          "q95": 1.05,
+          "rationale": "For T10 events, attenuation and timing differences among tributaries often reduce the sum of listed tributary peaks at Borgharen (factor <1), but unlisted contributions or small synchronisation could produce values near or slightly above 1. I reflect this with a median below 1 and bounds spanning moderate attenuation to slight amplification."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.75,
+          "q50": 0.95,
+          "q95": 1.25,
+          "rationale": "For very rare (T1000) events, tributary peak synchronisation and contributions from unlisted parts of the basin increase the chance that the downstream peak is closer to or exceeds the simple sum. I set the median close to 1 and a wider upper bound to allow for possible amplification, while still allowing for some attenuation in unfavourable timing scenarios."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.65,
+          "q50": 0.9,
+          "q95": 1.1,
+          "rationale": "At Roermond for common (T10) floods, asynchronous tributary timing and flood wave attenuation typically reduce the downstream peak relative to the sum; however, uncertainties and missing tributaries can push the factor toward or slightly above 1. The distribution reflects these competing effects."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.85,
+          "q50": 1.05,
+          "q95": 1.3,
+          "rationale": "For T1000 events, increased synchronisation and contributions from parts of the basin not explicitly summed make factors ≥1 plausible. I place the median slightly above 1 to reflect a modest expectation of amplification in extreme events, with a broad upper tail for compound or highly synchronous floods."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.7,
+          "q50": 0.95,
+          "q95": 1.2,
+          "rationale": "Gennep sits further downstream where additional tributaries and basin areas can make the downstream peak closer to the sum; for T10 floods attenuation still plays a role. The median just below 1 represents a balance between attenuation and missing contributions, with bounds allowing both outcomes."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.9,
+          "q50": 1.1,
+          "q95": 1.35,
+          "rationale": "For T1000 conditions at Gennep, synchronisation of large tributary peaks and contributions from unlisted upstream areas make amplification (factor >1) a realistic possibility. I therefore set the median above 1 and a wide interval to represent epistemic uncertainty about timing, routing and unaccounted inflows."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 2",
+      "profile": "Coordinator for river crisis advisory operations with expertise in operational forecasting and emergency decision support for Rhine and Meuse high-flow events.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 60,
+          "q50": 140,
+          "q95": 300,
+          "rationale": "Vesdre at Chaudfontaine drains steep Ardennes terrain with flashy hydrology. A 10-year peak is plausibly on the order of a few 10s to a few 100s m3/s; uncertainty is driven by event synchronization, short records, and local rainfall extremes, so I allow a wide 90% interval."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 150,
+          "q50": 400,
+          "q95": 900,
+          "rationale": "The French Meuse at Chooz represents a substantial upstream reach of the Meuse. Ten-year peaks are likely in the low hundreds of m3/s but could be lower or substantially higher depending on catchment wetness and extreme rainfall. I reflect moderate-to-large uncertainty due to extrapolation from limited extremes and potential contributions from tributaries."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 30,
+          "q50": 110,
+          "q95": 350,
+          "rationale": "The Lesse is a relatively small, karst-influenced tributary with highly variable response to storms. A T10 discharge is expected in the low tens to low hundreds m3/s; wide bounds reflect uncertainty from karst storage/release behavior and sparse extreme-event observations."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 70,
+          "q50": 200,
+          "q95": 500,
+          "rationale": "The Amblève drains a moderate Ardennes catchment prone to rapid runoff. A median in the low hundreds is plausible for a 10-year event; the upper tail allows for rare, intense rainfall producing much larger peaks and uncertainties in attenuation and routing."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 150,
+          "q50": 450,
+          "q95": 1200,
+          "rationale": "The Sambre is a major Meuse tributary with substantial contributing area. Typical 10-year discharges are expected in the hundreds of m3/s; however, heavy uncertainty arises from catchment wetness, tributary synchronisation and possible ungauged contributions, so the high end is set quite large."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 200,
+          "q50": 500,
+          "q95": 1200,
+          "rationale": "The Ourthe is one of the larger tributaries and can produce high flows in 10-year events. Median around several hundred m3/s is reasonable; the interval captures uncertainty from event timing, flood wave amplification, and limited extreme-event sampling."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 40,
+          "q50": 120,
+          "q95": 400,
+          "rationale": "The Semois is a moderate but not large tributary; 10-year peaks are likely in the low hundreds or below. I allow a wide upper bound to account for rare storm clusters and uncertainty in antecedent conditions and routing."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 80,
+          "q50": 300,
+          "q95": 800,
+          "rationale": "The Rur (Roer) has a substantial upstream area and can produce sizeable floods. A median of a few hundred m3/s is plausible for a 10-year event; uncertainty is increased by possible cross-border management differences, storage effects and storm clustering."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 8,
+          "q50": 40,
+          "q95": 150,
+          "rationale": "The Geul at Meerssen is a relatively small catchment stream. Ten-year peaks are likely to be tens of m3/s; however, flash floods can produce much larger peaks locally, and limited long records justify a broad upper bound."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 25,
+          "q50": 120,
+          "q95": 400,
+          "rationale": "The Niers is a modestly sized tributary with potential for moderate floods. A median around a hundred m3/s is plausible for a 10-year event; substantial uncertainty derives from land use, channel capacity, and rare intense rainfall producing much larger peaks."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 600,
+          "q50": 1200,
+          "q95": 3000,
+          "rationale": "Chaudfontaine is a relatively small-to-moderate tributary catchment near Liège. The 1000-year discharge requires substantial extrapolation from observed records; local flashiness and upstream storage/attenuation create large epistemic uncertainty. I give a moderate median but wide tails to reflect uncertainty in extreme-event scaling and potential compound catchment responses."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 2000,
+          "q50": 3500,
+          "q95": 7000,
+          "rationale": "Chooz sits on a large reach of the Meuse upstream in France and represents one of the larger flow contributions in the regional network. For a 1000-year event the plausible peak is large; extrapolation uncertainty, possible contributions from unlisted subcatchments, and timing of tributary peaks justify a wide interval."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 600,
+          "q50": 1200,
+          "q95": 3000,
+          "rationale": "Gendron is a moderate-sized tributary. The 1000-year estimate is highly uncertain because of limited record length and uncertain flood-generating mechanisms (convective vs. large-scale storms). I use a similar scale to other mid-sized tributaries with a wide 90% interval."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 350,
+          "q50": 800,
+          "q95": 2000,
+          "rationale": "Martinrive represents a smaller tributary where extreme discharge estimates are strongly influenced by local storm intensity and catchment response. Large uncertainty arises from extrapolation and potential for flash floods; median is moderate but tails are broad to capture deep uncertainty."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 1500,
+          "q50": 2500,
+          "q95": 5000,
+          "rationale": "Salzinnes (Namur area on the Meuse) is a major location on the main stem; 1000-year peaks are expected to be large. Because main-stem peaks integrate many upstream sources and depend on timing, attenuation and unmonitored contributing areas, I place a high median and broad interval to reflect those uncertainties."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 400,
+          "q50": 1000,
+          "q95": 2500,
+          "rationale": "Tabreux is a moderate tributary where extreme floods depend on both local and upstream forcing. Limited direct information forces wide uncertainty for extrapolation to the 1000-year level; median reflects a reasonable central estimate with long upper tail for extreme compound events."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 100,
+          "q50": 300,
+          "q95": 900,
+          "rationale": "Membre is a relatively small tributary; typical discharges are low but extremes can be amplified by intense storms. Sparse data and nonlinearity of extreme runoff motivate a low median but long upper tail to reflect possibility of rare large floods."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 80,
+          "q50": 250,
+          "q95": 700,
+          "rationale": "Stah is a small catchment gauge; extremes are driven by local convective storms and small-scale spatial variability. Because of limited information and sensitivity to storm clustering, I assign a small median with a wide 90% interval upward."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 150,
+          "q50": 400,
+          "q95": 1000,
+          "rationale": "Meerssen (a tributary in the Dutch reach) is modest in size; 1000-year peaks are possible but constrained by catchment area. Uncertainties come from extrapolation and interactions with downstream backwater effects; interval reflects that uncertainty."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 60,
+          "q50": 200,
+          "q95": 600,
+          "rationale": "Goch (a smaller German tributary) typically has low mean flows but can experience large floods from intense rainfall. Sparse extreme-event data and local variability lead to a low median and substantial upper-tail uncertainty for a 1000-year return period."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.7,
+          "q50": 0.85,
+          "q95": 0.95,
+          "rationale": "For T10 events, tributary peaks are often asynchronous and attenuation reduces the downstream peak relative to the simple sum; I expect the downstream factor generally below 1. The interval captures uncertainty in synchronization and unmeasured contributing areas."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.8,
+          "q50": 0.95,
+          "q95": 1.1,
+          "rationale": "For extreme (T1000) events the factor may be closer to 1 because large-scale storms tend to synchronize tributary peaks, and unlisted upstream areas may contribute; however timing/attenuation uncertainty remains. I allow the factor to exceed 1 in the upper tail to account for missing contributions."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.75,
+          "q50": 0.9,
+          "q95": 1.02,
+          "rationale": "At Roermond under T10 conditions, partial synchronization and attenuation typically result in a factor slightly below 1. Small chance that locally aligned peaks or contributions from uncaptured subcatchments push the factor near or just above 1 is included."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.85,
+          "q50": 1.0,
+          "q95": 1.2,
+          "rationale": "Under T1000 conditions large-scale storms increase synchronization and missing tributary contributions become relatively more important, so the median approaches 1.0. Upper uncertainty allows for factors >1 when unlisted contributions or backwater effects amplify the downstream peak."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.7,
+          "q50": 0.88,
+          "q95": 1.05,
+          "rationale": "For Gennep at T10, asynchronous tributary timing and attenuation generally reduce the downstream peak; median below 1 reflects that. The upper tail allows the factor to exceed 1 in cases of strong synchronization or additional unaccounted inflows."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.8,
+          "q50": 0.98,
+          "q95": 1.25,
+          "rationale": "For T1000 events at Gennep, large-scale rainfall and snowmelt patterns increase the chance of synchronized peaks and contributions from uncaptured areas, so the median is close to 1. A substantial upper tail (>1) covers scenarios where the actual downstream peak exceeds the sum of listed tributary peaks due to additional inflows or routing effects."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 3",
+      "profile": "Flood risk researcher and expert advisor focusing on hydraulic boundary conditions, flood hazard modeling, and uncertainty in rare-event discharge estimates.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 80.0,
+          "q50": 140.0,
+          "q95": 280.0,
+          "rationale": "Vesdre at Chaudfontaine drains steep, partly urbanized Ardennes terrain that produces flashy responses to heavy rainfall. A 10-year peak is expected in the low-to-mid hundreds m3/s. I give a median of 140 m3/s with a relatively wide 90% interval (80–280 m3/s) to reflect uncertainty in extreme-event scaling, spatial variability of storms and limited information on local retention/attenuation and flood mitigation."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 600.0,
+          "q50": 1000.0,
+          "q95": 1600.0,
+          "rationale": "The French Meuse at Chooz is on the mainstem and integrates a large upstream area; 10-year floods are substantially larger than tributaries. I judge a median near 1,000 m3/s with a broad uncertainty (600–1,600 m3/s) because of uncertainty in upstream contributions, timing of tributary peaks and extrapolation of rating curves to infrequent flows."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 60.0,
+          "q50": 120.0,
+          "q95": 260.0,
+          "rationale": "The Lesse at Gendron is a smaller, flashy catchment with limestone karst influences that can both attenuate and concentrate flows depending on antecedent conditions. A 10-year flood is likely order 10^1–10^2 m3/s. Median 120 m3/s and wide bounds (60–260 m3/s) reflect uncertainty from karst storage, event clustering and limited record length."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 90.0,
+          "q50": 180.0,
+          "q95": 360.0,
+          "rationale": "The Amblève (Ambleve) drains steep Ardennes terrain with rapid runoff generation; 10-year peaks are expected in the low hundreds m3/s. Median 180 m3/s with a 90% interval 90–360 m3/s accounts for variability in storm intensity, soil moisture and possible channel/floodplain attenuation."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 350.0,
+          "q50": 700.0,
+          "q95": 1300.0,
+          "rationale": "The Sambre at Salzinnes collects a substantial upstream area including urban/industrial catchments, so 10-year peaks are large. I place the median at ~700 m3/s with wide bounds (350–1,300 m3/s) to capture uncertainty in spatial rainfall patterns, urban runoff contributions and potential upstream regulation."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 180.0,
+          "q50": 350.0,
+          "q95": 700.0,
+          "rationale": "The Ourthe at Tabreux is a major tributary of the Meuse with moderate-to-large 10-year discharges. A median ~350 m3/s is plausible, with a wide 90% interval (180–700 m3/s) reflecting uncertainty in tributary synchrony, flood wave attenuation and extrapolation to rare quantiles."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 90.0,
+          "q50": 200.0,
+          "q95": 420.0,
+          "rationale": "The Semois at Membre is a medium-sized catchment with variable response; 10-year flows are likely in the low hundreds m3/s. Median 200 m3/s and 90% interval 90–420 m3/s reflect uncertainty from catchment storage, spatially variable storms and limited observational constraints."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 50.0,
+          "q50": 120.0,
+          "q95": 300.0,
+          "rationale": "The Rur at Stah is a moderate tributary with mixed topography. A 10-year flood is likely between a few tens and a few hundred m3/s; median 120 m3/s. The lower bound (50) and upper bound (300) allow for uncertainty in extreme rainfall, land use and antecedent wetness."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 20.0,
+          "q50": 60.0,
+          "q95": 150.0,
+          "rationale": "The Geul at Meerssen is a relatively small, steep tributary producing modest 10-year peaks. Median ~60 m3/s is plausible; the 90% interval (20–150 m3/s) reflects uncertainty from storm concentration, local storage and possible urban influences in lower reaches."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 60.0,
+          "q50": 150.0,
+          "q95": 350.0,
+          "rationale": "The Niers at Goch drains a moderate agricultural/urban area with potential for substantial runoff in heavy storms. A median 150 m3/s is reasonable for a 10-year event, with wide bounds (60–350 m3/s) to cover variability in storm severity, catchment response and limited knowledge of flood control infrastructure."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 120,
+          "q50": 250,
+          "q95": 520,
+          "rationale": "Chaudfontaine is a relatively small-to-moderate subcatchment upstream of Liège. The 1000-year peak is dominated by extreme convective or synoptic rainfall; limited catchment area constrains absolute peaks. Large epistemic uncertainty due to lack of catchment area, return-period flood frequency data and potential urban/response effects, so wide 90% interval is used."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 600,
+          "q50": 1200,
+          "q95": 2400,
+          "rationale": "Chooz sits on a larger French reach of the Meuse/tributary system; for a 1000-year event expect substantially larger flows than small tributaries. Uncertainty large because of sparse metadata on contributing area and potential for very large synoptic floods in the Ardennes; interval reflects extrapolation uncertainty."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 90,
+          "q50": 200,
+          "q95": 460,
+          "rationale": "Gendron assessed as a smaller tributary gauge. 1000-year peaks likely in the low hundreds m3/s. Wide bounds reflect uncertainty in catchment routing, potential for localized extreme rainfall and lack of site-specific design/frequency information."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 70,
+          "q50": 150,
+          "q95": 360,
+          "rationale": "Martinrive assumed small urban/near-urban catchment; 1000-year discharge expected to be modest compared with mainstem locations. Uncertainty increased to cover unknown retention, channel modifications and urban runoff contribution."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 400,
+          "q50": 900,
+          "q95": 1800,
+          "rationale": "Salzinnes (Namur area) likely represents a larger subcatchment where tributary contributions concentrate; 1000-year flows plausibly near the high hundreds to low thousands m3/s. Interval captures epistemic uncertainty from incomplete information on contributing area and flood attenuation."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 140,
+          "q50": 300,
+          "q95": 650,
+          "rationale": "Tabreux judged a moderate tributary; median in the low hundreds m3/s for a 1000-year event, with wide tails to represent limited data and possible intense rainfall extremes."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 50,
+          "q50": 120,
+          "q95": 300,
+          "rationale": "Membre assessed as a relatively small tributary. 1000-year peaks expected to be modest; upper bound allows for localized extreme events and uncertainties in routing and storage."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 180,
+          "q50": 400,
+          "q95": 900,
+          "rationale": "Stah treated as a moderate upstream tributary with potential for substantial peaks under extreme rainfall. Interval reflects uncertainty in catchment responsiveness and possible contribution from connected subcatchments."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 900,
+          "q50": 2000,
+          "q95": 4200,
+          "rationale": "Meerssen, close to the mainstem near Maastricht, is expected to have much larger 1000-year discharges than small tributaries. Median and wide interval account for large-area responses, possible contributions from multiple tributaries and large uncertainty when extrapolating to 1000-year events."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 150,
+          "q50": 350,
+          "q95": 800,
+          "rationale": "Goch considered a moderate tributary on the German side; 1000-year flow likely in the low hundreds with a plausible tail to near 1000 m3/s in extreme synchronous events. Uncertainty large due to unknown catchment area and connectivity."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.7,
+          "q50": 0.88,
+          "q95": 0.98,
+          "rationale": "For frequent (T10) events tributary peaks are more likely to be asynchronous and attenuation in channels/ floodplains reduces summed peaks at Borgharen; factor expected below 1. Uncertainty reflects timing variability and incomplete tributary coverage."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.9,
+          "q50": 1.02,
+          "q95": 1.15,
+          "rationale": "For very rare (T1000) events storm systems are more spatially extensive so tributary peaks are more coincident; additionally some upstream area not listed may contribute, so the factor centers near 1 and can exceed 1. Interval allows for attenuation or undercoverage."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.65,
+          "q50": 0.85,
+          "q95": 1.0,
+          "rationale": "At Roermond (further downstream) timing offsets between tributaries and attenuation generally reduce the summed tributary peaks for frequent floods; median below 1 but upper tail allows near-coincidence."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.95,
+          "q50": 1.05,
+          "q95": 1.2,
+          "rationale": "For T1000, greater spatial coherence and additional unlisted contributing area make a factor slightly above 1 plausible; lower bound allows for partial cancellation/attenuation but central estimate >1."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.6,
+          "q50": 0.8,
+          "q95": 1.0,
+          "rationale": "Gennep is further downstream so for T10 events asynchronous peaks and floodplain storage reduce the sum; median well below 1 but upper bound admits near-simultaneous peaks in some seasons."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.95,
+          "q50": 1.1,
+          "q95": 1.3,
+          "rationale": "For very rare events, regional storms make tributary peaks more synchronous and there may be additional upstream contributory area not captured in listed tributaries; hence median above 1 and a wide upper tail to account for additive effects and uncertainty."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 4",
+      "profile": "Applied hydrologist with practical experience in catchment response, water-system operations, and local flood management in Limburg.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 120.0,
+          "q50": 200.0,
+          "q95": 380.0,
+          "rationale": "Vesdre at Chaudfontaine drains steep, partly urbanized Ardennes foothills and is prone to flashy responses. For a 10-year event I expect a moderate-to-large peak but not extreme compared with mainstem Meuse. Median represents a substantial convective/seasonal flood; lower bound allows for mild antecedent conditions and attenuation, upper bound allows for strong convective storms, saturated soils and limited attenuation."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 500.0,
+          "q50": 900.0,
+          "q95": 1600.0,
+          "rationale": "The French Meuse at Chooz represents a larger upstream portion of the Meuse with substantial contributing area. Ten‑year peaks are appreciably larger than small tributaries. Median reflects a sizable river flood; the lower bound allows for below‑average rainfall/runoff, while the upper bound accounts for strong large‑scale rainfall over the catchment and limited timing dispersion."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 80.0,
+          "q50": 180.0,
+          "q95": 360.0,
+          "rationale": "The Lesse is a medium‑sized tributary with karst and valley sections; responses can be flashy locally but overall catchment is moderate. Median reflects a moderate 10‑year peak; lower bound covers dry antecedent or partial attenuation, upper bound covers intense storms and quick routing through narrow valleys."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 100.0,
+          "q50": 220.0,
+          "q95": 450.0,
+          "rationale": "The Amblève (Ambleve) drains steep Ardennes terrain producing rapid runoff. Ten‑year floods can be substantial relative to basin size. Median reflects typical flashy peak; bounds widen to reflect uncertainty in storm intensity, soil moisture and possible channel constraints/attenuation."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 300.0,
+          "q50": 600.0,
+          "q95": 1200.0,
+          "rationale": "The Sambre at Salzinnes is a relatively large tributary entering the Meuse near Namur; its 10‑year peaks are large due to catchment extent and potential synchronized runoff from subcatchments. Median is substantial; lower bound accounts for partial desynchronisation or dry antecedent, upper bound allows for widespread heavy rainfall and near‑simultaneous subcatchment peaks."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 400.0,
+          "q50": 800.0,
+          "q95": 1600.0,
+          "rationale": "The Ourthe at Tabreux is one of the larger tributaries in the basin with steep upstream areas feeding into confined valleys. A 10‑year event is expected to be large. Median reflects a major tributary flood; bounds capture uncertainty from timing, storm size and possible floodplain storage/attenuation."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 70.0,
+          "q50": 200.0,
+          "q95": 450.0,
+          "rationale": "The Semois at Membre is a smaller to medium river with mixed catchment characteristics (forested headwaters, valleys). I expect moderate 10‑year peaks with potential for rapid rises during intense storms. Lower bound for mild conditions, upper bound for extreme convective storms and limited attenuation."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 80.0,
+          "q50": 220.0,
+          "q95": 520.0,
+          "rationale": "The Rur (Roer) at Stah drains a moderately sized catchment with both rural and urban influences; flood peaks can be large for 10‑year events especially with basinwide rainfall. Median reflects a typical significant peak; bounds reflect uncertainty in storm coverage, antecedent wetness and regulated reaches."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 25.0,
+          "q50": 80.0,
+          "q95": 180.0,
+          "rationale": "The Geul at Meerssen is a relatively small, steep tributary in the southern Netherlands/Limburg. Typical 10‑year peaks are modest compared with larger tributaries but can spike quickly. Median is a moderate flash flood; lower bound represents mild events or good infiltration, upper bound accounts for intense convective storms producing sudden high peaks."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 60.0,
+          "q50": 180.0,
+          "q95": 420.0,
+          "rationale": "The Niers at Goch is a small-to-medium river with gentle to moderate slopes and mixed landuse; 10‑year floods can be notable but generally smaller than major Meuse tributaries. Median reflects a moderate peak; lower bound accounts for less extensive rainfall/runoff, upper bound allows for synchronized heavy rainfall across the catchment and reduced infiltration."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 300,
+          "q50": 800,
+          "q95": 2000,
+          "rationale": "Chaudfontaine sits on a relatively small-to-moderate upstream catchment. Under a stationary 1000-year extreme-event concept there is substantial epistemic uncertainty (limited information about local storage, floodplain extent and timing). I therefore give a median in the high hundreds of m3/s but allow a wide lower tail (small basin response) and an upper tail for strong catchment-wide synchronisation and extreme rainfall."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 600,
+          "q50": 1500,
+          "q95": 3500,
+          "rationale": "Chooz is on the mainstem Meuse in an upstream/central part of the basin so peak discharges for a 1000-year event will be substantially larger than small tributaries. The uncertainty interval reflects uncertainty in regional extreme rainfall, snow/melt contributions, and routing; median is a few thousand m3/s with plausible lower and higher extremes."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 80,
+          "q50": 300,
+          "q95": 1200,
+          "rationale": "Gendron is likely a small tributary gauge. I place the median at a few hundred m3/s for a 1000-year event but keep a long upper tail for catchment saturation, coincident runoff and possible upstream contributions; the lower bound reflects chance that the catchment is quite small and less extreme."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 60,
+          "q50": 200,
+          "q95": 900,
+          "rationale": "Martinrive appears to be a relatively small catchment location. I assume a median of a couple of hundred m3/s for a 1000-year event, with wide uncertainty towards very large values if extreme synchronisation/meteorology occurs and towards low values if the catchment response is limited."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 900,
+          "q50": 2200,
+          "q95": 5000,
+          "rationale": "Salzinnes (Namur area) is on a larger section of the Meuse with a substantial upstream contributing area. For a 1000-year event I set the median in the low thousands of m3/s. Uncertainty is large because of routing, tributary timing and ungauged contributions; the upper bound allows rare very large basin-wide floods while the lower bound allows for less extreme realisations."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 100,
+          "q50": 400,
+          "q95": 1500,
+          "rationale": "Tabreux is likely a small-to-medium tributary gauge. Median placed at a few hundred m3/s for the 1000-year event with a broad interval to represent epistemic uncertainty about catchment response, potential for localised extreme rainfall and timing with upstream tributaries."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 30,
+          "q50": 150,
+          "q95": 800,
+          "rationale": "Membre looks like a small tributary; median ~150 m3/s for an extreme rare event. Large relative uncertainty is included because small catchments can either remain limited or produce surprisingly large peaks under extreme convective storms or saturated antecedent conditions."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 25,
+          "q50": 120,
+          "q95": 700,
+          "rationale": "STAH is assumed to be a small catchment gauge. Median modest (around 100–150 m3/s) for a 1000-year event, but with a long upper tail for rare catchment-scale synchronisation and a low lower bound for limited runoff scenarios."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 700,
+          "q50": 1800,
+          "q95": 4500,
+          "rationale": "Meerssen (lower Meuse / near Maastricht) integrates a large upstream area and thus has high potential peak discharges for very rare events. I place the median near a couple thousand m3/s, with a wide interval because of routing effects, tributary synchronisation and the possibility of contributions from ungauged areas."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 900,
+          "q50": 2500,
+          "q95": 6000,
+          "rationale": "Goch is downstream in the lower Meuse/branching area and receives substantial upstream flows; for a 1000-year event median is in the low thousands. The interval is broad to reflect uncertainty in peak timing of multiple tributaries, floodplain storage and potential additional ungauged inflows."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.8,
+          "q50": 0.92,
+          "q95": 1.05,
+          "rationale": "For T10 conditions tributary peaks are less likely to be perfectly synchronous and attenuation/storage reduces the downstream peak relative to the sum. However, some ungauged areas may push the factor above 1. I therefore give a median slightly below 1, with bounds allowing for both attenuation and modest extra contribution."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.9,
+          "q50": 1.0,
+          "q95": 1.15,
+          "rationale": "For very rare events tributary peaks are more likely to coincide and ungauged upstream contributions become important, so the factor is closer to or slightly above 1. Uncertainty remains about timing and local routing so bounds span somewhat below to moderately above unity."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.82,
+          "q50": 0.94,
+          "q95": 1.07,
+          "rationale": "Roermond is downstream of several tributaries; for T10 events asynchronicity and attenuation tend to reduce the downstream peak relative to the simple sum of listed tributaries. I give a median modestly below 1 with uncertainty allowing for some ungauged contributions that could push the factor slightly above 1."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.9,
+          "q50": 1.0,
+          "q95": 1.18,
+          "rationale": "For T1000 events tributary synchronisation and contributions from ungauged parts of the catchment make the factor likely close to or above 1. I allow a reasonable chance it is below 1 due to attenuation but include a substantial upper tail for combined extremes and additional inflows."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.78,
+          "q50": 0.92,
+          "q95": 1.06,
+          "rationale": "Gennep is further downstream and receives many tributaries; for T10 events timing mismatches and floodplain attenuation typically reduce the peak relative to the summed tributary peaks. Median below 1 is therefore appropriate, with uncertainty to allow both attenuation-dominated and contribution-dominated outcomes."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.88,
+          "q50": 1.02,
+          "q95": 1.2,
+          "rationale": "At Gennep for very rare events there is substantial chance of synchronised peaks and significant ungauged upstream inflows, so the multiplicative factor is likely around or above 1. I include lower probability of attenuation-dominated scenarios and an upper tail for compounded basin-wide extremes."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 5",
+      "profile": "Hydrologist focused on global and regional hydrological modeling, scaling behavior, and process-based interpretation of flood magnitude and timing.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 60,
+          "q50": 150,
+          "q95": 350,
+          "rationale": "Vesdre at Chaudfontaine drains a moderately sized, upland Ardennes catchment with relatively steep slopes but also significant flow regulation and reservoirs upstream that reduce and attenuate peaks. T10 flows are therefore moderate but can be amplified during extreme convective storms. I assign a median representative of a moderate flood peak, with a roughly ×0.4/×2.3 asymmetric 90% interval to reflect uncertainty about storm clustering, reservoir operation and local spatial rainfall variability."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 120,
+          "q50": 260,
+          "q95": 600,
+          "rationale": "The French Meuse at Chooz is a mainstem location upstream of major confluences but draining a substantial upstream area. Peak flows for a 10-year event are appreciably larger than small tributaries. Uncertainty is substantial due to variability in basin scale rainfall patterns and potential contributions from ungauged tributaries; I choose a median consistent with a moderate mainstem T10 and a wide upper tail to allow for clustered heavy precipitation or snowmelt contribution in extreme years."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 30,
+          "q50": 110,
+          "q95": 260,
+          "rationale": "The Lesse is a karst-influenced, relatively small-to-moderate catchment. Karst drainage can produce flashy responses to intense storms but also strong attenuation and storage in dry periods. Median reflects a modest T10 peak for a medium-sized tributary; the lower bound allows for strong attenuation/low antecedent wetness, the upper bound allows for highly concentrated storm runoff and rapid karst response."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 50,
+          "q50": 160,
+          "q95": 360,
+          "rationale": "The Amblève drains upland Ardennes terrain with steep slopes and rapid runoff generation, producing relatively flashy floods. T10 median set moderately high relative to smaller karst streams; interval allows for variability in rainfall intensity, soil moisture and tributary synchronisation which can greatly amplify peaks."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 180,
+          "q50": 480,
+          "q95": 1200,
+          "rationale": "The Sambre at Salzinnes is one of the larger tributaries in the basin and conveys substantial flow to the Meuse. A higher median is warranted. Large uncertainty (wide 90% interval) reflects variability in the contributing area, potential simultaneous high flows across subcatchments, and limited information on upstream regulation; extreme storm clusters could push peaks well above the median."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 90,
+          "q50": 220,
+          "q95": 480,
+          "rationale": "Ourthe at Tabreux drains a sizeable Ardennes catchment with mixed response characteristics (some regulation, steep tributaries). Median reflects a moderate-to-large T10 peak; uncertainty captures differences in timing between tributaries, antecedent wetness and storm intensity, all of which substantially affect the downstream peak."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 50,
+          "q50": 160,
+          "q95": 380,
+          "rationale": "Semois at Membre is an upland, forested/peaty catchment with flashy responses in steep sectors but also storage in headwaters. Median set similar to other mid-sized Ardennes tributaries. Wide interval to represent uncertainty in storm location, snowmelt contribution and potential groundwater-fed baseflow that can alter peak magnitudes."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 40,
+          "q50": 140,
+          "q95": 340,
+          "rationale": "The Rur at Stah drains a moderate catchment in the border region with mixed terrain; flood generation can be rapid where slopes are steep but moderated in lower reaches. Median reflects a moderate T10; 90% interval covers low antecedent-wetness scenarios up to synchronized, basin-wide heavy rainfall producing much larger peaks."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 15,
+          "q50": 70,
+          "q95": 170,
+          "rationale": "The Geul at Meerssen is a relatively small upland tributary (limestone/loess influence) with typically small-to-moderate floods but capable of rapid response in intense storms. Median modest; lower bound near small flashy-event low end, upper bound allows for extreme convective storm producing a large but plausible peak for a small catchment."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 30,
+          "q50": 120,
+          "q95": 300,
+          "rationale": "The Niers at Goch drains a moderate lowland-to-upland catchment with mixed flood dynamics; flows are generally smaller than mainstem Meuse tributaries but can be significant under heavy regional rainfall. Median chosen to reflect a typical moderate T10, with an interval that captures uncertainty in spatial rainfall patterns, catchment wetness and contributions from minor tributaries."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 90.0,
+          "q50": 250.0,
+          "q95": 900.0,
+          "rationale": "Chaudfontaine is a relatively small upstream tributary. Extrapolation to a 1000-year event implies large epistemic uncertainty from limited extreme observations and catchment non-linearities. Median (250 m3/s) reflects a plausible large rare peak for a small–moderate basin; the 90% interval is wide (≈0.36–3.6× the median) to reflect uncertainty in scaling, rainfall intensity extremes and routing/attenuation effects."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 500.0,
+          "q50": 1200.0,
+          "q95": 3500.0,
+          "rationale": "Chooz sits on a larger reach of the Meuse system and so its 1000‑yr peak can be substantially larger. The median (1200 m3/s) represents a central estimate for a sizeable river section; lower bound allows for less extreme realizations or upstream attenuation, upper bound reflects possibilities of basin‑wide synchronous extreme precipitation and limited attenuation. Large extrapolation uncertainty motivates a broad interval."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 60.0,
+          "q50": 150.0,
+          "q95": 525.0,
+          "rationale": "Gendron is assessed as a small to moderate tributary. Median 150 m3/s is a central estimate; the interval (60–525 m3/s) is wide to capture epistemic uncertainty from sparse data, rainfall spatial variability and potential compound drivers (concurrent tributary peaks). The interval intentionally allows for low-probability extreme amplification."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 180.0,
+          "q50": 500.0,
+          "q95": 1800.0,
+          "rationale": "Martinrive is taken as a moderate basin where routing and storage can moderate some floods but large events remain possible. Median 500 m3/s; wide lower and upper bounds reflect uncertainty in extreme precipitation representation, catchment saturation states, and potential upstream contributions that are not perfectly correlated."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 700.0,
+          "q50": 1800.0,
+          "q95": 6300.0,
+          "rationale": "Salzinnes is judged to be on a relatively large branch/near a confluence, so its 1000‑yr discharge can be large. Median 1800 m3/s reflects a major rare event; bounds (700–6300 m3/s) are broad because of high uncertainty in extreme-event scaling, possible contributions from multiple tributaries, and the difficulty of extrapolating to 1000‑yr return levels."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 40.0,
+          "q50": 100.0,
+          "q95": 350.0,
+          "rationale": "Tabreux is treated as a smaller tributary where median 100 m3/s is plausible for a rare event. The 90% interval (40–350 m3/s) reflects uncertainty due to limited extreme-event sampling, potential orographic rainfall bursts or conversely strong attenuation in the channel network."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 30.0,
+          "q50": 80.0,
+          "q95": 300.0,
+          "rationale": "Membre is assumed to be a small tributary. Median 80 m3/s; the interval (30–300 m3/s) is wide to reflect uncertainty in storm severity, localised convective events, and possible interaction with upstream storage or regulation that may or may not limit extremes."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 20.0,
+          "q50": 60.0,
+          "q95": 250.0,
+          "rationale": "Stah is assessed as a small catchment. Median 60 m3/s for a 1000‑yr event is plausible; wide 90% bounds (20–250 m3/s) reflect substantial epistemic uncertainty from extrapolation, rainfall variability and limited observational record."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 600.0,
+          "q50": 1500.0,
+          "q95": 5250.0,
+          "rationale": "Meerssen is downstream and integrates substantial upstream area, so its extreme discharge can be large. Median 1500 m3/s is a central estimate; the interval (600–5250 m3/s) is broad to accommodate structural model uncertainty, timing/attenuation of multiple tributary peaks, and the possibility of very large basin‑wide extremes."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 450.0,
+          "q50": 1200.0,
+          "q95": 4200.0,
+          "rationale": "Goch is treated as a fairly large tributary/downstream station. Median 1200 m3/s; wide bounds (450–4200 m3/s) reflect uncertainty in the spatial extent of extreme precipitation, contributions from ungauged subcatchments, and routing interactions during extreme events."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.6,
+          "q50": 0.8,
+          "q95": 1.0,
+          "rationale": "For T10 events tributary peaks are often asynchronous and attenuation reduces the sum, so the multiplicative factor at Borgharen is expected to be below 1 on average. Median 0.80 reflects moderate desynchronisation/attenuation; range 0.60–1.00 allows for cases of stronger synchrony or missing upstream contributions, but leans toward reduction."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.85,
+          "q50": 1.0,
+          "q95": 1.2,
+          "rationale": "For very rare (T1000) events spatial coherence tends to increase and additional ungauged contributions can matter; median near 1.0 reflects expectation that sum of tributary peaks approximates downstream peak. Interval (0.85–1.20) allows for some attenuation in unlucky timing or for larger-than-sum contributions from unlisted areas."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.55,
+          "q50": 0.75,
+          "q95": 0.95,
+          "rationale": "At Roermond for T10 events, attenuation and timing differences among tributaries likely reduce the downstream peak relative to the sum. Median 0.75, with plausible range 0.55–0.95 to reflect uncertainty about synchrony and local routing effects."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.8,
+          "q50": 0.95,
+          "q95": 1.12,
+          "rationale": "For T1000 events the factor is expected closer to unity than for frequent events because extremes become more spatially extensive; median 0.95 but allowing 0.80–1.12 to reflect both potential attenuation and the possibility that additional ungauged areas or channel interactions raise the downstream peak above the simple sum."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.7,
+          "q50": 0.9,
+          "q95": 1.1,
+          "rationale": "Gennep sits further downstream where some additional upstream areas may not be included in the summed tributaries. For T10 events median 0.90 reflects moderate closeness to the sum but still possible desynchronisation; range 0.70–1.10 captures uncertainty including cases where unlisted contributions increase the downstream peak."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.9,
+          "q50": 1.05,
+          "q95": 1.25,
+          "rationale": "For T1000 events, high spatial coherence and contributions from ungauged parts make it plausible for the downstream peak to equal or slightly exceed the sum. Median 1.05, with interval 0.90–1.25 to encompass uncertainties in timing, flood wave superposition and additional catchment inputs."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 6",
+      "profile": "Water and climate consultant specializing in translating hydrological uncertainty into actionable planning advice for adaptation and risk reduction.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 60,
+          "q50": 120,
+          "q95": 250,
+          "rationale": "Vesdre at Chaudfontaine is a moderately sized, relatively flashy upland catchment. A 10‑year peak is plausibly in the low hundreds of m3/s; given limited information I allow a broad 90% range from O(60) to O(250) m3/s to reflect uncertainty in rainfall extremes, catchment response and potential measurement/extrapolation error."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 350,
+          "q50": 700,
+          "q95": 1300,
+          "rationale": "The French Meuse at Chooz represents a large main‑stem reach with a substantial upstream area. Typical decadal floods on large European rivers are several hundred to order‑thousand m3/s. I place the median near 700 m3/s with a wide 90% interval (350–1300) to cover uncertainty in upstream contributions, spatial variability of storms and statistical extrapolation."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 30,
+          "q50": 80,
+          "q95": 220,
+          "rationale": "The Lesse is a smaller tributary often influenced by karst hydrology and flashy responses. A 10‑year peak is likely in the tens to low hundreds of m3/s. I use a conservative, asymmetric uncertainty band (30–220 m3/s) with median ~80 m3/s to reflect possible concentrated storms and karst storage effects."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 50,
+          "q50": 150,
+          "q95": 350,
+          "rationale": "The Amblève (at Martinrive) drains steep Ardennes terrain and can generate substantial short‑lived peaks. Expected T10 discharge is probably in the low hundreds; given uncertainty about storm magnitudes and timing I assign a median of 150 m3/s and a 90% range 50–350 m3/s."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 150,
+          "q50": 350,
+          "q95": 800,
+          "rationale": "The Sambre at Salzinnes is a sizeable tributary with urbanised reaches; 10‑year flows are commonly a few hundred m3/s. I set a central estimate of 350 m3/s, with a broad lower and upper bound (150–800) reflecting uncertainty in catchment wetness, upstream regulation and storm clustering."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 150,
+          "q50": 400,
+          "q95": 900,
+          "rationale": "The Ourthe is one of the main Meuse tributaries and can produce large floods. A median near 400 m3/s for a 10‑year event is plausible; I allow wide uncertainty (150–900) to capture possible variability in contributing subcatchments, antecedent moisture and flood wave timing."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 40,
+          "q50": 120,
+          "q95": 300,
+          "rationale": "The Semois at Membre drains a hilly Ardennes area with flashy behaviour but smaller scale than the largest tributaries. I estimate a median T10 around 120 m3/s and a 90% interval 40–300 m3/s to represent uncertainty in extreme rainfall and storage effects."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 120,
+          "q50": 350,
+          "q95": 800,
+          "rationale": "The Rur at Stah is a moderately large transboundary river with potential for substantial floods; a 10‑year peak plausibly sits in the low hundreds. I choose a median of 350 m3/s and a wide uncertainty range (120–800) reflecting differences in upstream contributions, snow/seasonal effects and event coincidence."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 20,
+          "q50": 60,
+          "q95": 160,
+          "rationale": "The Geul at Meerssen is a relatively small upland tributary. Typical decadal peaks are likely in the tens of m3/s rather than hundreds. I set a median of 60 m3/s with a 90% interval 20–160 m3/s to allow for occasional intense storms and uncertainty in catchment response."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 40,
+          "q50": 120,
+          "q95": 320,
+          "rationale": "The Niers at Goch is a moderate lowland tributary; 10‑year discharges are likely in the low hundreds. Given limited precise information I set a median of 120 m3/s and a broad 90% interval (40–320) to capture uncertainty from storm intensity, land use and hydrological connectivity."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 60,
+          "q50": 200,
+          "q95": 600,
+          "rationale": "Chaudfontaine is a relatively small-to-medium headwater catchment. A 1000-year peak is dominated by extreme convective or widespread precipitation; extrapolation from shorter records and local storage/attenuation give large uncertainty. I adopt a broad 90% interval (≈ factor 0.3–3 of the median) to cover hydrological model and sampling uncertainty."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 500,
+          "q50": 1500,
+          "q95": 4500,
+          "rationale": "Chooz is on the mainstem in a larger upstream reach; 1000‑yr floods there can be an order of magnitude larger than small tributaries. I allow a wide interval to reflect uncertainty in extreme-event scaling, historical record limitations and potential contributions from unmonitored subcatchments."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 200,
+          "q50": 800,
+          "q95": 2200,
+          "rationale": "Gendron is a medium-sized tributary location. The median reflects moderate catchment area and routing; the large upper tail accounts for compound extremes and uncertainty when extrapolating to 1000-year return levels."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 80,
+          "q50": 300,
+          "q95": 900,
+          "rationale": "Martinrive appears to be a smaller tributary with faster response. The 90% interval is wide because short records and event timing uncertainty (attenuation versus synchronous peaks) make extreme quantiles uncertain."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 400,
+          "q50": 1200,
+          "q95": 3600,
+          "rationale": "Salzinnes (near a larger urban/river confluence) likely experiences substantial peaks for extreme events. I use a broad multiplicative uncertainty around the median to represent model/extrapolation and possible unaccounted upstream contributions."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 150,
+          "q50": 700,
+          "q95": 2000,
+          "rationale": "Tabreux is a medium tributary where routing and contribution uncertainty are significant for very rare events. The interval captures both lower-bound attenuation scenarios and high-end compound-runoff possibilities."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 40,
+          "q50": 150,
+          "q95": 450,
+          "rationale": "Membre is a small catchment with relatively low median 1000‑yr discharge but high proportional uncertainty because of short records, local convective extremes and sensitivity to initial conditions."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 20,
+          "q50": 80,
+          "q95": 240,
+          "rationale": "Stah is likely a very small headwater stream. Small basins have lower absolute peaks but very large relative uncertainty when extrapolating to 1000‑yr events; hence a wide multiplicative range around the median."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 250,
+          "q50": 700,
+          "q95": 2000,
+          "rationale": "Meerssen is a lower tributary/mainstem location with moderate-to-large potential peaks. Uncertainty reflects possible synchronization of tributary peaks, model/extrapolation error and unmonitored contributions."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 120,
+          "q50": 400,
+          "q95": 1200,
+          "rationale": "Goch represents a mid-sized downstream/side-catchment site. The 90% interval allows for both damped responses and rare very large compound floods given limited extreme-event information."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.75,
+          "q50": 0.9,
+          "q95": 1.05,
+          "rationale": "For T10 events, tributary peaks are less likely to be perfectly synchronous and attenuation often reduces the downstream peak; median <1. Uncertainty allows for occasions where unaccounted runoff or coincidence raises the factor above 1."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.8,
+          "q50": 0.95,
+          "q95": 1.15,
+          "rationale": "For very rare (T1000) events spatial coherence of heavy rainfall can increase synchrony, so the median factor is closer to 1; I allow a reasonable probability (>5%) that the downstream peak exceeds the summed tributary peaks due to unlisted contributions or routing effects."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.7,
+          "q50": 0.85,
+          "q95": 1.0,
+          "rationale": "At Roermond for frequent (T10) floods, timing dispersion typically reduces the downstream peak relative to the sum; median <1. The upper bound allows for near-synchronous local events or missing upstream contributions."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.75,
+          "q50": 0.95,
+          "q95": 1.2,
+          "rationale": "For T1000 events, larger-scale storms can synchronize tributary peaks and unmonitored areas can contribute; median close to 1 but with substantial upper-tail risk that factor exceeds 1 due to added contributions."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.75,
+          "q50": 0.9,
+          "q95": 1.05,
+          "rationale": "Gennep for T10 events is likely dominated by timing dispersion so the downstream factor tends to be <1; uncertainty allows for occasional higher factors from synchronous events or unaccounted catchments."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.8,
+          "q50": 1.0,
+          "q95": 1.25,
+          "rationale": "For T1000 events the chance of large-scale synchronous precipitation and contributions from ungauged areas is higher; median at 1 (equal to the sum) with a notable upper tail reflecting possible extra contributions and routing effects."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 7",
+      "profile": "Advisor in the Meuse expert group with emphasis on river-system behavior, flood preparedness, and interpretation of discharge scenarios for operations.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 160,
+          "q50": 250,
+          "q95": 380,
+          "rationale": "Vesdre at Chaudfontaine is a flashy, moderately sized Ardennes tributary with steep slopes and urban/industrial influences that amplify peaks. The median (250 m3/s) reflects a fairly large 10‑yr peak for this catchment; the lower bound (160) allows for milder rainfall/runoff realizations and partial attenuation, the upper bound (380) allows for very intense localized storms, wet antecedent conditions and uncertainty in catchment response and measurement/extrapolation."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 180,
+          "q50": 320,
+          "q95": 520,
+          "rationale": "French Meuse at Chooz integrates a substantial upstream area but is still upstream of major downstream attenuation. The median (320 m3/s) is my best estimate for a 10‑yr peak; the 5% lower (180) accounts for unusually low runoff efficiency scenarios and measurement/record uncertainty, the 95% upper (520) covers clustered heavy rainfall, saturated soils and uncertainties in extreme-event extrapolation."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 35,
+          "q50": 70,
+          "q95": 140,
+          "rationale": "The Lesse at Gendron is a relatively small, karst-influenced tributary with flashy behaviour but limited drainage area. Median (70 m3/s) reflects typical 10‑yr peak; lower bound (35) covers dry antecedent or limited catchment activation in karst systems; upper bound (140) allows for strong convective storms and uncertainty in extrapolating extremes from limited records and subterranean storage effects."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 80,
+          "q50": 140,
+          "q95": 260,
+          "rationale": "The Amblève (Martinrive) drains steep Ardennes terrain producing rapid runoff. Median (140 m3/s) is the central expectation for a 10‑yr peak. The 5% lower (80) recognizes possible milder storms or storage/attenuation, while the 95% upper (260) allows for extreme convective rainfall, saturated catchment conditions and model/measurement uncertainty inherent in extrapolation."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 350,
+          "q50": 600,
+          "q95": 1100,
+          "rationale": "The Sambre at Salzinnes drains a large, mixed landscape entering the Meuse near Namur; it can produce very large peaks. Median (600 m3/s) is my best central estimate for a 10‑yr event. Lower bound (350) allows for less-efficient runoff or spatial desynchronisation of tributary peaks; upper bound (1100) reflects potential for widespread heavy precipitation, basin-wide saturation and substantial uncertainty in tail extrapolation and historical record completeness."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 200,
+          "q50": 400,
+          "q95": 800,
+          "rationale": "The Ourthe at Tabreux is a major Meuse tributary with sizeable catchment and potential for large floods. Median (400 m3/s) represents expected 10‑yr magnitude. The 5% lower (200) allows for less extreme rainfall patterns or attenuation; the 95% upper (800) covers full-basin synchronised extreme events, wet antecedent conditions and uncertainty in extreme-value extrapolation."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 120,
+          "q50": 220,
+          "q95": 420,
+          "rationale": "The Semois at Membre drains the Ardennes with moderate-to-large area and is prone to sustained high flows. Median (220 m3/s) is central estimate for a 10‑yr peak. Lower bound (120) accounts for less severe storms or storage effects; upper bound (420) allows for intense long-duration rainfall, saturated soils and uncertainty in record-based extrapolation."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 60,
+          "q50": 120,
+          "q95": 260,
+          "rationale": "The Rur (Roer) at Stah is a medium-sized tributary with mixed response. Median (120 m3/s) is the best estimate for a 10‑yr peak. Lower bound (60) covers weak event/attenuation scenarios; upper bound (260) allows for strong regional storms, tributary synchronization and uncertainty in extreme extrapolation and hydrological parameter variability."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 20,
+          "q50": 45,
+          "q95": 100,
+          "rationale": "The Geul at Meerssen is a relatively small, steep headwater stream with flashy responses but limited drainage area. Median (45 m3/s) is the expected 10‑yr peak. Lower bound (20) allows for modest events or inactive subcatchments; upper bound (100) allows for intense convective storms, local saturation and uncertainty due to limited extreme-event data and rapid response dynamics."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 50,
+          "q50": 120,
+          "q95": 260,
+          "rationale": "The Niers at Goch is a moderate-sized tributary with agricultural land cover and mixed runoff behaviour. Median (120 m3/s) reflects a plausible 10‑yr peak. The 5% lower (50) accounts for low-runoff or desynchronised tributary scenarios; the 95% upper (260) covers strong storm clusters, saturated catchments and uncertainty in extreme-value estimation and measurement records."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 200.0,
+          "q50": 450.0,
+          "q95": 1200.0,
+          "rationale": "Chaudfontaine is a modest-to-medium sized tributary subcatchment upstream of Liège. Under a stationary climate the 1000‑year peak is unlikely to be in the many thousands but can be several hundreds of m3/s. I allow wide tails to represent limited information on local storage, timing of tributary contributions and topographic controls: low end reflects conservative attenuation and confined extreme precipitation; high end allows for very large convective storms and synchronization with upstream peaks."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 1000.0,
+          "q50": 3000.0,
+          "q95": 9000.0,
+          "rationale": "Chooz sits on the mainstem French Meuse with a large upstream catchment. For a 1000‑year event the median is high compared with small tributaries; however extreme extrapolation uncertainty is large due to possible meteorological extremes and cascade of tributary contributions. The lower bound recognizes that very extreme events are rare, the upper bound allows for very large compound basinwide events and uncertainty in flood routing."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 150.0,
+          "q50": 400.0,
+          "q95": 1100.0,
+          "rationale": "Gendron is assessed as a moderate tributary gauge. I judge the 1000‑yr discharge most likely in the low hundreds of m3/s but with long tail for extreme synchronised upstream runoff and local convective storms; uncertainty widened to reflect sparse information on catchment storage and channel capacity."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 80.0,
+          "q50": 250.0,
+          "q95": 800.0,
+          "rationale": "Martinrive is assessed as a smaller tributary. Median reflects a few hundred m3/s for a 1000‑yr event; range expanded downward for possibility of strong attenuation and upward for rare, highly concentrated rainfall plus coincident upstream peaks."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 700.0,
+          "q50": 1800.0,
+          "q95": 5000.0,
+          "rationale": "Salzinnes (Namur area) is a larger gauge near major confluences; the median 1000‑yr discharge is substantially higher than small tributaries. Uncertainty is large because of possible full-basin events and the influence of Sambre/Meuse confluences; upper tail allows for compound extremes."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 40.0,
+          "q50": 120.0,
+          "q95": 400.0,
+          "rationale": "Tabreux is judged a relatively small tributary. Median around a hundred m3/s for a 1000‑yr event, with a wide interval to reflect uncertainty in local channel response and possible catchment saturation or intense convective storms."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 20.0,
+          "q50": 90.0,
+          "q95": 350.0,
+          "rationale": "Membre is assessed as a small headwater tributary: typical 1000‑yr peaks are likely below a few hundred m3/s. I provide a low median with a long upper tail to represent possibility of highly localised extremes and uncertainty in extrapolating extreme quantiles from limited records."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 10.0,
+          "q50": 60.0,
+          "q95": 300.0,
+          "rationale": "Stah is judged a small stream gauge with modest typical flows. The 1000‑yr median is therefore relatively small, but the uncertainty range is wide because of potential for flash floods in steep subcatchments and limited information on flood attenuation measures."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 70.0,
+          "q50": 220.0,
+          "q95": 700.0,
+          "rationale": "Meerssen (Geul/tributary area) is a medium‑sized tributary. Median chosen in low hundreds of m3/s for a 1000‑yr event; bounds reflect uncertainty from channel routing, floodplain storage and potential synchronisation with upstream tributaries."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 120.0,
+          "q50": 450.0,
+          "q95": 1300.0,
+          "rationale": "Goch (Niers region) is assessed as a medium tributary with potential for substantial peak discharges in extreme events. Median reflects moderate-sized extreme peaks; the upper tail allows for rare basin‑scale synchronised events and uncertainty in local attenuation and contributions from ungauged areas."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.75,
+          "q50": 0.9,
+          "q95": 1.05,
+          "rationale": "For T10 events I expect partial timing mismatch between tributary peaks and some attenuation in the main channel, so the downstream Borgharen peak is likely somewhat less than the sum of listed tributaries. However additional ungauged areas and local contributions can push the factor above 1 in some realizations. The interval reflects uncertainty in synchronization, attenuation and ungauged inflows."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.85,
+          "q50": 0.98,
+          "q95": 1.12,
+          "rationale": "For very large (T1000) events tributary peaks are more likely to synchronize and ungauged catchments can contribute significantly; attenuation is less effective when channels are overwhelmed. I therefore shift the median closer to 1 and widen the upper tail to allow the downstream peak to exceed the simple sum-of-peaks."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.78,
+          "q50": 0.95,
+          "q95": 1.1,
+          "rationale": "At Roermond for T10 events attenuation and timing differences typically reduce the downstream peak relative to the sum of tributaries, but additional tributaries and flood routing variability allow factors near or slightly above unity. The interval captures uncertainty in timing and floodplain effects."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.9,
+          "q50": 1.03,
+          "q95": 1.2,
+          "rationale": "For T1000 events I expect greater chance of coincident peaks and contributions from ungauged areas, so the median factor is slightly above 1. Upper bound allows for situations where downstream measured peak exceeds the sum due to routing and additional inflows; lower bound retains some possibility of attenuation or timing mismatch."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.85,
+          "q50": 1.0,
+          "q95": 1.15,
+          "rationale": "Gennep sits further downstream where the combined effect of attenuation vs additional catchment contributions is balanced for T10 events; median around 1 reflects that the measured peak often approximates the sum of listed tributaries, but timing and attenuation introduce uncertainty in both directions."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.95,
+          "q50": 1.1,
+          "q95": 1.3,
+          "rationale": "For T1000 events near Gennep, synchronized basinwide extremes and unlisted tributary inflows make it more likely the downstream peak exceeds the simple sum. I therefore give a median >1 and a substantial upper tail to reflect compound flood scenarios and routing effects; lower bound allows some attenuation cases."
+        }
+      ]
+    }
+  ]
+}

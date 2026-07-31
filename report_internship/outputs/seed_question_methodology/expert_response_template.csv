@@ -1,0 +1,7 @@
+expert,seed_id,q05,q50,q95
+Expert_A,S01,700000,850000,1050000
+Expert_A,S02,18,25,35
+Expert_A,S03,5,12,30
+Expert_B,S01,500000,750000,1400000
+Expert_B,S02,10,20,50
+Expert_B,S03,1,10,60

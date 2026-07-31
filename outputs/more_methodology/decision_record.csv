@@ -1,0 +1,2 @@
+decision_context,recommended_alternative,expected_value_musd,p05_musd,p95_musd,probability_negative,top_sensitivity_driver,interpretation,next_action
+Prospect development concept selection,standard_development,921.8787772482676,359.70459536339104,1653.0487196275203,0.0,resource_volume_mmboe,Review whether the expected value uplift justifies the downside exposure and unresolved assumptions.,Focus expert review or data gathering on the top sensitivity drivers before final sanction.

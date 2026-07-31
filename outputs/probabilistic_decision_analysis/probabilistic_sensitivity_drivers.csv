@@ -1,0 +1,15 @@
+parameter,description,correlation_with_cost_delta,absolute_correlation
+cement_p_and_a_days,Execution days for cement abandonment,-0.5890136317341657,0.5890136317341657
+natural_shale_p_and_a_days,Execution days when natural shale barrier is accepted,0.5122518769514226,0.5122518769514226
+shale_verification_days,Additional days for shale barrier verification,0.21772671967237994,0.21772671967237994
+cement_job_cost_usd_per_plug,Cement service cost per plug,-0.10124611950036008,0.10124611950036008
+remediation_probability,Probability that extra cement remediation is required,0.08121353622760699,0.08121353622760699
+rig_spread_rate_usd_per_day,Cost of rig spread per offshore day,-0.07511137460714741,0.07511137460714741
+natural_barrier_evaluation_cost_usd,Technical work to qualify the shale barrier,0.0697196284063179,0.0697196284063179
+remediation_cost_usd,Cost if remediation is required,0.0669260099261602,0.0669260099261602
+cement_plug_count,Number of cement plugs in the cement strategy,-0.06683754979813925,0.06683754979813925
+contingency_fraction,Contingency applied to subtotal,-0.041703664195382774,0.041703664195382774
+support_vessel_cost_usd_per_day,"Vessel, logistics, and offshore support per day",-0.019408527291142903,0.019408527291142903
+new_well_log_data_cost_usd,Cost of additional well log data,0.009601303285103216,0.009601303285103216
+engineering_project_management_usd,"Planning, engineering, and project management cost",-0.005091672723897326,0.005091672723897326
+regulatory_documentation_usd,Regulatory submission and close-out documentation,0.0024653536936012966,0.0024653536936012966

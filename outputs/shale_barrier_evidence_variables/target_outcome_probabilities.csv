@@ -1,0 +1,4 @@
+target_outcome,definition,probability
+P(qualifying shale),All evidence criteria pass,0.37788
+P(continuous good-bond length > 50 m),Simulated continuous good-bond length exceeds 50 m,0.87666
+P(cement barrier needed),The shale interval does not qualify under the evidence rule,0.62212

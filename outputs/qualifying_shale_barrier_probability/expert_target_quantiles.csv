@@ -1,0 +1,21 @@
+variable,unit,expert,q05,q50,q95
+continuous_barrier_length_m,m,Expert A,38.0,66.0,96.0
+continuous_barrier_length_m,m,Expert B,28.0,58.0,88.0
+continuous_barrier_length_m,m,Expert C,44.0,72.0,108.0
+continuous_barrier_length_m,m,Expert D,24.0,52.0,84.0
+annular_coverage_fraction,fraction,Expert A,0.62,0.84,0.97
+annular_coverage_fraction,fraction,Expert B,0.55,0.78,0.94
+annular_coverage_fraction,fraction,Expert C,0.68,0.88,0.98
+annular_coverage_fraction,fraction,Expert D,0.5,0.72,0.9
+p_hydraulic_isolation,probability,Expert A,0.56,0.78,0.94
+p_hydraulic_isolation,probability,Expert B,0.45,0.7,0.9
+p_hydraulic_isolation,probability,Expert C,0.62,0.82,0.96
+p_hydraulic_isolation,probability,Expert D,0.38,0.66,0.88
+p_long_term_integrity,probability,Expert A,0.52,0.76,0.92
+p_long_term_integrity,probability,Expert B,0.42,0.68,0.88
+p_long_term_integrity,probability,Expert C,0.58,0.8,0.95
+p_long_term_integrity,probability,Expert D,0.35,0.62,0.84
+p_log_evidence_support,probability,Expert A,0.6,0.82,0.96
+p_log_evidence_support,probability,Expert B,0.48,0.74,0.92
+p_log_evidence_support,probability,Expert C,0.66,0.86,0.97
+p_log_evidence_support,probability,Expert D,0.42,0.7,0.9

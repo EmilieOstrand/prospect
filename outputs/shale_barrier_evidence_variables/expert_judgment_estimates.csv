@@ -1,0 +1,5 @@
+variable,evidence_variable,unit,q05,q50,q95,favorable_direction
+cbl_amplitude_mV,CBL amplitude,mV,4.0,8.0,18.0,lower
+usi_acoustic_impedance_MRayl,USI acoustic impedance,MRayl,4.8,6.6,8.9,inside_range
+leakoff_pressure_bar,Leak-off pressure,bar,45.0,85.0,130.0,higher
+continuous_good_bond_length_m,Continuous good-bond length,m,32.0,68.0,105.0,higher

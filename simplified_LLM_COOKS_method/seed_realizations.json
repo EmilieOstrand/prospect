@@ -1,0 +1,102 @@
+{
+  "source": {
+    "paper_doi": "10.5194/hess-28-2831-2024",
+    "data_doi": "10.4121/a6333b17-bab2-476f-a636-61244b5c6f9e.v1",
+    "archive_file": "Code and Data - Evidence based expert judgment in flood risk.zip",
+    "archive_internal_path": "Using the Classical Model for structured expert judgment to estimate extremes - a case study of discharges in the Meuse River/data/elicited extreme discharges/meuse_discharges_expertsessie.json",
+    "field": "items.<source_item_id>.realization",
+    "status": "Verified directly from the official research archive uploaded by the user."
+  },
+  "realizations": [
+    {
+      "item_id": "T10_CHAUDFONTAINE",
+      "value": 187.9,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "ChaudfontaineT10",
+      "tributary": "Vesdre",
+      "location": "Chaudfontaine"
+    },
+    {
+      "item_id": "T10_CHOOZ",
+      "value": 1139.1,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "ChoozT10",
+      "tributary": "French Meuse",
+      "location": "Chooz"
+    },
+    {
+      "item_id": "T10_GENDRON",
+      "value": 337.4,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "GendronT10",
+      "tributary": "Lesse",
+      "location": "Gendron"
+    },
+    {
+      "item_id": "T10_MARTINRIVE",
+      "value": 290.2,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "MartinriveT10",
+      "tributary": "Ambleve",
+      "location": "Martinrive"
+    },
+    {
+      "item_id": "T10_SALZINNES",
+      "value": 272.2,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "SalzinnesT10",
+      "tributary": "Sambre",
+      "location": "Salzinnes"
+    },
+    {
+      "item_id": "T10_TABREUX",
+      "value": 343.1,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "TabreuxT10",
+      "tributary": "Ourthe",
+      "location": "Tabreux"
+    },
+    {
+      "item_id": "T10_MEMBRE",
+      "value": 385.0,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "MembreT10",
+      "tributary": "Semois",
+      "location": "Membre"
+    },
+    {
+      "item_id": "T10_STAH",
+      "value": 125.1,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "StahT10",
+      "tributary": "Roer",
+      "location": "Stah"
+    },
+    {
+      "item_id": "T10_MEERSSEN",
+      "value": 44.0,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "MeerssenT10",
+      "tributary": "Geul",
+      "location": "Meerssen"
+    },
+    {
+      "item_id": "T10_GOCH",
+      "value": 29.9,
+      "unit": "m3/s",
+      "verified": true,
+      "source_item_id": "GochT10",
+      "tributary": "Niers",
+      "location": "Goch"
+    }
+  ]
+}

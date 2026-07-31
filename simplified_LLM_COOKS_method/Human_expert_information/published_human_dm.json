@@ -1,0 +1,396 @@
+{
+  "description": "Human Decision Maker target quantiles recalculated with the archived Anduryl implementation and the study settings.",
+  "source_file_inside_uploaded_archive": "Using the Classical Model for structured expert judgment to estimate extremes - a case study of discharges in the Meuse River/data/elicited extreme discharges/meuse_discharges_expertsessie.json",
+  "method": {
+    "distribution": "Metalog",
+    "overshoot": 0.1,
+    "calibration_method": "Chi-square",
+    "GLopt": "Global performance weights with optimized alpha",
+    "GL": "Global performance weights with alpha=0.0",
+    "EQ": "Equal weights"
+  },
+  "rows": [
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_CHAUDFONTAINE", "source_item_id": "ChaudfontaineT1000",
+      "location": "Chaudfontaine", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Vesdre at Chaudfontaine?",
+      "unit": "m3/s", "q05": 359.8090609305997, "q50": 693.0583567278971, "q95": 1109.9989892080102
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_CHOOZ", "source_item_id": "ChoozT1000",
+      "location": "Chooz", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the French Meuse at Chooz?",
+      "unit": "m3/s", "q05": 1499.7922597058673, "q50": 2000.0017177000082, "q95": 2811.2985614117465
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_GENDRON", "source_item_id": "GendronT1000",
+      "location": "Gendron", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Lesse at Gendron?",
+      "unit": "m3/s", "q05": 451.5589683771014, "q50": 794.1812492404957, "q95": 1395.7427201102405
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_MARTINRIVE", "source_item_id": "MartinriveT1000",
+      "location": "Martinrive", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ambleve at Martinrive?",
+      "unit": "m3/s", "q05": 360.21878793840773, "q50": 761.2139207573421, "q95": 1401.3192894891974
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_SALZINNES", "source_item_id": "SalzinnesT1000",
+      "location": "Salzinnes", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Sambre at Salzinnes?",
+      "unit": "m3/s", "q05": 451.5589683771014, "q50": 794.1438408628337, "q95": 1395.7853705444222
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_TABREUX", "source_item_id": "TabreuxT1000",
+      "location": "Tabreux", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ourthe at Tabreux?",
+      "unit": "m3/s", "q05": 634.7883142725362, "q50": 999.9992421794444, "q95": 1400.8329839049222
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_MEMBRE", "source_item_id": "MembreT1000",
+      "location": "Membre", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Semois at Membre?",
+      "unit": "m3/s", "q05": 362.8396042689794, "q50": 678.6792858651409, "q95": 1108.964149539909
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_STAH", "source_item_id": "StahT1000",
+      "location": "Stah", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Roer at Stah?",
+      "unit": "m3/s", "q05": 158.06121456526216, "q50": 325.8188268350008, "q95": 743.068267894455
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_MEERSSEN", "source_item_id": "MeerssenT1000",
+      "location": "Meerssen", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Geul at Meerssen?",
+      "unit": "m3/s", "q05": 72.1393292693614, "q50": 257.7782057959202, "q95": 543.457078384102
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "T1000_GOCH", "source_item_id": "GochT1000",
+      "location": "Goch", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Niers at Goch?",
+      "unit": "m3/s", "q05": 62.502795424317114, "q50": 459.81752374323656, "q95": 744.8900304128761
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_BORGHAREN_T10", "source_item_id": "fBorgharenT10",
+      "location": "Borgharen", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.5243117390439438, "q50": 0.7093060930707711, "q95": 1.0365510543260208
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_BORGHAREN_T1000", "source_item_id": "fBorgharenT1000",
+      "location": "Borgharen", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.5245961169458335, "q50": 0.7093041465208957, "q95": 1.0365497050424108
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_ROERMOND_T10", "source_item_id": "fRoermondT10",
+      "location": "Roermond", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4425271495855857, "q50": 0.7132877389614712, "q95": 1.0428108725811023
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_ROERMOND_T1000", "source_item_id": "fRoermondT1000",
+      "location": "Roermond", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.44257774435958475, "q50": 0.7132861014161913, "q95": 1.0428108725811023
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_GENNEP_T10", "source_item_id": "fGennepT10",
+      "location": "Gennep", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4279203358674165, "q50": 0.6970172021516279, "q95": 1.0376453346886432
+    },
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "item_id": "FACTOR_GENNEP_T1000", "source_item_id": "fGennepT1000",
+      "location": "Gennep", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4278396208339181, "q50": 0.6970125375159413, "q95": 1.0376441418180034
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_CHAUDFONTAINE", "source_item_id": "ChaudfontaineT1000",
+      "location": "Chaudfontaine", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Vesdre at Chaudfontaine?",
+      "unit": "m3/s", "q05": 344.8460727760062, "q50": 688.1264932504307, "q95": 1107.1234997683623
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_CHOOZ", "source_item_id": "ChoozT1000",
+      "location": "Chooz", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the French Meuse at Chooz?",
+      "unit": "m3/s", "q05": 1492.8844710865187, "q50": 1999.2730406164121, "q95": 2814.646185190281
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_GENDRON", "source_item_id": "GendronT1000",
+      "location": "Gendron", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Lesse at Gendron?",
+      "unit": "m3/s", "q05": 426.52559402094545, "q50": 785.3719702105599, "q95": 1392.3600401580804
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_MARTINRIVE", "source_item_id": "MartinriveT1000",
+      "location": "Martinrive", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ambleve at Martinrive?",
+      "unit": "m3/s", "q05": 357.84853956005577, "q50": 746.8869077495294, "q95": 1397.8728999703462
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_SALZINNES", "source_item_id": "SalzinnesT1000",
+      "location": "Salzinnes", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Sambre at Salzinnes?",
+      "unit": "m3/s", "q05": 449.83286735806, "q50": 787.8291592738234, "q95": 1392.5921307279918
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_TABREUX", "source_item_id": "TabreuxT1000",
+      "location": "Tabreux", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ourthe at Tabreux?",
+      "unit": "m3/s", "q05": 595.5416910930297, "q50": 995.7913162685632, "q95": 1397.7394532674225
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_MEMBRE", "source_item_id": "MembreT1000",
+      "location": "Membre", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Semois at Membre?",
+      "unit": "m3/s", "q05": 356.05105912626385, "q50": 672.3398615276436, "q95": 1105.996217569893
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_STAH", "source_item_id": "StahT1000",
+      "location": "Stah", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Roer at Stah?",
+      "unit": "m3/s", "q05": 158.32500138337292, "q50": 332.86494200829645, "q95": 741.2507903797622
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_MEERSSEN", "source_item_id": "MeerssenT1000",
+      "location": "Meerssen", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Geul at Meerssen?",
+      "unit": "m3/s", "q05": 71.89234340144215, "q50": 252.51989305894358, "q95": 541.649440541476
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "T1000_GOCH", "source_item_id": "GochT1000",
+      "location": "Goch", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Niers at Goch?",
+      "unit": "m3/s", "q05": 62.55821891964082, "q50": 454.64592856786805, "q95": 743.0653757781799
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_BORGHAREN_T10", "source_item_id": "fBorgharenT10",
+      "location": "Borgharen", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.522582892495695, "q50": 0.7092966284789449, "q95": 1.0402081210607577
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_BORGHAREN_T1000", "source_item_id": "fBorgharenT1000",
+      "location": "Borgharen", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.5225643740712329, "q50": 0.7093161712147844, "q95": 1.0408853738713624
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_ROERMOND_T10", "source_item_id": "fRoermondT10",
+      "location": "Roermond", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4411726389614143, "q50": 0.7133009306640761, "q95": 1.0468422929582868
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_ROERMOND_T1000", "source_item_id": "fRoermondT1000",
+      "location": "Roermond", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.44125402340934233, "q50": 0.7133026374627075, "q95": 1.0483060477000339
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_GENNEP_T10", "source_item_id": "fGennepT10",
+      "location": "Gennep", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4276135776875736, "q50": 0.698189658235556, "q95": 1.0420930692825021
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "item_id": "FACTOR_GENNEP_T1000", "source_item_id": "fGennepT1000",
+      "location": "Gennep", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4275275228411448, "q50": 0.6981920655924708, "q95": 1.0433061461418291
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_CHAUDFONTAINE", "source_item_id": "ChaudfontaineT1000",
+      "location": "Chaudfontaine", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Vesdre at Chaudfontaine?",
+      "unit": "m3/s", "q05": 124.85090474157859, "q50": 283.5723891580722, "q95": 868.0410369744498
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_CHOOZ", "source_item_id": "ChoozT1000",
+      "location": "Chooz", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the French Meuse at Chooz?",
+      "unit": "m3/s", "q05": 552.0539234501556, "q50": 1888.6601281576004, "q95": 2585.3295525282724
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_GENDRON", "source_item_id": "GendronT1000",
+      "location": "Gendron", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Lesse at Gendron?",
+      "unit": "m3/s", "q05": 93.75498972357181, "q50": 376.4673674683164, "q95": 1098.580349817757
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_MARTINRIVE", "source_item_id": "MartinriveT1000",
+      "location": "Martinrive", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ambleve at Martinrive?",
+      "unit": "m3/s", "q05": 109.9173229233151, "q50": 390.5190016403232, "q95": 1097.4003815751933
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_SALZINNES", "source_item_id": "SalzinnesT1000",
+      "location": "Salzinnes", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Sambre at Salzinnes?",
+      "unit": "m3/s", "q05": 116.54071761414106, "q50": 619.8799780360777, "q95": 1126.2671605293312
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_TABREUX", "source_item_id": "TabreuxT1000",
+      "location": "Tabreux", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Ourthe at Tabreux?",
+      "unit": "m3/s", "q05": 136.71043377126617, "q50": 488.78143727055755, "q95": 1163.1898699952649
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_MEMBRE", "source_item_id": "MembreT1000",
+      "location": "Membre", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Semois at Membre?",
+      "unit": "m3/s", "q05": 73.06507845508608, "q50": 322.5526035768228, "q95": 865.0878857797179
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_STAH", "source_item_id": "StahT1000",
+      "location": "Stah", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Roer at Stah?",
+      "unit": "m3/s", "q05": 180.92805314125744, "q50": 381.0822700091301, "q95": 622.6605163456577
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_MEERSSEN", "source_item_id": "MeerssenT1000",
+      "location": "Meerssen", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Geul at Meerssen?",
+      "unit": "m3/s", "q05": 29.21922219850675, "q50": 87.7857950355726, "q95": 392.7233238916413
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "T1000_GOCH", "source_item_id": "GochT1000",
+      "location": "Goch", "return_period_years": 1000,
+      "question": "What is the discharge that is exceeded on average once every 1000 years for the Niers at Goch?",
+      "unit": "m3/s", "q05": 38.91092037374381, "q50": 173.72252077813235, "q95": 593.5412151766621
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_BORGHAREN_T10", "source_item_id": "fBorgharenT10",
+      "location": "Borgharen", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.5151920903465349, "q50": 0.8519386925247262, "q95": 1.3557110174414642
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_BORGHAREN_T1000", "source_item_id": "fBorgharenT1000",
+      "location": "Borgharen", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Borgharen and the peak discharge at Borgharen? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.5156397916404538, "q50": 0.9030318358422725, "q95": 1.355662855970556
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_ROERMOND_T10", "source_item_id": "fRoermondT10",
+      "location": "Roermond", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4580872931079525, "q50": 0.8800444288326151, "q95": 1.433249634458698
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_ROERMOND_T1000", "source_item_id": "fRoermondT1000",
+      "location": "Roermond", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Roermond and the peak discharge at Roermond? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.45813742728575196, "q50": 0.9250527475673441, "q95": 1.4346162461616876
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_GENNEP_T10", "source_item_id": "fGennepT10",
+      "location": "Gennep", "return_period_years": 10,
+      "question": "For an event with an average return period of 10 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.4510380784780175, "q50": 0.8660238071808876, "q95": 1.5121423915729109
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "item_id": "FACTOR_GENNEP_T1000", "source_item_id": "fGennepT1000",
+      "location": "Gennep", "return_period_years": 1000,
+      "question": "For an event with an average return period of 1000 years, what is the factor between the sum of peak discharges upstream of Gennep and the peak discharge at Gennep? Consider that the elicited upstream tributaries do not cover 100% of the catchment area and that peak timing and attenuation can make the factor lower or higher than 1.",
+      "unit": "dimensionless", "q05": 0.45099640137773617, "q50": 0.8767857375048468, "q95": 1.5142750829314482
+    }
+  ],
+  "scores_from_archived_code": [
+    {
+      "dm": "Human GL (opt)", "source_id": "GLopt",
+      "alpha_used": 0.19174601371721733,
+      "statistical_accuracy": 0.6828162249236429,
+      "information_seed_archived_anduryl": 0.7397987975400441,
+      "combined_score_archived_anduryl": 0.5051466221393432
+    },
+    {
+      "dm": "Human GL", "source_id": "GL",
+      "alpha_used": 0.0,
+      "statistical_accuracy": 0.6828162249236429,
+      "information_seed_archived_anduryl": 0.7289172245387245,
+      "combined_score_archived_anduryl": 0.49771650754135127
+    },
+    {
+      "dm": "Human EQ", "source_id": "EQ",
+      "alpha_used": 0.0,
+      "statistical_accuracy": 0.4925765734570202,
+      "information_seed_archived_anduryl": 0.5685950186527289,
+      "combined_score_archived_anduryl": 0.2800765859726917
+    }
+  ],
+  "weights": [
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpA", "weight": 0.0 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpB", "weight": 0.0 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpC", "weight": 0.0 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpD", "weight": 0.5991814612455972 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpE", "weight": 0.40081853875440265 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpF", "weight": 0.0 },
+    { "dm": "Human GL (opt)", "source_id": "GLopt", "expert": "ExpG", "weight": 0.0 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpA", "weight": 0.002016276962519632 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpB", "weight": 0.001231796691889366 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpC", "weight": 7.404872347815448e-08 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpD", "weight": 0.5889814838166882 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpE", "weight": 0.3940493146652864 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpF", "weight": 0.0009777747101338322 },
+    { "dm": "Human GL", "source_id": "GL", "expert": "ExpG", "weight": 0.012743279104758953 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpA", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpB", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpC", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpD", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpE", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpF", "weight": 0.14285714285714285 },
+    { "dm": "Human EQ", "source_id": "EQ", "expert": "ExpG", "weight": 0.14285714285714285 }
+  ]
+}

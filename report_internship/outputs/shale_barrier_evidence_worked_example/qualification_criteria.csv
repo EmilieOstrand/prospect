@@ -1,0 +1,5 @@
+criterion,qualification_rule
+cbl_amplitude_pass,cbl_amplitude_mV <= 10.0 mV
+usi_acoustic_impedance_pass,5.0 <= usi_acoustic_impedance_MRayl <= 8.5 MRayl
+leakoff_pressure_pass,leakoff_pressure_bar >= 70.0 bar
+continuous_barrier_over_50m,continuous_good_bond_length_m > 50.0 m

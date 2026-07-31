@@ -1,0 +1,208 @@
+{
+  "seed_questions": [
+    {
+      "item_id": "T10_CHAUDFONTAINE",
+      "kind": "seed",
+      "tributary": "Vesdre",
+      "location": "Chaudfontaine",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Vesdre at Chaudfontaine?"
+    },
+    {
+      "item_id": "T10_CHOOZ",
+      "kind": "seed",
+      "tributary": "French Meuse",
+      "location": "Chooz",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the French Meuse at Chooz?"
+    },
+    {
+      "item_id": "T10_GENDRON",
+      "kind": "seed",
+      "tributary": "Lesse",
+      "location": "Gendron",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Lesse at Gendron?"
+    },
+    {
+      "item_id": "T10_MARTINRIVE",
+      "kind": "seed",
+      "tributary": "Ambleve",
+      "location": "Martinrive",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Ambleve at Martinrive?"
+    },
+    {
+      "item_id": "T10_SALZINNES",
+      "kind": "seed",
+      "tributary": "Sambre",
+      "location": "Salzinnes",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Sambre at Salzinnes?"
+    },
+    {
+      "item_id": "T10_TABREUX",
+      "kind": "seed",
+      "tributary": "Ourthe",
+      "location": "Tabreux",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Ourthe at Tabreux?"
+    },
+    {
+      "item_id": "T10_MEMBRE",
+      "kind": "seed",
+      "tributary": "Semois",
+      "location": "Membre",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Semois at Membre?"
+    },
+    {
+      "item_id": "T10_STAH",
+      "kind": "seed",
+      "tributary": "Rur",
+      "location": "Stah",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Rur at Stah?"
+    },
+    {
+      "item_id": "T10_MEERSSEN",
+      "kind": "seed",
+      "tributary": "Geul",
+      "location": "Meerssen",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Geul at Meerssen?"
+    },
+    {
+      "item_id": "T10_GOCH",
+      "kind": "seed",
+      "tributary": "Niers",
+      "location": "Goch",
+      "return_period_years": 10,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 10 years for the Niers at Goch?"
+    }
+  ],
+  "target_questions": [
+    {
+      "item_id": "T1000_CHAUDFONTAINE",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Chaudfontaine?"
+    },
+    {
+      "item_id": "T1000_CHOOZ",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Chooz?"
+    },
+    {
+      "item_id": "T1000_GENDRON",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Gendron?"
+    },
+    {
+      "item_id": "T1000_MARTINRIVE",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Martinrive?"
+    },
+    {
+      "item_id": "T1000_SALZINNES",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Salzinnes?"
+    },
+    {
+      "item_id": "T1000_TABREUX",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Tabreux?"
+    },
+    {
+      "item_id": "T1000_MEMBRE",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Membre?"
+    },
+    {
+      "item_id": "T1000_STAH",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Stah?"
+    },
+    {
+      "item_id": "T1000_MEERSSEN",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Meerssen?"
+    },
+    {
+      "item_id": "T1000_GOCH",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "m3/s",
+      "question": "What is the discharge that is exceeded on average once every 1000 years at Goch?"
+    },
+    {
+      "item_id": "FACTOR_BORGHAREN_T10",
+      "kind": "target",
+      "return_period_years": 10,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Borgharen for T10 conditions?"
+    },
+    {
+      "item_id": "FACTOR_BORGHAREN_T1000",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Borgharen for T1000 conditions?"
+    },
+    {
+      "item_id": "FACTOR_ROERMOND_T10",
+      "kind": "target",
+      "return_period_years": 10,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Roermond for T10 conditions?"
+    },
+    {
+      "item_id": "FACTOR_ROERMOND_T1000",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Roermond for T1000 conditions?"
+    },
+    {
+      "item_id": "FACTOR_GENNEP_T10",
+      "kind": "target",
+      "return_period_years": 10,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Gennep for T10 conditions?"
+    },
+    {
+      "item_id": "FACTOR_GENNEP_T1000",
+      "kind": "target",
+      "return_period_years": 1000,
+      "unit": "dimensionless",
+      "question": "What is the multiplicative downstream factor at Gennep for T1000 conditions?"
+    }
+  ]
+}

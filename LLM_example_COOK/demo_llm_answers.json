@@ -1,0 +1,9 @@
+# Validation record
+
+The project is validated in three layers:
+
+1. `pytest -q` tests quantile validation, calibration bins, statistical accuracy, weights, and Decision Maker behavior.
+2. Notebooks 00 and 01 are executed with network/API actions disabled.
+3. Notebooks 02 and 03 are executed with explicitly synthetic demonstration data to validate the analysis and plotting workflow.
+
+Synthetic outputs are not empirical results from the Meuse study.

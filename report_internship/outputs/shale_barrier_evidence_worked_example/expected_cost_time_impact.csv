@@ -1,0 +1,5 @@
+impact_metric,expected_value,unit
+Expected follow-up cost,1805300.0,USD
+Expected follow-up time,3.17742,days
+Expected cement-triggered cost,1555300.0,USD
+Expected cement-triggered time,2.17742,days

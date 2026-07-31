@@ -1,0 +1,15 @@
+parameter,description,unit,low,base,high,distribution
+rig_spread_rate_usd_per_day,Cost of rig spread per offshore day,USD/day,650000.0,850000.0,1100000.0,triangular
+support_vessel_cost_usd_per_day,"Vessel, logistics, and offshore support per day",USD/day,90000.0,140000.0,210000.0,triangular
+cement_p_and_a_days,Execution days for cement abandonment,days,18.0,24.0,34.0,triangular
+natural_shale_p_and_a_days,Execution days when natural shale barrier is accepted,days,10.0,15.0,24.0,triangular
+shale_verification_days,Additional days for shale barrier verification,days,2.0,4.0,8.0,triangular
+cement_plug_count,Number of cement plugs in the cement strategy,count,3.0,4.0,5.0,triangular
+cement_job_cost_usd_per_plug,Cement service cost per plug,USD/plug,550000.0,800000.0,1250000.0,triangular
+natural_barrier_evaluation_cost_usd,Technical work to qualify the shale barrier,USD,600000.0,1200000.0,2500000.0,triangular
+new_well_log_data_cost_usd,Cost of additional well log data,USD,700000.0,1500000.0,3500000.0,triangular
+remediation_probability,Probability that extra cement remediation is required,probability,0.05,0.15,0.35,beta_pert
+remediation_cost_usd,Cost if remediation is required,USD,3000000.0,7000000.0,14000000.0,triangular
+engineering_project_management_usd,"Planning, engineering, and project management cost",USD,1000000.0,1800000.0,3000000.0,triangular
+regulatory_documentation_usd,Regulatory submission and close-out documentation,USD,450000.0,800000.0,1400000.0,triangular
+contingency_fraction,Contingency applied to subtotal,fraction,0.1,0.2,0.35,beta_pert

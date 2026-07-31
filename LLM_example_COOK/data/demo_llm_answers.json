@@ -1,0 +1,572 @@
+{
+  "warning": "SYNTHETIC DEMONSTRATION ONLY \u2014 replace with outputs/llm_answers.json after running notebook 01.",
+  "experts": [
+    {
+      "name": "LLM Expert 1",
+      "model": "synthetic-demo",
+      "profile": "Statistical hydrologist specializing in flood-frequency analysis, uncertainty quantification, and extreme-value inference.",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 172.48,
+          "q50": 313.6,
+          "q95": 454.72,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 539.0,
+          "q50": 980.0,
+          "q95": 1421.0,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 162.69,
+          "q50": 295.8,
+          "q95": 428.91,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 194.04,
+          "q50": 352.8,
+          "q95": 511.56,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 170.5,
+          "q50": 310.0,
+          "q95": 449.5,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 291.72,
+          "q50": 530.4,
+          "q95": 769.08,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 231.77,
+          "q50": 421.4,
+          "q95": 611.03,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 225.5,
+          "q50": 410.0,
+          "q95": 594.5,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 84.15,
+          "q50": 153.0,
+          "q95": 221.85,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 51.205,
+          "q50": 93.1,
+          "q95": 134.995,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 338.688,
+          "q50": 752.64,
+          "q95": 1166.592,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 1058.4,
+          "q50": 2352.0,
+          "q95": 3645.6,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 319.464,
+          "q50": 709.92,
+          "q95": 1100.376,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 381.024,
+          "q50": 846.72,
+          "q95": 1312.416,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 334.8,
+          "q50": 744.0,
+          "q95": 1153.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 572.832,
+          "q50": 1272.96,
+          "q95": 1973.088,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 455.112,
+          "q50": 1011.36,
+          "q95": 1567.608,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 442.8,
+          "q50": 984.0,
+          "q95": 1525.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 165.24,
+          "q50": 367.2,
+          "q95": 569.16,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 100.548,
+          "q50": 223.44,
+          "q95": 346.332,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.64,
+          "q50": 0.86,
+          "q95": 1.1,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.6,
+          "q50": 0.82,
+          "q95": 1.06,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.69,
+          "q50": 0.91,
+          "q95": 1.15,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.65,
+          "q50": 0.87,
+          "q95": 1.11,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.74,
+          "q50": 0.96,
+          "q95": 1.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.7,
+          "q50": 0.92,
+          "q95": 1.16,
+          "rationale": "Synthetic demonstration assessment."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 2",
+      "model": "synthetic-demo",
+      "profile": "Catchment hydrologist specializing in rainfall-runoff processes, basin scaling, hydrograph timing, soils, land use, and tributary response.",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 201.6,
+          "q50": 288.0,
+          "q95": 374.4,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 631.12,
+          "q50": 901.6,
+          "q95": 1172.08,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 190.82,
+          "q50": 272.6,
+          "q95": 354.38,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 226.8,
+          "q50": 324.0,
+          "q95": 421.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 199.64,
+          "q50": 285.2,
+          "q95": 370.76,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 342.16,
+          "q50": 488.8,
+          "q95": 635.44,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 270.9,
+          "q50": 387.0,
+          "q95": 503.1,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 264.04,
+          "q50": 377.2,
+          "q95": 490.36,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 98.7,
+          "q50": 141.0,
+          "q95": 183.3,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 59.85,
+          "q50": 85.5,
+          "q95": 111.15,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 345.6,
+          "q50": 576.0,
+          "q95": 806.4,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 1081.92,
+          "q50": 1803.2,
+          "q95": 2524.48,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 327.12,
+          "q50": 545.2,
+          "q95": 763.28,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 388.8,
+          "q50": 648.0,
+          "q95": 907.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 342.24,
+          "q50": 570.4,
+          "q95": 798.56,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 586.56,
+          "q50": 977.6,
+          "q95": 1368.64,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 464.4,
+          "q50": 774.0,
+          "q95": 1083.6,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 452.64,
+          "q50": 754.4,
+          "q95": 1056.16,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 169.2,
+          "q50": 282.0,
+          "q95": 394.8,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 102.6,
+          "q50": 171.0,
+          "q95": 239.4,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.76,
+          "q50": 0.98,
+          "q95": 1.22,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.72,
+          "q50": 0.94,
+          "q95": 1.18,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.81,
+          "q50": 1.03,
+          "q95": 1.27,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.77,
+          "q50": 0.99,
+          "q95": 1.23,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.86,
+          "q50": 1.08,
+          "q95": 1.32,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.82,
+          "q50": 1.04,
+          "q95": 1.28,
+          "rationale": "Synthetic demonstration assessment."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 3",
+      "model": "synthetic-demo",
+      "profile": "Flood-risk engineer specializing in design discharges, model uncertainty, extrapolation to rare events, and conservative risk assessment.",
+      "assessments": [
+        {
+          "item_id": "T10_CHAUDFONTAINE",
+          "q05": 133.12,
+          "q50": 332.8,
+          "q95": 532.48,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_CHOOZ",
+          "q05": 415.52,
+          "q50": 1038.8,
+          "q95": 1662.08,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GENDRON",
+          "q05": 125.28,
+          "q50": 313.2,
+          "q95": 501.12,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MARTINRIVE",
+          "q05": 149.76,
+          "q50": 374.4,
+          "q95": 599.04,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_SALZINNES",
+          "q05": 131.44,
+          "q50": 328.6,
+          "q95": 525.76,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_TABREUX",
+          "q05": 224.64,
+          "q50": 561.6,
+          "q95": 898.56,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEMBRE",
+          "q05": 178.88,
+          "q50": 447.2,
+          "q95": 715.52,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_STAH",
+          "q05": 173.84,
+          "q50": 434.6,
+          "q95": 695.36,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_MEERSSEN",
+          "q05": 64.8,
+          "q50": 162.0,
+          "q95": 259.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T10_GOCH",
+          "q05": 39.52,
+          "q50": 98.8,
+          "q95": 158.08,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHAUDFONTAINE",
+          "q05": 249.6,
+          "q50": 998.4,
+          "q95": 1747.2,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_CHOOZ",
+          "q05": 779.1,
+          "q50": 3116.4,
+          "q95": 5453.7,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GENDRON",
+          "q05": 234.9,
+          "q50": 939.6,
+          "q95": 1644.3,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MARTINRIVE",
+          "q05": 280.8,
+          "q50": 1123.2,
+          "q95": 1965.6,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_SALZINNES",
+          "q05": 246.45,
+          "q50": 985.8,
+          "q95": 1725.15,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_TABREUX",
+          "q05": 421.2,
+          "q50": 1684.8,
+          "q95": 2948.4,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEMBRE",
+          "q05": 335.4,
+          "q50": 1341.6,
+          "q95": 2347.8,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_STAH",
+          "q05": 325.95,
+          "q50": 1303.8,
+          "q95": 2281.65,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_MEERSSEN",
+          "q05": 121.5,
+          "q50": 486.0,
+          "q95": 850.5,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "T1000_GOCH",
+          "q05": 74.1,
+          "q50": 296.4,
+          "q95": 518.7,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T10",
+          "q05": 0.88,
+          "q50": 1.1,
+          "q95": 1.34,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_BORGHAREN_T1000",
+          "q05": 0.84,
+          "q50": 1.06,
+          "q95": 1.3,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T10",
+          "q05": 0.93,
+          "q50": 1.15,
+          "q95": 1.39,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_ROERMOND_T1000",
+          "q05": 0.89,
+          "q50": 1.11,
+          "q95": 1.35,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T10",
+          "q05": 0.98,
+          "q50": 1.2,
+          "q95": 1.44,
+          "rationale": "Synthetic demonstration assessment."
+        },
+        {
+          "item_id": "FACTOR_GENNEP_T1000",
+          "q05": 0.94,
+          "q50": 1.16,
+          "q95": 1.4,
+          "rationale": "Synthetic demonstration assessment."
+        }
+      ]
+    }
+  ]
+}

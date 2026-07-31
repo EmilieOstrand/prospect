@@ -1,0 +1,4 @@
+target_outcome,definition,probability
+P(qualifying shale),All qualification criteria pass,0.18432
+P(continuous barrier length > 50 m),Simulated continuous shale barrier length exceeds 50 m,0.86466
+P(cement barrier needed),Shale interval does not qualify under the model rule,0.81568

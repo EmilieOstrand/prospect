@@ -1,0 +1,89 @@
+{
+  "source": {
+    "paper_doi": "10.5194/hess-28-2831-2024",
+    "table": "Table 2",
+    "note": "Published Classical Model scores."
+  },
+  "rows": [
+    {
+      "name": "Expert A",
+      "type": "human_expert",
+      "statistical_accuracy": 0.000799,
+      "information_all": 1.605,
+      "information_seed": 1.533,
+      "combined_score": 0.00123
+    },
+    {
+      "name": "Expert B",
+      "type": "human_expert",
+      "statistical_accuracy": 0.000456,
+      "information_all": 1.576,
+      "information_seed": 1.633,
+      "combined_score": 0.000745
+    },
+    {
+      "name": "Expert C",
+      "type": "human_expert",
+      "statistical_accuracy": 2.3e-08,
+      "information_all": 1.9,
+      "information_seed": 1.868,
+      "combined_score": 4.4e-08
+    },
+    {
+      "name": "Expert D",
+      "type": "human_expert",
+      "statistical_accuracy": 0.683,
+      "information_all": 0.711,
+      "information_seed": 0.626,
+      "combined_score": 0.427
+    },
+    {
+      "name": "Expert E",
+      "type": "human_expert",
+      "statistical_accuracy": 0.192,
+      "information_all": 1.395,
+      "information_seed": 1.263,
+      "combined_score": 0.242
+    },
+    {
+      "name": "Expert F",
+      "type": "human_expert",
+      "statistical_accuracy": 0.000456,
+      "information_all": 1.419,
+      "information_seed": 1.3,
+      "combined_score": 0.000593
+    },
+    {
+      "name": "Expert G",
+      "type": "human_expert",
+      "statistical_accuracy": 0.00629,
+      "information_all": 1.302,
+      "information_seed": 1.232,
+      "combined_score": 0.00775
+    },
+    {
+      "name": "Human GL (opt)",
+      "type": "human_dm",
+      "statistical_accuracy": 0.683,
+      "information_all": 0.659,
+      "information_seed": 0.67,
+      "combined_score": 0.458
+    },
+    {
+      "name": "Human GL",
+      "type": "human_dm",
+      "statistical_accuracy": 0.683,
+      "information_all": 0.648,
+      "information_seed": 0.661,
+      "combined_score": 0.452
+    },
+    {
+      "name": "Human EQ",
+      "type": "human_dm",
+      "statistical_accuracy": 0.493,
+      "information_all": 0.537,
+      "information_seed": 0.551,
+      "combined_score": 0.271
+    }
+  ]
+}

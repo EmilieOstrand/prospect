@@ -1,0 +1,4 @@
+target_question,definition,probability,probability_percent
+Probability of qualifying shale,All four evidence criteria pass,0.37788,37.8%
+Probability of continuous barrier over 50 m,Continuous good-bond length exceeds 50 m,0.87666,87.7%
+Probability a cement barrier is needed,Shale does not qualify under the evidence rule,0.62212,62.2%

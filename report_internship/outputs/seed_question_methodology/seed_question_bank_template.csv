@@ -1,0 +1,4 @@
+seed_id,target_variable_link,question_text,unit,lower_bound,upper_bound,true_value,source_for_truth,quality_notes
+S01,capital_cost,What was the total installed cost of the reference shale barrier remediation project?,USD,0,2000000,900000,Project close-out cost report,Use same cost basis and currency year as target cost questions.
+S02,schedule_duration,How many calendar days were required to complete the reference barrier installation?,days,0,100,28,Construction schedule and completion certificate,Clarify whether demobilization days are included.
+S03,failure_probability,What percentage of monitored clay-barrier test sections exceeded the leakage criterion?,percent,0,100,18,Monitoring database after quality-control review,Define leakage criterion and monitoring cutoff date before elicitation.
