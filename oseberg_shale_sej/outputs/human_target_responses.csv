@@ -1,0 +1,13 @@
+respondent_type,respondent,item_id,location,unit,q05,q50,q95
+human_dm,Human EQ,TQ1,,%,40.0,68.75,93.75
+human_dm,Human GL,TQ1,,%,33.21449633519587,64.1241962012027,94.32349503394322
+human_expert,Exp1,TQ1,,%,5.0,50.0,95.0
+human_expert,Exp2,TQ1,,%,20.0,65.0,90.0
+human_expert,Exp3,TQ1,,%,65.0,80.0,95.0
+human_expert,Exp4,TQ1,,%,70.0,80.0,95.0
+human_dm,Human EQ,TQ2,,%,34.75,55.0,83.5
+human_dm,Human GL,TQ2,,%,33.94126445978355,57.99532873426924,89.51292271317763
+human_expert,Exp1,TQ2,,%,20.0,50.0,90.0
+human_expert,Exp2,TQ2,,%,4.0,20.0,60.0
+human_expert,Exp3,TQ2,,%,55.0,70.0,85.0
+human_expert,Exp4,TQ2,,%,60.0,80.0,99.0

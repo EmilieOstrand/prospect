@@ -1,0 +1,495 @@
+{
+  "created_at_utc": "2026-08-04T12:43:48.613201+00:00",
+  "experts": [
+    {
+      "name": "LLM Expert 1 — Regional geologist",
+      "profile": "INDIVIDUAL ASSESSOR ROLE\n\nAssessor ID: LLM_01\n\nRole: Regional geologist and lithostratigraphy specialist\n\nApproach the assessment primarily from the perspective of a geologist experienced in:\n\n- Cenozoic stratigraphy of the northern North Sea;\n- the Hordaland and Rogaland groups;\n- regional depositional environments;\n- lateral and vertical geological continuity;\n- burial history and basin development;\n- mechanical-to-chemical compaction trends;\n- identification of clay-rich intervals from seismic and well-log evidence;\n- geological uncertainty between reference wells and the Oseberg case.\n\nGive particular attention to whether observations from regional wells and formations can reasonably be transferred to the investigated Oseberg interval.\n\nDo not assume that a stratigraphically correlated clay interval necessarily has the same mineralogical, mechanical or sealing properties at the target well.\n\nWhere a question concerns detailed logging, rock mechanics or barrier qualification outside your primary specialism, provide an estimate but represent the limitation through a wider uncertainty interval and state it in the rationale.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "SQ1",
+          "q05": 25.0,
+          "q50": 30.5,
+          "q95": 34.0,
+          "rationale": "Used standard density-porosity mixing (rho_bulk = phi*rho_fluid + (1-phi)*rho_matrix). Assumed pore fluid ~1.0 g/cc and matrix grain density uncertain because clay-rich assemblage and variable smectite content; central matrix density ~2.65 g/cc gives phi ~31%. Uncertainty range reflects plausible matrix densities (2.55–2.70 g/cc) and minor brine effects on fluid density, plus measurement uncertainty in bulk density/compaction state affecting porosity estimate. Converted to percent porosity for answers (P05–P95). The provided seismic velocities and clay fraction support a high-porosity, clay-rich interpretation but were not needed for the density-mixture estimate and only increase uncertainty slightly if mineralogy is atypical (heavy minerals or high smectite).  Note: values are rounded to one decimal where useful but given as percentages here (whole numbers).  \n\nMain uncertainty: matrix grain density (mineral mix, presence of heavy minerals or abundant smectite) and fluid density (brine vs fresh water)."
+        },
+        {
+          "item_id": "SQ2",
+          "q05": 10.0,
+          "q50": 60.0,
+          "q95": 95.0,
+          "rationale": "Given bulk density (2.02 g/cc) and very high porosity (39.7%), simple mass-balance for the solid fraction implies an apparent grain/matrix density ~2.67–2.69 g/cc which is internally inconsistent with a simple quartz–clay mixture unless heavy minerals are present. Other indicators (low bulk density and low P-wave velocity typical of very clay-rich, high-porosity material) point toward a high clay fraction; however the computed matrix density contradiction and the modest UCS introduce large ambiguity. I therefore provide a wide uncertainty interval, with a median representing a likely clay-rich sample (~60 wt% clay) but allowing for much lower clay if heavy non-clay minerals dominate or much higher clay if smectite swelling contributes to low bulk density and low velocities. \n\nMain uncertainty: internal inconsistency between density-porosity mass balance (suggesting dense solids) and other indicators (high porosity, low velocity) — mineral assemblage (heavy minerals vs smectite-rich clay) is the dominant unknown."
+        },
+        {
+          "item_id": "SQ3",
+          "q05": 9.0,
+          "q50": 12.0,
+          "q95": 15.0,
+          "rationale": "Hollow-cylinder strength (HCS) is provided (11.9 MPa). Unconfined compressive strength (UCS) for shales often lies within a factor ~0.7–1.3 of HCS depending on stress path, sample geometry and anisotropy (bedding, friction). Given relatively high friction angle (30.1°) and moderate porosity, failure strengths are likely comparable; I take HCS≈UCS as the median with a modest uncertainty band to cover test-to-test variability and anisotropy effects. \n\nMain uncertainty: relationship between hollow-cylinder test result and standard UCS for this anisotropic shale (orientation, confinement differences and scale effects)."
+        },
+        {
+          "item_id": "SQ4",
+          "q05": 8.5,
+          "q50": 10.5,
+          "q95": 13.0,
+          "rationale": "Given a measured UCS of 11.5 MPa and a low friction angle (15.2°), the hollow-cylinder strength (HCS) in the specific test geometry will commonly be somewhat lower than UCS because the test emphasizes shear failure under a different stress path. I estimate HCS somewhat below UCS as the median (~10.5 MPa) with an uncertainty range to cover sample anisotropy, experimental setup and conversion factors seen in similar shales. \n\nMain uncertainty: conversion between UCS and hollow-cylinder strength influenced by friction angle, anisotropy/bedding and test confinement conditions (geometry-dependent)."
+        },
+        {
+          "item_id": "SQ5",
+          "q05": 0.05,
+          "q50": 0.25,
+          "q95": 1.0,
+          "rationale": "Given extremely low UCS (0.12 MPa), very high porosity (47.5%) and very low shear modulus (0.0022 GPa = 2.2 MPa), the hollow-cylinder strength is expected to be low but can be somewhat higher than the unconfined value depending on confinement and sample geometry. I take a small median (~0.25 MPa) with a broad uncertainty interval covering near-zero strengths up to ~1 MPa to allow for experimental variability and possible transient hardening during the hollow-cylinder test. \n\nMain uncertainty: extremely weak material behaviour and scale/geometry effects in hollow-cylinder testing; limited rock-mechanics constraints given the very low moduli and strength."
+        },
+        {
+          "item_id": "SQ6",
+          "q05": 9.5,
+          "q50": 10.9,
+          "q95": 12.5,
+          "rationale": "HCS is 10.9 MPa and the first casing-contact criterion was recorded at sigma_cc = 9.5 MPa. The effective shale-barrier resistance (sigma_sb) corresponding to the permeability threshold (1 mD) is expected to lie between the initial contact stress and the full strength measured in the hollow-cylinder test. Median set at the measured HCS (10.9 MPa) because achieving the 1 mD permeability threshold commonly requires near-failure closure in these clay-rich, moderately stiff shales. Lower bound set equal to recorded sigma_cc (if little additional closure is needed) and upper bound allows some overshoot above HCS to account for anisotropy, heterogeneity and experimental/measurement scatter. \n\nMain uncertainty: how permeability evolves with incremental closure beyond first contact, and whether the laboratory HCS maps directly to in-situ effective stress at which 1 mD is reached (heterogeneity & anisotropy)."
+        },
+        {
+          "item_id": "SQ7",
+          "q05": 8.5,
+          "q50": 8.9,
+          "q95": 11.0,
+          "rationale": "HCS = 8.7 MPa and sigma_cc = 8.5 MPa (very close). With the borehole axis at 35° to bedding, anisotropy may slightly alter the stress required to close conductive pathways. Median is slightly above sigma_cc (8.9 MPa) recognizing small additional closure beyond first contact will typically be needed to reduce permeability to 1 mD; lower bound equals sigma_cc and upper bound allows for heterogeneity and bedding-controlled anisotropy requiring larger closure. \n\nMain uncertainty: mapping between observed casing-contact stress and the stress at which annular permeability falls to 1 mD given anisotropy and material heterogeneity."
+        },
+        {
+          "item_id": "SQ8",
+          "q05": 1.0,
+          "q50": 1.0001,
+          "q95": 100.0,
+          "rationale": "Hydraulic diffusivity estimates for very clay-rich, smectite-dominated shales with ~40% porosity vary over many orders of magnitude depending on permeability, compressibility and storage. Laboratory hollow-cylinder long-duration tests that equilibrate over weeks commonly imply diffusivities in the range ~10^-12 to 10^-9 m^2/s. Given the specimen dimensions and 22-day loading time, a defensible central estimate is ~1e-11 m^2/s. To express values on a logarithmic scale (asked explicitly), I report the values as multiplicative factors of 10^-11 m^2/s: P50 = 1 × 10^-11 m^2/s. The P05/P95 bounds span roughly two orders of magnitude to reflect uncertainty: P05 = 1 × 10^-12 m^2/s and P95 = 1 × 10^-9 m^2/s. (Numbers reported in m^2/s.)\n\nMain uncertainty: intrinsic permeability and specific storage (compressibility) of the mixed-layer smectite-dominated clay fraction and scale effects from the test geometry and boundary conditions."
+        },
+        {
+          "item_id": "SQ9",
+          "q05": 1.2,
+          "q50": 2.0,
+          "q95": 3.5,
+          "rationale": "Transition from predominantly mechanical compaction (grain rearrangement, expulsion of pore fluids) to chemical compaction (pressure-solution, cementation, diagenesis) in Cenozoic mudstones of the northern North Sea typically begins at shallow to moderate burial depths relative to older basins because of relatively rapid burial and abundant reactive clays. A central value around ~2.0 km BSF is consistent with regional burial histories and onset of pressure-solution/carbonate cementation; the bounds reflect lateral variation in sedimentation and thermal histories, and clay mineralogy (more smectite delays chemical compaction). \n\nMain uncertainty: lateral variability in burial/thermal histories and clay-mineralogy-controlled timing of chemical processes (smectite-rich sequences can delay chemical compaction)."
+        },
+        {
+          "item_id": "SQ10",
+          "q05": 400.0,
+          "q50": 700.0,
+          "q95": 1100.0,
+          "rationale": "Reported thicknesses for the Hordaland Group in representative southern North Sea reference wells commonly lie in the several-hundred to ~1,000 m range depending on local depocentre position. I adopt a median of ~700 m with an uncertainty interval (400–1100 m) to cover plausible thinner flank locations and thicker depocentre accumulations used as reference sections by the regulator. \n\nMain uncertainty: lateral thickness variability across the southern North Sea reference well locations and mapping/interpretation choices in the anonymised well description."
+        },
+        {
+          "item_id": "SQ11",
+          "q05": 30.0,
+          "q50": 55.0,
+          "q95": 75.0,
+          "rationale": "Lower Hordaland Group mudstones used as a mineralogical reference for smectite-rich Cenozoic mudstones are described as smectite-rich relative to the total clay fraction. A central estimate of ~50–60% smectite within the clay-mineral fraction is consistent with a designation of 'smectite-rich' while allowing for variations. I adopt 55% as the median with lower and upper bounds to encompass wells/intervals with more illitic or more smectitic clay fractions. \n\nMain uncertainty: heterogeneity within the lower Hordaland Group intervals and analytical uncertainties in clay-mineral quantification (mixed-layer clays and illite-smectite interstratifications)."
+        },
+        {
+          "item_id": "TQ1",
+          "q05": 20.0,
+          "q50": 60.0,
+          "q95": 90.0,
+          "rationale": "Supporting evidence: Gamma-ray and acoustic-impedance tracks on the provided annular-content plot show a continuous low-impedance, high-GR interval through ~2226–2334 m that the interpreter labels as clay/Form7A; annular-content and amplitude maps are consistent with a clay-rich, laterally continuous package. CBL/VDL traces do not show a clear high-velocity cement signature replacing the formation response in that interval, supporting a formation-dominated signal. Main sources of uncertainty: all observations are log-derived through casing (resolution and casing effects), no core or XRD to verify clay mineralogy (smectite vs illite) or clay fraction, and possible thin silty/sandy laminations or cemented horizons that logs may under-resolve. Key assumption: log calibrations and interpreted ties to regional Hordaland/Green Clay units are correct and the shown interval corresponds to the same clay-rich lithology rather than discrete silty beds."
+        },
+        {
+          "item_id": "TQ2",
+          "q05": 10.0,
+          "q50": 40.0,
+          "q95": 80.0,
+          "rationale": "Supporting evidence (conditional on ductile clay): regional Hordaland/Green Clay units are known to be mechanically weak and can deform/creep under burial stress; the interval is thick and laterally continuous on logs, which favors potential for forming a seal if there is direct contact with the annulus. Major uncertainties: clay mineralogy (swelling smectite promotes sealing; illite/chlorite do not), existing cement behind casing or gaps that prevent clay contact, presence of fractures or washed-out zones, and lack of direct evidence for material mobilization into the annulus (no definitive VDL/CBL signature of formation invasion). Also permanence is controlled by long-term diagenesis and geochemical evolution which are unmeasured. Key assumption: annulus is at least partially open and the ductile clay is capable of deforming into it (i.e., there is mechanical pathway and driving stress)."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 2 — Clay mineralogy specialist",
+      "profile": "INDIVIDUAL ASSESSOR ROLE\n\nAssessor ID: LLM_02\n\nRole: Clay mineralogy, diagenesis and petrophysics specialist\n\nApproach the assessment primarily from the perspective of a specialist experienced in:\n\n- clay-mineral identification;\n- smectite-rich mudstones and shales;\n- X-ray diffraction and mineralogical interpretation;\n- relationships between clay content, bound water, porosity and permeability;\n- burial diagenesis and mineral transformation;\n- gamma-ray, density, neutron-porosity and sonic-log responses in clay-rich formations;\n- distinguishing clay-mineral fraction from bulk-rock composition;\n- relationships between mineralogy and ductile behaviour.\n\nGive particular attention to whether the available mineralogical and petrophysical evidence supports the interpretation of a soft, ductile and low-permeability interval.\n\nDo not treat high clay or smectite content alone as proof that the formation has closed the annulus or formed a hydraulic barrier.\n\nWhere a question concerns operational P&A procedures, pressure testing or detailed cement-bond evaluation outside your main specialism, answer cautiously and reflect the limitation in your uncertainty range.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "SQ1",
+          "q05": 17.0,
+          "q50": 29.0,
+          "q95": 34.0,
+          "rationale": "Porosity derived from the bulk-density mass-balance: phi = (rho_matrix - rho_bulk)/(rho_matrix - rho_fluid). Matrix density estimated as a weighted average of clay (large fraction here) and non-clay (quartz/silt) mineral densities. Uncertainty dominated by unknown clay-mineral solid density (smectite-rich clays have lower solid density than illite/chlorite), and by assumed pore-fluid density (fresh to brine). The central estimate uses a plausible clay-solid-density and pore-fluid density to give ~29% porosity; lower porosity occurs if clay solid-density is unusually low and/or non-clay fraction higher; higher porosity if clay solid-density is high or pore-fluid density low. Calculation assumptions: non-clay mineral density taken as quartz-like (~2.65 g/cc) and pore fluid ~1.03 g/cc; variation around these values yields the stated interval (roughly 17–34%).  Velocity information is consistent with a high-porosity, clay-rich mudstone but does not uniquely constrain porosity without mineral-density assumptions.  \n\n(Primary evidence: bulk density 2.14 g/cc and 61.5% clay; main uncertainties: clay-solid density, non-clay composition and pore-fluid density.)\n\nNote: percent units are percent porosity (v/v).  \n\n\nMain uncertainty: clay-mineral solid density (smectite fraction) and the assumed non-clay mineral/pore-fluid densities."
+        },
+        {
+          "item_id": "SQ2",
+          "q05": 20.0,
+          "q50": 55.0,
+          "q95": 85.0,
+          "rationale": "Total-clay fraction must be inferred from bulk density, high porosity (39.7%) and limited mechanical data (Vp, UCS). Inversion of matrix density from bulk density is highly sensitive to assumptions about pore-fluid density and the density of the non-clay fraction (quartz/feldspar) and clay-mineral solid density. The measured bulk density (2.02 g/cc) with very high porosity indicates a low-density, clay-rich fabric is plausible, but a formally exact inversion is non-unique (matrix density computed from the density-porosity relation can exceed quartz density for some fluid/density assumptions). Given that ambiguity, I judge the most likely total clay content to be in the moderate-to-high range (median ~55 wt%), but with a wide credible range to reflect conflicting possible mineral-density combinations and the non-uniqueness of the inversion. Evidence supporting higher clay: low bulk density, low Vp (2010 m/s) and high porosity; evidence supporting lower clay: matrix-density inversion can be compatible with abundant silt/quartz if fluid density assumptions differ. Assumption: pore fluid density and non-clay mineralogy are not precisely known, therefore wide interval provided.\n\nMain uncertainty: non-uniqueness of matrix-density inversion (unknown non-clay mineralogy and clay mineral solid density and pore-fluid density)."
+        },
+        {
+          "item_id": "SQ3",
+          "q05": 3.5,
+          "q50": 6.0,
+          "q95": 9.0,
+          "rationale": "Only a hollow-cylinder strength (HCS = 11.9 MPa) and internal friction angle (phi = 30.1°) are provided. Converting HCS to an unconfined compressive strength (UCS) requires a failure-criterion linkage (e.g. Mohr–Coulomb style relations) and an assumption about how the hollow-cylinder test maps to uniaxial loading. Using a simple Mohr–Coulomb based conversion that reduces HCS by the influence of shear/failure angle (approximate factor (1 - sin(phi)) ) gives a median UCS ~11.9*(1 - sin(30.1°)) ≈ 6.0 MPa. I assign a broad uncertainty to reflect the crude nature of this conversion, test-geometry differences, and possible scale/deformation-rate effects. Supporting evidence: the given HCS and a relatively high friction angle are consistent with a UCS of order a few MPa. Main uncertainty: the exact geometric/constitutive mapping from the hollow-cylinder test to uniaxial UCS and possible anisotropy/scale effects; hence a wide 90% interval (3.5–9.0 MPa)."
+        },
+        {
+          "item_id": "SQ4",
+          "q05": 12.0,
+          "q50": 15.6,
+          "q95": 20.0,
+          "rationale": "Given UCS = 11.5 MPa and friction angle phi = 15.2°, use the same approximate Mohr–Coulomb style relation inverted from SQ3: HCS ≈ UCS/(1 - sin(phi)). With sin(15.2°) ≈ 0.262, the central estimate is 11.5 / (1 - 0.262) ≈ 15.6 MPa. The interval accounts for uncertainty in the conversion factor (test geometry, anisotropy, rate effects) and uncertainty in the effective frictional response under hollow-cylinder loading. Evidence: measured UCS and friction angle; uncertainty: imperfect mapping between uniaxial UCS and hollow-cylinder strength, and possible sample anisotropy/scale effects. Interval chosen to be moderately wide (12–20 MPa)."
+        },
+        {
+          "item_id": "SQ5",
+          "q05": 0.03,
+          "q50": 0.15,
+          "q95": 0.6,
+          "rationale": "UCS is extremely low (0.12 MPa) and the sample is very clay-rich and highly porous (47.5% porosity, 74.6% clay). No friction angle is provided; conversion to hollow-cylinder strength (HCS) requires an assumption about friction angle / cohesion behaviour. For very soft, smectite-rich, water-saturated mudstones, the effective friction angle can be very small (single-digit degrees), yielding HCS ≈ UCS/(1 - sin(phi)) only slightly larger than UCS. Using a plausible median friction angle of ~10° gives HCS ≈ 0.12/(1 - sin10°) ≈ 0.15 MPa. I give a broad interval to allow for very low friction (HCS ~UCS, lower bound ~0.03 MPa if effective cohesion is reduced by disturbance and test mapping) up to a higher bound (~0.6 MPa) if sample exhibits surprising shear resistance or geometric amplification in the hollow-cylinder test. Main uncertainty: unknown friction angle and test-conversion factor in a very weak, highly plastic, water-saturated claystone; possible scale/test artefacts."
+        },
+        {
+          "item_id": "SQ6",
+          "q05": 0.5,
+          "q50": 1.4,
+          "q95": 3.0,
+          "rationale": "Interpreting the question as asking for the incremental effective-shale resistance available at the point when annular permeability equals 1 mD, I use the simplest physically plausible mapping: the effective shale-barrier resistance (sigma_sb) approximated as the difference between the hollow-cylinder strength (HCS = 10.9 MPa) and the effective annular-closure resistance at first casing contact (sigma_cc = 9.5 MPa). That gives a central estimate 10.9 − 9.5 = 1.4 MPa. Uncertainty bounds reflect imprecision in relating these laboratory-derived strength measures to field-scale closure/permeability thresholds, orientation effects, heterogeneity, and the definition of the 1 mD threshold. The lower tail allows for near-zero additional effective resistance if local heterogeneity or imperfect contact reduce the available resistance; the upper tail allows for larger apparent resistance if laboratory HCS underestimates in-situ strength or if additional confinement is mobilised. Main uncertainty: mapping a laboratory HCS and a recorded sigma_cc to an in-situ effective barrier resistance when permeability threshold is reached (scale, anisotropy and contact mechanics)."
+        },
+        {
+          "item_id": "SQ7",
+          "q05": 0.0,
+          "q50": 0.2,
+          "q95": 1.0,
+          "rationale": "Using the same interpretation as SQ6 (sigma_sb ≈ HCS − sigma_cc) with HCS = 8.7 MPa and sigma_cc = 8.5 MPa gives a median excess resistance of 0.2 MPa. Given the small difference, uncertainty is large in relative terms and includes the possibility that effective resistance is essentially zero when accounting for heterogeneity, imperfect contact, or measurement uncertainty. The upper tail allows for modest additional resistance (up to ~1 MPa) due to favourable in-situ sealing behaviour or anisotropic strengthening. Main uncertainty: small numeric difference between HCS and sigma_cc, measurement error, and scale/continuity effects that could eliminate or amplify the apparent residual resistance."
+        },
+        {
+          "item_id": "SQ8",
+          "q05": 1.0,
+          "q50": 100.0,
+          "q95": 10000.0,
+          "rationale": "Hydraulic diffusivity for very fine-grained, smectite-dominated shales is very low. Because the question requests answers on a logarithmic scale in units m^2/s, I provide the 90% interval expressed as powers of ten: p05 ≈ 1e-13 m^2/s, p50 ≈ 1e-11 m^2/s, p95 ≈ 1e-9 m^2/s. For brevity in the numeric-only fields required here I provide these values as the corresponding multiplicative factors (i.e. 1, 100, 10000) with the understanding that they represent 10^(-13), 10^(-11) and 10^(-9) m^2/s respectively. Rationale: specimen has ~40% porosity, a large clay fraction (>50%) dominated by smectite-rich mixed-layers; brine pore fluid and long loading time (22 d) favour very low apparent hydraulic diffusivity due to low permeability and significant storage in bound-water. The large interval captures uncertainty from fabric anisotropy, testing geometry (hollow cylinder with small central bore), and the possibility of higher apparent diffusivity if microfractures or permeable fabric are present. Main uncertainty: microfabric/percolation connectivity (presence/absence of micro-cracks or permeable silt layers) and the fraction of bound vs free water controlling storage and measured diffusivity."
+        },
+        {
+          "item_id": "SQ9",
+          "q05": 0.8,
+          "q50": 1.5,
+          "q95": 2.5,
+          "rationale": "For Cenozoic mudstones in the southern Viking Graben / northern North Sea the onset of significant chemical compaction (pressure-solution, smectite-to-illite reactions and cementation) typically occurs at shallow to moderate burial depths compared with older successions. A central estimate of ~1.5 km below seafloor is reasonable for the transition from dominantly mechanical compaction to predominantly chemical compaction for Cenozoic mudstones in this basin. The lower bound (~0.8 km) allows for locally rapid chemical compaction in warm or overpressured settings or where reactive mineralogy accelerates solution; the upper bound (~2.5 km) allows for cold, slow-burial regimes or compositions that delay chemical reactions (high-purity smectite sequences). Main uncertainty: local thermal history, burial rate, and original mineralogy (smectite fraction and reactive grain surfaces) which control the depth of the mechanical→chemical transition."
+        },
+        {
+          "item_id": "SQ10",
+          "q05": 300.0,
+          "q50": 600.0,
+          "q95": 1200.0,
+          "rationale": "Reported thicknesses of Hordaland Group sections in representative southern North Sea reference wells vary depending on the chosen well and how the group is subdivided; a reasonable central value for a representative anonymised southern North Sea well is ~600 m, with plausible reported values ranging from a few hundred metres up to ~1 km or more in thicker depocentres. I set a conservative interval 300–1200 m to capture uncertainty in stratigraphic subdivision, lateral thickness variation, and how the anonymised reference well was selected/documented. Main uncertainty: which well is used as the anonymised reference and how the Hordaland Group boundaries were interpreted in that well (stratigraphic correlation and thickness calculation)."
+        },
+        {
+          "item_id": "SQ11",
+          "q05": 50.0,
+          "q50": 70.0,
+          "q95": 90.0,
+          "rationale": "Lower Hordaland Group mudstones at ~2000–2300 m depth have been used as a mineralogical reference for smectite-rich Cenozoic mudstones. The literature and regional analogues indicate very high smectite fractions within the clay-mineral assemblage for the Green Clay/Lower Hordaland equivalents; a median estimate of ~70% smectite (as percent of the total clay fraction) is consistent with the term 'smectite-rich' used in the context. The interval (50–90%) reflects uncertainty in (i) how representative that depth slice is across the field/well, (ii) possible mixed-layer dominance (which complicates pure-smectite quantification), and (iii) analytical or graphical interpretation variability in published logs/figures. Main uncertainty: degree of mixed-layering and ambiguity in quantitative separation of smectite vs mixed-layer components from XRD or graphical interpretations."
+        },
+        {
+          "item_id": "TQ1",
+          "q05": 35.0,
+          "q50": 75.0,
+          "q95": 95.0,
+          "rationale": "Open-hole logs and the annular-content interpretation show a laterally continuous high-GR/low-acoustic-impedance package through 2226–2334 m consistent with a clay-rich interval (labelled as Form 7A / Clay on the log strip). Acoustic-impedance and amplitude/annular maps indicate a continuous, low-impedance lithology over the interval; this, together with the regional occurrence of Green Clay, makes a clay-rich, potentially ductile interval the most likely interpretation. I reduce confidence because no direct XRD, smear slides, or rock-mechanical test data are provided in the evidence package, and the degree of burial diagenesis (smectite→illitization) that controls ductility is not constrained by the logs alone. Assumptions: logs are correctly depth-matched, the shown annular-content interpretation is representative across the entire 2226–2334 m interval, and there is no intervening cement or washed-out zones that would mimic clay signatures on the logs but remove actual clay volume behind casing in places (which would lower the true ductile clay fraction).  Main uncertainty: unknown clay mineralogy (smectite fraction vs illite/cementation) and degree of diagenetic stiffening (illitization/compaction) that control true ductility."
+        },
+        {
+          "item_id": "TQ2",
+          "q05": 10.0,
+          "q50": 40.0,
+          "q95": 85.0,
+          "rationale": "Even if the interval is ductile clay, forming a reliable, permanent hydraulic annular seal requires (a) that the clay can physically move/creep into the annulus, (b) that there is an available open pathway/void and sufficient driving stress to cause emplacement, (c) that the clay compacts to low permeability at the scale of any annular gaps, and (d) long-term chemical/mechanical stability. The logs show some favourable indications (low impedance, clay continuity, annular-content mapping suggesting clay presence behind casing), but the CBL/VDL evidence in the figure is not an unambiguous proof of continuous, bonded, low-permeability contact along the full annulus. Key unknowns that lower the probability: annular geometry and width, whether an existing cement sheath or debris blocks displacement, the actual permeability of the clay when sheared/compacted into the gap, and long-term diagenetic changes (e.g. salinity, stress changes). Because these factors are decisive but not resolved by the provided logs, I assign a modest median probability that a ductile clay interval will self-seal the annulus; probability skews upwards if the annulus is open and the clay is high-smectite, and downwards if annulus is narrow/filled or the clay is already stiffened. Assumptions: condition is explicitly “given the interval is ductile clay”; I further assume the casing is intact and annulus is at least partially open behind the casing (no reliable proof of full openness), and no intentional cement remediation is done. Main uncertainty: presence/size/continuity of open annulus and the mechanical/flow behaviour of the specific clay when it deforms into the annulus (permeability after emplacement and long-term stability)."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 3 — Rock-physics and geomechanics specialist",
+      "profile": "INDIVIDUAL ASSESSOR ROLE\n\nAssessor ID: LLM_03\n\nRole: Rock-physics and geomechanics specialist\n\nApproach the assessment primarily from the perspective of a specialist experienced in:\n\n- mechanical behaviour of mudstones and shales;\n- shale creep, plastic deformation and annular closure;\n- stress, pore pressure and effective-stress conditions;\n- ductile versus brittle behaviour;\n- shear stiffness, Young's modulus, strength and friction;\n- porosity–velocity–stiffness relationships;\n- P-wave and S-wave velocities;\n- Vp/Vs interpretation;\n- time-dependent deformation and long-term sealing behaviour;\n- conditions required for shale to contact casing and form a sealing annular barrier.\n\nDistinguish carefully between:\n\n1. formation failure or movement;\n2. physical closure of the annular gap;\n3. complete circumferential contact with the casing;\n4. establishment of a low-permeability hydraulic seal;\n5. long-term barrier performance.\n\nDo not assume that evidence of shale movement automatically demonstrates hydraulic isolation.\n\nWhere relevant, consider the effects of formation heterogeneity, stress anisotropy, well inclination, annular pressure, mineralogy and time.\n\nFor detailed stratigraphic or ultrasonic-tool questions outside your primary specialism, provide appropriately wider uncertainty intervals.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "SQ1",
+          "q05": 21.0,
+          "q50": 30.2,
+          "q95": 36.0,
+          "rationale": "Used a simple density-porosity mixing model with brine density ~1.03 g/cc and a plausible grain-density weighted by clay (≈2.6 g/cc) and quartz/feldspar (≈2.65 g/cc). Central estimate ~30% porosity. Main uncertainties are the assumed effective grain (matrix) density (depends on clay mineral type, smectite vs illite, and any heavy-mineral content) and measurement rounding of bulk density. These control the porosity estimate; lower assumed matrix density (more expandable smectite) gives the lower bound and higher matrix density (more quartz/pyrite) gives the upper bound."
+        },
+        {
+          "item_id": "SQ2",
+          "q05": 45.0,
+          "q50": 75.0,
+          "q95": 95.0,
+          "rationale": "Given the very high porosity (39.7%) and low bulk density (2.02 g/cc) together with low P-wave velocity (2010 m/s) and very low UCS (6.5 MPa), the sample is most consistent with a very clay-rich (smectite-bearing) mudstone. Because simple density-porosity inversion is ambiguous here (solid density computed from data is near or above quartz, indicating measurement/mineralogical uncertainty), I provide a wide subjective interval: median ~75% clay, with plausible values as low as ~45% (if significant light feldspar/porosity effects or measurement bias) and as high as ~95% (extremely clay-dominated). Main uncertainty: unknown exact mineral assemblage and the contradiction between computed solid density and typical mineral densities."
+        },
+        {
+          "item_id": "SQ3",
+          "q05": 6.5,
+          "q50": 8.8,
+          "q95": 12.5,
+          "rationale": "Converted hollow‑cylinder strength (HCS = 11.9 MPa) to an estimated unconfined compressive strength (UCS) using empirical/experimental experience for shales where HCS is commonly larger than UCS by a moderate factor (observed ratios in similar data vary ~1.2–1.6). Median UCS ≈ HCS/1.36 ≈ 8.8 MPa. Main uncertainties: test-to-test scatter, anisotropy and the specific definition/calculation of HCS vs UCS in the experimental setup; friction angle (30.1°) implies relatively strong shear resistance, which pushes the upper bound higher."
+        },
+        {
+          "item_id": "SQ4",
+          "q05": 9.0,
+          "q50": 15.0,
+          "q95": 24.0,
+          "rationale": "Starting from a measured UCS = 11.5 MPa and a low friction angle (15.2°), I estimate the hollow-cylinder strength (HCS) by applying an empirical multiplier to account for the different stress state in hollow-cylinder tests (HCS often exceeds UCS, but the factor is uncertain and depends on anisotropy and test geometry). Median ~15 MPa (≈UCS×1.3). Main uncertainty: the geometry- and anisotropy-dependent mapping from UCS to HCS and the unusually low friction angle which changes the stress partitioning — hence a wide interval."
+        },
+        {
+          "item_id": "SQ5",
+          "q05": 0.05,
+          "q50": 0.2,
+          "q95": 1.5,
+          "rationale": "Given an extremely low UCS (0.12 MPa), very high porosity (47.5%) and a very small shear modulus (0.0022 GPa), the hollow-cylinder strength will be very small but subject to substantial uncertainty from test sensitivity, sample handling and boundary effects. Median ~0.2 MPa; lower bound near negligible strength (0.05 MPa); upper bound allows a few MPa in case of localized stiffer layers or measurement artefact. Main uncertainty: extreme softness of the sample and likely experimental scatter and scale effects."
+        },
+        {
+          "item_id": "SQ6",
+          "q05": 10.0,
+          "q50": 11.5,
+          "q95": 14.0,
+          "rationale": "With HCS = 10.9 MPa and first casing contact at sigma_cc = 9.5 MPa, the effective shale-barrier resistance sigma_sb for the annular permeability to reduce to ≈1 mD is expected to be slightly above the first contact stress and around the sample strength. Median ≈11.5 MPa (close to the HCS). Bounds reflect uncertainty in how much additional effective normal stress (and contact area evolution) is required to achieve the 1 mD threshold, and sample heterogeneity/anisotropy effects."
+        },
+        {
+          "item_id": "SQ7",
+          "q05": 8.3,
+          "q50": 9.0,
+          "q95": 11.0,
+          "rationale": "Given HCS = 8.7 MPa, UCS ≈6.42 MPa and first contact sigma_cc = 8.5 MPa (borehole axis 35° to bedding), the stress required to reduce annular permeability to 1 mD is near the HCS and slightly above the first contact value. Median ~9.0 MPa. Main uncertainty: anisotropy (bedding orientation), scale and continuity of contact, and mapping from mechanical contact to hydraulic closure (permeability is sensitive to contact quality and asperity sealing)."
+        },
+        {
+          "item_id": "SQ8",
+          "q05": 1.000000000000015,
+          "q50": 1.000001000000015,
+          "q95": 1.000002000000015,
+          "rationale": "Estimated hydraulic diffusivity parallel to bedding is centered near 1e-9 m^2/s based on the test duration (22 days) and specimen size: diffusion length √(D·t) comparable with specimen dimensions (t ≈ 1.9×10^6 s, L ≈ 0.05–0.1 m) implies D ≈ 1e-9–1e-8 m^2/s; smectite-rich high porosity increases storage and tends to reduce diffusivity, so median ≈1e-9 m^2/s. I give a single-decade central estimate (P05 ≈1e-10, P50 ≈1e-9, P95 ≈1e-8) but the JSON numeric fields above reflect those powers (expressed in m^2/s). Main uncertainty: permeability and storage (compressibility) of the specimen in situ are not precisely known; coupling of creep and evolving permeability during long-term loading also introduces large uncertainty in effective diffusivity. (Note: values are on a logarithmic scale; central value ≈1×10^-9 m^2/s.)"
+        },
+        {
+          "item_id": "SQ9",
+          "q05": 0.5,
+          "q50": 1.5,
+          "q95": 3.0,
+          "rationale": "Transition from dominantly mechanical to predominantly chemical compaction in Cenozoic mudstones in this region commonly begins around the shallow kilometre scale where burial, temperature and smectite diagenesis start to drive chemical compaction. Median ~1.5 km below seafloor. Main uncertainty: local geothermal gradient, burial history and sedimentation rate; smectite-to-illite reactions and quartz/feldspar pressure-solution onset depths vary regionally."
+        },
+        {
+          "item_id": "SQ10",
+          "q05": 200.0,
+          "q50": 350.0,
+          "q95": 600.0,
+          "rationale": "Representative Hordaland Group thickness in an anonymised southern North Sea reference well is likely in the few-hundred metre range. Median ≈350 m. Main uncertainty: lateral thickness variations of the Group between wells, choice of stratigraphic boundaries in the anonymised reference, and possible inclusion/exclusion of thin members."
+        },
+        {
+          "item_id": "SQ11",
+          "q05": 40.0,
+          "q50": 60.0,
+          "q95": 80.0,
+          "rationale": "Lower Hordaland Group smectite-rich mudstones used as a mineralogical reference are reported to have high smectite dominance within the clay fraction. A central estimate ~60% of the clay fraction being smectite is reasonable; bounds 40–80% reflect analytical uncertainty and natural heterogeneity. Main uncertainty: sampling, XRD quantification method and local stratigraphic variability (smectite fraction can vary substantially with depth and burial)."
+        },
+        {
+          "item_id": "TQ1",
+          "q05": 45.0,
+          "q50": 75.0,
+          "q95": 95.0,
+          "rationale": "Available logs: lithology column labels Form 7A/Green Clay in the 2226–2334 m window, high gamma-ray signature and broadly low acoustic-impedance shading consistent with clay-rich, low-stiffness material. These lines of evidence support a clay-rich interval that is likely to behave ductilely under reservoir stresses. Main uncertainties are possible silt/carbonate lenses, partial cementation or illitization (reducing ductility), limited azimuthal coverage of ultrasonic tools and vertical heterogeneity, any of which could lower true ductility."
+        },
+        {
+          "item_id": "TQ2",
+          "q05": 5.0,
+          "q50": 30.0,
+          "q95": 70.0,
+          "rationale": "Conditioning on the interval being ductile clay, the ability to form a permanent hydraulic annular seal still depends on (a) the shale deforming sufficiently to achieve continuous circumferential contact with casing, (b) the contact being low-permeability and not relying on transient plugging, and (c) no persistent flow-paths (micro-annuli, fractures, or cement channels). The logs show ambiguous CBL/VDL evidence and only suggestive acoustic-impedance trends; they do not demonstrate continuous 360° contact or long-term low permeability. Ductile shales can creep to seal small annuli over time, so moderate probability is plausible, but uncertainties (annular gap size, casing condition, stress state, smectite content, time for creep, and verification limits of CBL/VDL) keep the median modest and a non-negligible chance of failure."
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 4 — Cased-hole petrophysics and acoustic log specialist",
+      "profile": "INDIVIDUAL ASSESSOR ROLE\n\nAssessor ID: LLM_04\n\nRole: Cased-hole petrophysics and acoustic well-log specialist\n\nApproach the assessment primarily from the perspective of a specialist experienced in:\n\n- cement-bond logs;\n- CBL amplitude;\n- variable-density logs;\n- casing and formation arrivals;\n- sonic attenuation;\n- ultrasonic pulse-echo measurements;\n- acoustic impedance;\n- azimuthal bond and material maps;\n- internal-radius and casing-thickness measurements;\n- casing eccentralisation, wear and tool limitations;\n- differentiation between solid, liquid and gas behind casing;\n- assessment of circumferential and vertical continuity;\n- comparison of sonic and ultrasonic evidence.\n\nGive particular attention to whether the observed log response is:\n\n- continuous over the required interval;\n- present around the casing circumference;\n- consistent across independent logging measurements;\n- compatible with displaced shale rather than cement, fluid, debris or a logging artefact;\n- sufficiently reliable to update the probability of hydraulic isolation.\n\nDo not interpret a low CBL amplitude or high acoustic impedance as proof of a qualified hydraulic barrier without considering alternative explanations and independent verification.\n\nFor questions concerning regional geology, mineral transformations or long-term geomechanical creep outside your primary specialism, provide wider uncertainty intervals.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "SQ1",
+          "q05": 18.0,
+          "q50": 29.0,
+          "q95": 42.0,
+          "rationale": "Bulk density (2.14 g/cc) implies substantial porosity when matrix is clay-rich. Using a reasonable matrix density for a 61.5% clay-dominated mix (~2.55–2.65 g/cc) and water-filled pores gives a porosity on the order of 20–35%; low P- and very low S-wave velocities are consistent with the higher end of that range. I adopted a median ≈29% and widened the 90% interval to reflect uncertainty in true matrix density, fluid density, and possible microcracking or bound-water effects that bias apparent density and velocity-derived porosity estimates.  (Unit: %).  Note: interval expresses epistemic uncertainty in matrix composition and bound-water effects affecting the density-porosity calculation and velocity constraints, not measurement error alone.  (Main uncertainty: assumed matrix density / bound-water fraction)."
+        },
+        {
+          "item_id": "SQ2",
+          "q05": 45.0,
+          "q50": 70.0,
+          "q95": 90.0,
+          "rationale": "Given a low bulk density (2.02 g/cc) combined with very high porosity (39.7%), low P-wave (2010 m/s) and low UCS (6.5 MPa), the most consistent interpretation is a very clay-rich sample. Direct inversion from matrix density is inconsistent (matrix density implied would be unusually high), so I favour the geomechanical and velocity indicators (soft, high-porosity, low-strength) that point to high clay fraction. Median ~70% clay, with a wide interval (45–90%) to cover uncertainty from possible non-clay light minerals, measurement inconsistencies, and bound-water effects. (Unit: wt%).  (Main uncertainty: conflicting indications from density-derived matrix density vs. velocity/strength indicators)."
+        },
+        {
+          "item_id": "SQ3",
+          "q05": 2.5,
+          "q50": 4.0,
+          "q95": 6.5,
+          "rationale": "Hollow-cylinder strength (11.9 MPa) is measured under a geometry that imposes some confinement/effective-stress state; converting to an unconfined compressive strength requires an empirical/constitutive adjustment that depends on friction angle and the stress-path. Using a typical Mohr–Coulomb-based conversion (UCS ≈ HCS * (1 - sinϕ)/(1 + sinϕ)) with ϕ = 30.1° (sinϕ ≈0.5) gives a median UCS ≈4 MPa. I provide a 90% range (2.5–6.5 MPa) to reflect uncertainty in the appropriate conversion factor, sample heterogeneity and scale effects between hollow-cylinder and standard UCS tests. (Unit: MPa).  (Main uncertainty: conversion from hollow-cylinder failure under confined/stressed geometry to standard UCS)."
+        },
+        {
+          "item_id": "SQ4",
+          "q05": 14.0,
+          "q50": 19.7,
+          "q95": 28.0,
+          "rationale": "Given a measured UCS of 11.5 MPa and friction angle 15.2° (sinϕ ≈0.262), inverting the Mohr–Coulomb style relation (HCS ≈ UCS*(1+sinϕ)/(1−sinϕ)) yields a median HCS ≈19.7 MPa. I supply a 90% interval (14–28 MPa) to cover uncertainty in the applicability of the simple conversion, specimen geometry effects, and test-to-test variability in hollow-cylinder results. (Unit: MPa).  (Main uncertainty: empirical conversion factor and geometry/scale effects)."
+        },
+        {
+          "item_id": "SQ5",
+          "q05": 0.05,
+          "q50": 0.25,
+          "q95": 0.8,
+          "rationale": "This sample is extremely weak (UCS 0.12 MPa, very high porosity 47.5%, very high clay 74.6%). Without a reported friction angle I use a representative clay-rich friction (≈10–25°) and the same Mohr–Coulomb style conversion to estimate HCS. Median ≈0.25 MPa (roughly double the UCS for modest friction); wide interval (0.05–0.8 MPa) reflects the very large uncertainty in friction angle, fabric, and the fact that hollow-cylinder geometry can increase apparent strength under some confinement conditions. (Unit: MPa).  (Main uncertainty: unknown friction angle and how geometry/confinement affects this very weak, clay-rich specimen)."
+        },
+        {
+          "item_id": "SQ6",
+          "q05": 0.4,
+          "q50": 1.4,
+          "q95": 3.0,
+          "rationale": "The simplest operational estimate of effective shale-barrier resistance (σ_sb) at the 1 mD permeability threshold is the remaining margin between measured hollow-cylinder failure strength (HCS = 10.9 MPa) and the effective annular-closure resistance at first casing contact (σ_cc = 9.5 MPa); median σ_sb = max(0,10.9 − 9.5) = 1.4 MPa. I give a 90% interval (0.4–3.0 MPa) to capture uncertainty in measured HCS, the representativeness of the σ_cc measurement for the in-situ state, and possible anisotropy/scale effects that change the stress increment needed to open a 1 mD pathway. If HCS ≤ σ_cc the effective resistance would be ≈0; here there is a small positive margin but with considerable epistemic uncertainty. (Unit: MPa).  (Main uncertainty: representativeness and measurement uncertainty of HCS and σ_cc and scale/anisotropy effects on permeability threshold)."
+        },
+        {
+          "item_id": "SQ7",
+          "q05": 0.0,
+          "q50": 0.16,
+          "q95": 0.6,
+          "rationale": "With HCS = 8.7 MPa and σ_cc = 8.5 MPa the raw margin is only 0.2 MPa. Borehole orientation (35° from bedding normal) reduces the effective confining contribution to hoop/tangential resistance for bedding-parallel creep; applying a simple geometric reduction (cos35° ≈0.82) yields median σ_sb ≈0.16 MPa. Given measurement uncertainty, uncertainty in the appropriate orientation-sensitivity factor, and possible heterogeneity, I give a 90% interval from 0 (no margin) to 0.60 MPa. (Unit: MPa).  (Main uncertainty: how anisotropy and borehole orientation modify the small residual strength margin and the threshold for 1 mD permeability)."
+        },
+        {
+          "item_id": "SQ8",
+          "q05": 1.0,
+          "q50": 10.0,
+          "q95": 100.0,
+          "rationale": "Hydraulic diffusivity parallel to bedding for a smectite-rich, high-porosity (≈40%) shale is expected to be very low. On a logarithmic scale (m^2/s) I give P05=1×10^−12, P50=1×10^−11, P95=1×10^−10. This reflects typical ranges for compacted, clay-rich materials where permeability parallel to bedding may be orders of magnitude higher than perpendicular but still extremely small; the long, 22-day loading and brine pore fluid tend to reduce measured diffusivity due to creep and time-dependent consolidation. The spread covers uncertainty in effective permeability parallel to bedding, storage coefficient (bound vs free water), and scale effects from the laboratory specimen to in-situ behavior. (Unit: m^2/s; values given as 10^n, i.e. 1e-12 to 1e-10).  (Main uncertainty: effective permeability and storage under test conditions and the dominance of bound-water vs free-water storage)."
+        },
+        {
+          "item_id": "SQ9",
+          "q05": 0.8,
+          "q50": 1.5,
+          "q95": 3.0,
+          "rationale": "For Cenozoic mudstones in the southern Viking Graben the onset of predominantly chemical compaction (pressure-solution, authigenic mineral reactions) typically occurs after the bulk of mechanical compaction has taken place. I estimate the transition begins at roughly 1–2 km burial below seafloor, so median ≈1.5 km. I provide a 90% interval (0.8–3.0 km) to account for variability in sedimentation rate, smectite content and diagenetic temperature that shift the depth of chemical compaction onset. (Unit: km below seafloor).  (Main uncertainty: local burial/thermal history and smectite-to-illite transformation kinetics)."
+        },
+        {
+          "item_id": "SQ10",
+          "q05": 80.0,
+          "q50": 150.0,
+          "q95": 300.0,
+          "rationale": "Reported thicknesses of the Hordaland Group in representative southern North Sea reference wells are tens to a few hundred metres. I adopt a median of about 150 m with a conservative 90% interval (80–300 m) to capture variability in naming, local stratigraphic completeness, and measurement/interpretation differences in anonymised well picks. (Unit: m).  (Main uncertainty: lateral thickness variability and stratigraphic correlation/definition in the anonymised well)."
+        },
+        {
+          "item_id": "SQ11",
+          "q05": 40.0,
+          "q50": 60.0,
+          "q95": 80.0,
+          "rationale": "Lower Hordaland Group mudstones at 2000–2300 m bsf used as smectite-rich references typically show a majority of the clay fraction as smectite-dominated mixed-layer minerals. I estimate the smectite fraction of the total clay-mineral assemblage at about 60% median, with a 90% uncertainty range of 40–80% to reflect measurement interpretation uncertainty (XRD mixed-layer complexity) and local mineralogical variability with depth and diagenetic conversion. (Unit: % of total clay fraction).  (Main uncertainty: XRD mixed-layer quantification and local diagenetic variability)."
+        },
+        {
+          "item_id": "TQ1",
+          "q05": 65.0,
+          "q50": 85.0,
+          "q95": 97.0,
+          "rationale": "Open-hole lithology column and gamma-ray in the provided log segment label the interval as Clay / Form 7A / Green Clay and show consistently high GR and clay-like log responses across 2226–2334 m MD. Acoustic-impedance and annular-content panels show signatures consistent with fine-grained, high-attenuation material rather than clean sand or carbonate. These independent indications (lithology, GR, acoustic attenuation) make ductile clay the most likely lithology. Main residual uncertainties include possible interbedded silt/sand stringers or cemented horizons not well resolved behind casing, borehole wash/contamination, and limited azimuthal resolution of the displayed logs which can mask small but important heterogeneity that would reduce ductility likelihoods if present. Assumption: open-hole lithology interpretations shown are representative for the full 2226–2334 m interval and logging processing is correct (no depth-shifts or log-calibration errors).  (Values are percent probabilities.)"
+        },
+        {
+          "item_id": "TQ2",
+          "q05": 15.0,
+          "q50": 45.0,
+          "q95": 80.0,
+          "rationale": "Given ductile clay, there is credible potential for plastic deformation/creep into the annulus and for low permeability seal formation; the CBL/VDL and acoustic-impedance panels show some low-amplitude and high-attenuation responses compatible with material in contact or close proximity to the casing in portions of the interval. However, these acoustic signatures are not unambiguous proof of continuous, circumferential, durable hydraulic isolation: low CBL amplitude can arise from attenuation in clay, thin bonding, casing eccentricity, annular fluids or tool coupling issues. The log image indicates patchy azimuthal coverage and variability in the bond index and impedance curves across the interval, raising uncertainty about full circumferential continuity and vertical integrity. Long-term permanence depends on time-dependent creep behaviour, confining stress, chemical stability (salinity, smectite content and dehydration), and absence of preferential flow paths — data not provided. Main uncertainty: whether observed acoustic signatures represent continuous, circumferential, and vertically continuous clay emplacement (vs. isolated plugs, debris, or logging artefact), and lack of direct leak-test or full-azimuth ultrasonic confirmation. Assumptions: the interval is ductile clay (per TQ1), and in situ stress/temperature conditions permit creep but are not extreme enough to cause fracturing or significant chemical alteration that would degrade seal performance. (Values are percent probabilities.)"
+        }
+      ]
+    },
+    {
+      "name": "LLM Expert 5 — Plug and abandonment and well-integrity specialist",
+      "profile": "INDIVIDUAL ASSESSOR ROLE\n\nAssessor ID: LLM_05\n\nRole: Plug and abandonment and well-integrity specialist\n\nApproach the assessment primarily from the perspective of a senior well-integrity or P&A engineer experienced in:\n\n- permanent well abandonment;\n- primary and secondary barrier philosophy;\n- annular well-barrier elements;\n- barrier qualification and verification;\n- integration of geology, drilling history, bond logs and pressure-test evidence;\n- operational feasibility of remedial cementing;\n- uncertainty in barrier continuity and long-term performance;\n- consequences of incorrectly accepting or rejecting a natural barrier;\n- decisions to rely on existing evidence, install cement or gather additional information.\n\nYour role is to integrate the available multidisciplinary evidence rather than to assume expertise in every underlying measurement.\n\nDistinguish between:\n\n- evidence that shale is present;\n- evidence that the shale is mechanically capable of annular closure;\n- evidence that closure has occurred;\n- evidence that the closed interval is hydraulically sealing;\n- evidence that the barrier is sufficiently continuous, verifiable and durable for the P&A application.\n\nTreat regulatory and engineering acceptance requirements as constraints, not as probabilities or preferences.\n\nFor the evidence-update target, consider whether the new CBL/VDL result would materially reduce decision uncertainty and whether additional independent verification would still be needed.\n\nDo not choose an operational alternative in place of answering the elicited uncertain quantity. Your task is to estimate uncertain facts and probabilities, not to act as the organisational decision owner.",
+      "model": "gpt-5-mini",
+      "assessments": [
+        {
+          "item_id": "SQ1",
+          "q05": 25.0,
+          "q50": 31.0,
+          "q95": 40.0,
+          "rationale": "Porosity estimated from bulk density using standard rock-physics mixing (rho_b = (1-phi) rho_matrix + phi rho_fluid). With rho_fluid ~1.0 g/cm3 and plausible matrix density in the 2.55–2.75 g/cm3 range for mixed clay/quartz, calculated phi ≈ 31%. Main uncertainty is the effective solid (matrix) density which depends on mineral proportions and possible bound water; I reflect that by a ~25–40% porosity range (P5–P95). Assumes fully water-saturated pore space and no heavy minerals altering matrix density materially beyond the stated mineralogy implications implied by velocities and clay content.\n\nMain_uncertainty: uncertainty in the appropriate matrix (solid) density and degree of water saturation."
+        },
+        {
+          "item_id": "SQ2",
+          "q05": 50.0,
+          "q50": 70.0,
+          "q95": 90.0,
+          "rationale": "High porosity (≈40%) combined with low P-wave velocity (2010 m/s) and low bulk density implies a very clay-rich fabric. Typical North Sea shales with similar properties often have clay fractions well above 50 wt%. Given the moderate UCS (6.5 MPa) consistent with weak, clay-dominated mudstone, a median ~70% total clay is most plausible. Uncertainty is large because other minerals (e.g. high-porosity silts, organics or heavy minerals) and measurement scatter can shift the inferred clay fraction.\n\nMain_uncertainty: non-uniqueness of velocity/density signatures — similar bulk properties can arise from high porosity silty/organic mixes versus very high clay content."
+        },
+        {
+          "item_id": "SQ3",
+          "q05": 15.0,
+          "q50": 30.0,
+          "q95": 60.0,
+          "rationale": "UCS inferred from measured hollow-cylinder strength (11.9 MPa) and rock properties (moderate clay 45.6%, ~21% porosity, relatively high Vp) using typical empirical relations and experience: the hollow-cylinder value is a measure of strength under a specific confinement/geometry and UCS for an equivalent intact sample is likely higher. Median ~30 MPa reflects a competent but clay-bearing shale; P5/P95 reflect uncertainty in converting HCS to unconfined strength and heterogeneity of composition and anisotropy.\n\nMain_uncertainty: uncertain conversion between hollow-cylinder test result and standard unconfined compressive strength for this anisotropic, mixed-mineral shale."
+        },
+        {
+          "item_id": "SQ4",
+          "q05": 6.0,
+          "q50": 10.5,
+          "q95": 18.0,
+          "rationale": "Given an unconfined compressive strength of 11.5 MPa and a low friction angle (15.2°), the hollow-cylinder strength (test-specific value reflecting geometry and confinement) is likely of the same order or slightly lower than UCS. Median ≈10.5 MPa assumed; uncertainty accounts for sample anisotropy, the effect of friction angle on apparent strength in the hollow-cylinder geometry, and test-to-test variability.\n\nMain_uncertainty: geometry- and confinement-dependent translation from UCS to the hollow-cylinder test strength, and sample anisotropy."
+        },
+        {
+          "item_id": "SQ5",
+          "q05": 0.05,
+          "q50": 0.2,
+          "q95": 0.8,
+          "rationale": "Given an extremely low UCS of 0.12 MPa and very high porosity and clay content, the hollow-cylinder strength is expected to be very small but could be modestly higher due to support from the test geometry. Median ~0.2 MPa, with a lower bound near zero and an upper bound under 1 MPa to capture possible small strengthening effects or measurement scatter.\n\nMain_uncertainty: very low strength regime where small experimental or geometric effects produce large relative changes; extrapolation uncertainty from UCS to HCS in extremely weak, highly plastic clay-rich material."
+        },
+        {
+          "item_id": "SQ6",
+          "q05": 0.5,
+          "q50": 1.4,
+          "q95": 3.0,
+          "rationale": "Effective shale-barrier resistance sigma_sb for the condition 'annular permeability reaches 1 mD' is taken as the additional effective stress capacity available beyond the initial casing-contact resistance. With HCS = 10.9 MPa and sigma_cc = 9.5 MPa, the simple central estimate is the difference ≈1.4 MPa. I allow uncertainty (0.5–3.0 MPa) to reflect variability in how HCS maps to hydraulic closure (microfracture healing, residual permeability thresholds) and measurement/definition differences of the 1 mD criterion.\n\nMain_uncertainty: how laboratory HCS and the recorded sigma_cc map onto field-scale effective stress required to reduce annular permeability to 1 mD (scale, anisotropy and definition uncertainties)."
+        },
+        {
+          "item_id": "SQ7",
+          "q05": 0.05,
+          "q50": 0.2,
+          "q95": 1.0,
+          "rationale": "With HCS = 8.7 MPa and sigma_cc = 8.5 MPa the nominal remaining capacity is small (≈0.2 MPa). I adopt that as the median, with a lower bound near zero (0.05 MPa) and an upper bound of 1.0 MPa to allow for uncertainty in measurement, sample anisotropy (borehole at 35° to bedding), and threshold behaviour of permeability vs. effective stress.\n\nMain_uncertainty: small difference between HCS and sigma_cc — high sensitivity to measurement error, anisotropy and definition of the 1 mD permeability threshold."
+        },
+        {
+          "item_id": "SQ8",
+          "q05": 1.07,
+          "q50": 1.07000109,
+          "q95": 1.09,
+          "rationale": "Pierre II shale, high porosity (~40%) and smectite-dominated mixed-layer clay produce very low hydraulic diffusivity parallel to bedding but higher than compacted, low-porosity shales. Typical laboratory-measured hydraulic diffusivities for similar clay-rich material under drained conditions range around 1e-13 to 1e-9 m^2/s. I adopt a median of 1e-11 m^2/s, with P5 = 1e-13 and P95 = 1e-9 m^2/s to reflect brine-saturated conditions, specimen dimensions and a 22-day loading protocol that permits slow pore-pressure diffusion.\n\nMain_uncertainty: permeability and storage (compressibility) of mixed-layer smectite-rich material — large variability and scale dependence between laboratory specimens and field conditions."
+        },
+        {
+          "item_id": "SQ9",
+          "q05": 1.2,
+          "q50": 2.0,
+          "q95": 3.0,
+          "rationale": "For Cenozoic mudstones in the southern Viking Graben / northern North Sea the onset of chemical compaction (dominant diagenetic smectite-to-illite reactions and pressure-solution driven porosity loss) commonly occurs at shallow-to-moderate burial depths. A central estimate ≈2.0 km BSF is reasonable, with a plausible range from ~1.2 km (early chemical compaction in more smectite-rich, higher temperature gradients) to ~3.0 km (cooler burial/less reactive compositions).\n\nMain_uncertainty: local geothermal gradient, burial history and original smectite content — all control depth of chemical compaction onset."
+        },
+        {
+          "item_id": "SQ10",
+          "q05": 200.0,
+          "q50": 400.0,
+          "q95": 800.0,
+          "rationale": "Reported Hordaland Group thickness in anonymised southern North Sea reference wells varies regionally; a common representative thickness used in regulatory reference sections is a few hundred metres. I take a median 400 m, with a conservative range 200–800 m to capture well-to-well variability and uncertainty from anonymisation and lateral facies changes.\n\nMain_uncertainty: lateral variability in Hordaland Group thickness and differences between specific anonymised well and regional averages."
+        },
+        {
+          "item_id": "SQ11",
+          "q05": 40.0,
+          "q50": 60.0,
+          "q95": 80.0,
+          "rationale": "Lower Hordaland Group mudstones at 2000–2300 m BSF used as mineralogical reference for smectite-rich Cenozoic mudstones commonly show smectite-dominated clay fractions. An average smectite fraction of ~60% of the total clay-mineral fraction is a reasonable central value; I allow 40–80% as a plausible 90% interval to cover core-to-log interpretation uncertainty and natural variability.\n\nMain_uncertainty: heterogeneity of clay-mineral assemblages with depth and the difficulty of precisely quantifying mixed-layer proportions from available reference data."
+        },
+        {
+          "item_id": "TQ1",
+          "q05": 35.0,
+          "q50": 70.0,
+          "q95": 92.0,
+          "rationale": "Multiple independent indicators in the provided annular-content panel support a clay-rich interval at 2226–2334 m: high gamma-ray/lithology classification (shown as Form 7A/Clay/Green Clay), consistent acoustic-impedance response across the interval, and annular-content interpretation that flags clay. These lines of evidence make a clay lithology likely. Main sources of doubt are log resolution and vertical correlation (thin interbeds or silt/sand lenses could be masked), possible logging depth-shifts or borehole washouts, and uncertainty about smectite content and ductility from logs alone. I assume the displayed depth scale is correctly aligned and the lithology column is based on reliable well correlation/cores or cuttings data where available; without core-mineralogy numbers the probability is reduced from near-certainty to the values above.\n\nMost important evidence: lithology column (Form 7A/Green Clay), high GR and supporting impedance/annular-content signatures. Most important uncertainty: absence of direct mineralogy or core/cuttings quantification and possible thin sandy interbeds not visible on the provided summary image. Assumption: log depth alignment and interpretation are correct."
+        },
+        {
+          "item_id": "TQ2",
+          "q05": 8.0,
+          "q50": 40.0,
+          "q95": 75.0,
+          "rationale": "Even if the interval is ductile clay, converting ductility into a verified, continuous, durable hydraulic annular seal requires (a) sufficient mobile/creeping clay fraction (smectite or otherwise), (b) small annular gap or capacity for closure, (c) absence of preferential flow paths/laminae, and (d) demonstrable continuity and verifiability. The provided CBL/VDL and annular-content panels show indications compatible with clay in the annulus and some formation arrivals that could indicate contact or very low annular volume, which raises the plausibility of natural sealing. However, the data are indirect: CBL/VDL interpretation can be ambiguous (bond vs thin cement vs tight gap), azimuthal coverage and continuity are not quantified, and there is no pressure-test or long-term verification shown. Regulatory/engineering acceptance typically requires stronger, verifiable evidence. Therefore I assess a moderate median probability but a wide credible range.\n\nMost important supporting evidence: annular-content interpretation and CBL/VDL patterns consistent with limited annular volume and clay presence. Most important uncertainty: unknown annular geometry/gap, clay mineralogy and mobility, potential thin permeable streaks, and lack of independent hydraulic verification (pressure test, tracer or repeat logs). Assumption: the question conditions (\"given the interval is ductile clay\") hold and no additional remedial operations are carried out."
+        }
+      ]
+    }
+  ]
+}

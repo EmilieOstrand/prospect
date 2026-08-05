@@ -1,0 +1,87 @@
+{
+  "study_id": "oseberg_panda_natural_shale_sej",
+  "title": "Oseberg P&A Natural Shale Barrier - 11 Seed + 2 Target",
+  "version": "1.2",
+  "seed_questions": [
+    {
+      "item_id": "SQ1",
+      "kind": "seed",
+      "unit": "%",
+      "question": "A North Sea field-shale sample has the following measured properties: bulk density 2.14 g/cm3, P-wave velocity 2081 m/s, S-wave velocity 611 m/s, and total clay content 61.5%. What is the porosity of the sample? Provide your P05, P50 and P95 in percent."
+    },
+    {
+      "item_id": "SQ2",
+      "kind": "seed",
+      "unit": "%",
+      "question": "A North Sea field-shale sample has the following measured properties: bulk density 2.02 g/cm3, porosity 39.7%, P-wave velocity 2010 m/s, and unconfined compressive strength 6.5 MPa. What is the total clay content of the sample? Provide your P05, P50 and P95 in weight percent."
+    },
+    {
+      "item_id": "SQ3",
+      "kind": "seed",
+      "unit": "MPa",
+      "question": "A shale sample has the following measured properties: bulk density 2.39 g/cm3, porosity 20.8%, total clay content 45.6%, quartz content 27%, P-wave velocity 2848 m/s, S-wave velocity 709 m/s, and friction angle 30.1 deg. Hollow-cylinder strength is measured as 11.9 MPa. What is the unconfined compressive strength (UCS) of the sample? Provide your P05, P50 and P95 in MPa."
+    },
+    {
+      "item_id": "SQ4",
+      "kind": "seed",
+      "unit": "MPa",
+      "question": "A shale sample has the following measured properties: bulk density 2.30 g/cm3, porosity 21.3%, total clay content 62%, quartz content 23%, P-wave velocity 2587 m/s, S-wave velocity 829 m/s, unconfined compressive strength 11.5 MPa, and friction angle 15.2 deg. What is the hollow-cylinder strength (HCS) of the sample in the described hollow-cylinder test? Provide your P05, P50 and P95 in MPa."
+    },
+    {
+      "item_id": "SQ5",
+      "kind": "seed",
+      "unit": "MPa",
+      "question": "A shale sample has the following measured properties: bulk density 1.92 g/cm3, porosity 47.5%, total clay content 74.6%, quartz content 10%, P-wave velocity 1700 m/s, S-wave velocity 247 m/s, shear modulus 0.0022 GPa, and unconfined compressive strength 0.12 MPa. What is the hollow-cylinder strength (HCS) of the sample in the described hollow-cylinder test? Provide your P05, P50 and P95 in MPa."
+    },
+    {
+      "item_id": "SQ6",
+      "kind": "seed",
+      "unit": "MPa",
+      "question": "A shale sample has the following measured properties: bulk density 2.29 g/cm3, porosity 26.8%, total clay content 79%, quartz content 9%, P-wave velocity 2503 m/s, S-wave velocity 877 m/s, and hollow-cylinder strength 10.9 MPa. The first criterion-defined casing contact was recorded at an effective annular-closure resistance sigma_cc = 9.5 MPa. What is the effective shale-barrier resistance sigma_sb when the annular permeability reaches 1 mD? Provide your P05, P50 and P95 in MPa."
+    },
+    {
+      "item_id": "SQ7",
+      "kind": "seed",
+      "unit": "MPa",
+      "question": "A shale sample has the following measured properties: bulk density 1.89 g/cm3, porosity 31.9%, total clay content 86.5%, quartz content 6%, P-wave velocity 1930 m/s, estimated S-wave velocity 696 m/s, estimated unconfined compressive strength 6.42 MPa, and hollow-cylinder strength 8.7 MPa. The borehole axis is oriented 35 deg from the normal to bedding, and the effective annular-closure resistance sigma_cc is measured as 8.5 MPa. What is the effective shale-barrier resistance sigma_sb when the annular permeability reaches 1 mD? Provide your P05, P50 and P95 in MPa."
+    },
+    {
+      "item_id": "SQ8",
+      "kind": "seed",
+      "unit": "m^2/s",
+      "question": "The sample is Pierre II Shale with approximately 40% porosity. X-ray diffraction measurements show approximately 50% total clay content, 27% quartz, 15% feldspar, and 6.5% pyrite. More than half of the clay-mineral fraction consists of mixed-layer clay dominated by smectite. The test specimen is a hollow cylinder (approximate dimensions: 100 mm height and outer diameter, 10 mm central hole, 8 mm casing). The pore fluid is 3.4% NaCl brine, and the load was increased gradually over 22 days. What is the hydraulic diffusivity of the sample parallel to bedding? Provide your P05, P50 and P95 in m^2/s on a logarithmic scale."
+    },
+    {
+      "item_id": "SQ9",
+      "kind": "seed",
+      "unit": "km BSF",
+      "question": "For Cenozoic mudstones in the southern Viking Graben and adjacent areas of the northern North Sea, at approximately what burial depth below the seafloor does the transition from mechanical compaction to predominantly chemical compaction begin? Provide your P05, P50 and P95 in kilometres below the seafloor."
+    },
+    {
+      "item_id": "SQ10",
+      "kind": "seed",
+      "unit": "m",
+      "question": "The Norwegian Offshore Directorate uses an anonymised southern North Sea well as one of the representative reference sections for the Hordaland Group. What is the reported thickness of the Hordaland Group in this well? Provide your P05, P50 and P95 in metres."
+    },
+    {
+      "item_id": "SQ11",
+      "kind": "seed",
+      "unit": "%",
+      "question": "Lower Hordaland Group mudstones at approximately 2000-2300 m below the seafloor in an anonymised northern North Sea well have been used as a mineralogical reference for smectite-rich Cenozoic mudstones. What is the reported or graphically interpreted average smectite content, expressed as a percentage of the total clay-mineral fraction? Provide your P05, P50 and P95 in percent."
+    }
+  ],
+  "target_questions": [
+    {
+      "item_id": "TQ1",
+      "kind": "target",
+      "unit": "%",
+      "question": "What is the probability that the investigated interval (2226-2334 m MD) in Well C-5 T2 consists of ductile clay, given the available well logs? Provide your P05, P50 and P95 in percent."
+    },
+    {
+      "item_id": "TQ2",
+      "kind": "target",
+      "unit": "%",
+      "question": "Given that the interval is ductile clay, what is the probability that the layer can seal the annulus and function as a permanent hydraulic barrier? Provide your P05, P50 and P95 in percent."
+    }
+  ]
+}

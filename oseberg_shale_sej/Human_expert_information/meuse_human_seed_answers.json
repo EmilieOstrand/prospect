@@ -1,0 +1,446 @@
+{
+  "source": "Converted from SEJ_Expert_Response_Single_Form(1).xlsx",
+  "description": "Anonymized individual human expert assessments for the 11 seed questions in the Oseberg P&A natural shale barrier study.",
+  "quantiles": [
+    0.05,
+    0.5,
+    0.95
+  ],
+  "experts": [
+    "Exp1",
+    "Exp2",
+    "Exp3",
+    "Exp4",
+    "Exp5"
+  ],
+  "excluded_experts_due_to_missing_quantiles": [
+    "Exp5"
+  ],
+  "n_experts": 5,
+  "n_seed_items": 11,
+  "n_rows": 40,
+  "answers": [
+    {
+      "expert": "Exp1",
+      "item_id": "SQ1",
+      "question": "Petrophysics",
+      "q05": 15.0,
+      "q50": 30.0,
+      "q95": 40.0,
+      "realization": 39.5,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ2",
+      "question": "Mineralogy",
+      "q05": 40.0,
+      "q50": 60.0,
+      "q95": 90.0,
+      "realization": 83.3,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ3",
+      "question": "Rock mechanics",
+      "q05": 1.0,
+      "q50": 50.0,
+      "q95": 200.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ4",
+      "question": "Annular closure in a stiff shale",
+      "q05": 1.0,
+      "q50": 10.0,
+      "q95": 50.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ5",
+      "question": "Annular closure in a soft shale",
+      "q05": 0.01,
+      "q50": 0.1,
+      "q95": 5.0,
+      "realization": 0.6,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ6",
+      "question": "Hydraulic Barrier establishment",
+      "q05": 1.0,
+      "q50": 10.0,
+      "q95": 50.0,
+      "realization": 20.0,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ7",
+      "question": "Hydraulic Barrier resistance and anisotropy",
+      "q05": 1.0,
+      "q50": 10.0,
+      "q95": 50.0,
+      "realization": 12.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ8",
+      "question": "Long-term hydrogeomechanics",
+      "q05": 1e-12,
+      "q50": 1e-08,
+      "q95": 0.01,
+      "realization": 3.24e-07,
+      "unit": "m^2/s"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ9",
+      "question": "Transition to dominant chemical compaction",
+      "q05": 1000.0,
+      "q50": 2000.0,
+      "q95": 3000.0,
+      "realization": 2000.0,
+      "unit": "m BSF"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ10",
+      "question": "Hordaland Group thickness in a reference well",
+      "q05": 100.0,
+      "q50": 250.0,
+      "q95": 1000.0,
+      "realization": 1060.0,
+      "unit": "m"
+    },
+    {
+      "expert": "Exp1",
+      "item_id": "SQ11",
+      "question": "Smectite content at the base of the Hordaland Group",
+      "q05": 20.0,
+      "q50": 50.0,
+      "q95": 80.0,
+      "realization": 82.0,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ1",
+      "question": "Petrophysics",
+      "q05": 5.0,
+      "q50": 15.0,
+      "q95": 35.0,
+      "realization": 39.5,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ2",
+      "question": "Mineralogy",
+      "q05": 10.0,
+      "q50": 25.0,
+      "q95": 45.0,
+      "realization": 83.3,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ3",
+      "question": "Rock mechanics",
+      "q05": 5.0,
+      "q50": 15.0,
+      "q95": 40.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ4",
+      "question": "Annular closure in a stiff shale",
+      "q05": 1.0,
+      "q50": 8.0,
+      "q95": 35.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ5",
+      "question": "Annular closure in a soft shale",
+      "q05": 0.01,
+      "q50": 0.1,
+      "q95": 2.0,
+      "realization": 0.6,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ6",
+      "question": "Hydraulic Barrier establishment",
+      "q05": 5.0,
+      "q50": 9.0,
+      "q95": 20.0,
+      "realization": 20.0,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ7",
+      "question": "Hydraulic Barrier resistance and anisotropy",
+      "q05": 5.0,
+      "q50": 7.0,
+      "q95": 15.0,
+      "realization": 12.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ8",
+      "question": "Long-term hydrogeomechanics",
+      "q05": 0.1,
+      "q50": 5.0,
+      "q95": 100.0,
+      "realization": 3.24e-07,
+      "unit": "m^2/s"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ9",
+      "question": "Transition to dominant chemical compaction",
+      "q05": 1000.0,
+      "q50": 2000.0,
+      "q95": 4000.0,
+      "realization": 2000.0,
+      "unit": "m BSF"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ10",
+      "question": "Hordaland Group thickness in a reference well",
+      "q05": 500.0,
+      "q50": 1500.0,
+      "q95": 3000.0,
+      "realization": 1060.0,
+      "unit": "m"
+    },
+    {
+      "expert": "Exp2",
+      "item_id": "SQ11",
+      "question": "Smectite content at the base of the Hordaland Group",
+      "q05": 15.0,
+      "q50": 30.0,
+      "q95": 70.0,
+      "realization": 82.0,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ1",
+      "question": "Petrophysics",
+      "q05": 30.0,
+      "q50": 32.0,
+      "q95": 34.0,
+      "realization": 39.5,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ2",
+      "question": "Mineralogy",
+      "q05": 60.0,
+      "q50": 70.0,
+      "q95": 80.0,
+      "realization": 83.3,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ3",
+      "question": "Rock mechanics",
+      "q05": 10.0,
+      "q50": 15.0,
+      "q95": 20.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ4",
+      "question": "Annular closure in a stiff shale",
+      "q05": 5.0,
+      "q50": 10.0,
+      "q95": 15.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ5",
+      "question": "Annular closure in a soft shale",
+      "q05": 1.0,
+      "q50": 3.0,
+      "q95": 5.0,
+      "realization": 0.6,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ6",
+      "question": "Hydraulic Barrier establishment",
+      "q05": 2.0,
+      "q50": 10.0,
+      "q95": 18.0,
+      "realization": 20.0,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ7",
+      "question": "Hydraulic Barrier resistance and anisotropy",
+      "q05": 2.0,
+      "q50": 10.0,
+      "q95": 18.0,
+      "realization": 12.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ9",
+      "question": "Transition to dominant chemical compaction",
+      "q05": 1.8,
+      "q50": 2.0,
+      "q95": 2.2,
+      "realization": 2000.0,
+      "unit": "m BSF"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ10",
+      "question": "Hordaland Group thickness in a reference well",
+      "q05": 1300.0,
+      "q50": 1600.0,
+      "q95": 1900.0,
+      "realization": 1060.0,
+      "unit": "m"
+    },
+    {
+      "expert": "Exp3",
+      "item_id": "SQ11",
+      "question": "Smectite content at the base of the Hordaland Group",
+      "q05": 70.0,
+      "q50": 80.0,
+      "q95": 90.0,
+      "realization": 82.0,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ1",
+      "question": "Petrophysics",
+      "q05": 20.0,
+      "q50": 30.0,
+      "q95": 40.0,
+      "realization": 39.5,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ2",
+      "question": "Mineralogy",
+      "q05": 60.0,
+      "q50": 70.0,
+      "q95": 80.0,
+      "realization": 83.3,
+      "unit": "%"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ3",
+      "question": "Rock mechanics",
+      "q05": 10.0,
+      "q50": 20.0,
+      "q95": 30.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ4",
+      "question": "Annular closure in a stiff shale",
+      "q05": 6.0,
+      "q50": 10.0,
+      "q95": 12.0,
+      "realization": 9.7,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ5",
+      "question": "Annular closure in a soft shale",
+      "q05": 0.05,
+      "q50": 0.09,
+      "q95": 0.11,
+      "realization": 0.6,
+      "unit": "MPa"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ9",
+      "question": "Transition to dominant chemical compaction",
+      "q05": 1.5,
+      "q50": 2.0,
+      "q95": 3.0,
+      "realization": 2000.0,
+      "unit": "m BSF"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ10",
+      "question": "Hordaland Group thickness in a reference well",
+      "q05": 1000.0,
+      "q50": 1500.0,
+      "q95": 2000.0,
+      "realization": 1060.0,
+      "unit": "m"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ11",
+      "question": "Smectite content at the base of the Hordaland Group",
+      "q05": 50.0,
+      "q50": 70.0,
+      "q95": 90.0,
+      "realization": 82.0,
+      "unit": "%"
+    }
+  ],
+  "excluded_rows": [
+    {
+      "expert": "Exp3",
+      "item_id": "SQ8",
+      "reason": "missing_or_nonascending_quantiles"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ6",
+      "reason": "missing_or_nonascending_quantiles"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ7",
+      "reason": "missing_or_nonascending_quantiles"
+    },
+    {
+      "expert": "Exp4",
+      "item_id": "SQ8",
+      "reason": "missing_or_nonascending_quantiles"
+    }
+  ]
+}

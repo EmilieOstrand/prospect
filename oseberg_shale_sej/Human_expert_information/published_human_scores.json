@@ -1,0 +1,113 @@
+{
+  "source": {
+    "status": "Computed from cleaned human files using Cooke scoring. Experts with missing items are included, and their scores are computed on answered items only.",
+    "included_experts": [
+      "Exp1",
+      "Exp2",
+      "Exp3",
+      "Exp4"
+    ],
+    "seed_rows_excluded_count": 4,
+    "target_rows_excluded_count": 0,
+    "overshoot": 0.1,
+    "missing_answer_policy": "No penalty imputation. Missing seed items are excluded from the DM seed basis.",
+    "human_dm_seed_basis": [
+      "SQ1",
+      "SQ2",
+      "SQ3",
+      "SQ4",
+      "SQ5",
+      "SQ9",
+      "SQ10",
+      "SQ11"
+    ],
+    "dm_variants": [
+      "Human GL",
+      "Human EQ"
+    ]
+  },
+  "rows": [
+    {
+      "name": "Exp1",
+      "type": "human_expert",
+      "statistical_accuracy": 0.1770337107479233,
+      "information_all": 0.41509462276557063,
+      "information_seed": 0.45686802731198434,
+      "combined_score": 0.08088104219712415
+    },
+    {
+      "name": "Exp2",
+      "type": "human_expert",
+      "statistical_accuracy": 0.03441307051042353,
+      "information_all": 0.6482370423501654,
+      "information_seed": 0.6889888043433383,
+      "combined_score": 0.0237102203047597
+    },
+    {
+      "name": "Exp3",
+      "type": "human_expert",
+      "statistical_accuracy": 0.0002663195584968747,
+      "information_all": 2.3668095646016556,
+      "information_seed": 2.6532729359751768,
+      "combined_score": 0.0007066184768806156
+    },
+    {
+      "name": "Exp4",
+      "type": "human_expert",
+      "statistical_accuracy": 0.026507993531312724,
+      "information_all": 2.347026990268664,
+      "information_seed": 2.6385500565181292,
+      "combined_score": 0.06994266783022739
+    },
+    {
+      "name": "Human EQ",
+      "type": "human_dm",
+      "statistical_accuracy": 0.03441307051042353,
+      "information_all": 0.8569750944052762,
+      "information_seed": 0.8995616108706168,
+      "combined_score": 0.030956677143360707
+    },
+    {
+      "name": "Human GL",
+      "type": "human_dm",
+      "statistical_accuracy": 0.03441307051042353,
+      "information_all": 0.7268920713125546,
+      "information_seed": 0.7693682815975325,
+      "combined_score": 0.02647632492309927
+    }
+  ],
+  "target_dm_quantiles": [
+    {
+      "dm": "Human EQ",
+      "item_id": "TQ1",
+      "q05": 40.0,
+      "q50": 68.75,
+      "q95": 93.75,
+      "unit": "%"
+    },
+    {
+      "dm": "Human EQ",
+      "item_id": "TQ2",
+      "q05": 34.75,
+      "q50": 55.0,
+      "q95": 83.5,
+      "unit": "%"
+    },
+    {
+      "dm": "Human GL",
+      "item_id": "TQ1",
+      "q05": 33.21449633519587,
+      "q50": 64.1241962012027,
+      "q95": 94.32349503394322,
+      "unit": "%"
+    },
+    {
+      "dm": "Human GL",
+      "item_id": "TQ2",
+      "q05": 33.94126445978355,
+      "q50": 57.995328734269236,
+      "q95": 89.51292271317763,
+      "unit": "%"
+    }
+  ]
+}

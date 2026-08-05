@@ -1,0 +1,164 @@
+{
+  "scores": [
+    {
+      "expert": "LLM Expert 1 — Regional geologist",
+      "statistical_accuracy": 0.0008385018275804956,
+      "information_all": 1.7243038042899825,
+      "information_seed": 1.9996806839756613,
+      "combined_unthresholded": 0.0016767359080910075,
+      "combined_score": 0.0,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 2,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 5,
+      "weight": 0.2
+    },
+    {
+      "expert": "LLM Expert 2 — Clay mineralogy specialist",
+      "statistical_accuracy": 9.210851826813027e-07,
+      "information_all": 1.446776660839391,
+      "information_seed": 1.6639524409576616,
+      "combined_unthresholded": 1.5326419380524873e-06,
+      "combined_score": 0.0,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 0,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 6,
+      "weight": 0.2
+    },
+    {
+      "expert": "LLM Expert 3 — Rock-physics and geomechanics specialist",
+      "statistical_accuracy": 2.930966565717341e-05,
+      "information_all": 3.0127969204139187,
+      "information_seed": 3.485119802233501,
+      "combined_unthresholded": 0.00010214769617865824,
+      "combined_score": 0.0,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 1,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 6,
+      "weight": 0.2
+    },
+    {
+      "expert": "LLM Expert 4 — Cased-hole petrophysics and acoustic log specialist",
+      "statistical_accuracy": 9.210851826813027e-07,
+      "information_all": 1.9480580784933759,
+      "information_seed": 2.1862205251793667,
+      "combined_unthresholded": 2.0136953318164504e-06,
+      "combined_score": 0.0,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 0,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 6,
+      "weight": 0.2
+    },
+    {
+      "expert": "LLM Expert 5 — Plug and abandonment and well-integrity specialist",
+      "statistical_accuracy": 0.00010361505839684426,
+      "information_all": 2.3325310267614325,
+      "information_seed": 2.6958358926352655,
+      "combined_unthresholded": 0.0002793291934437118,
+      "combined_score": 0.0,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 1,
+      "bin_q50_q95": 3,
+      "bin_above_q95": 5,
+      "weight": 0.2
+    }
+  ],
+  "dm_scores": [
+    {
+      "name": "GL_all",
+      "statistical_accuracy": 4.8438391383021084e-05,
+      "information_all": 1.6783010062674633,
+      "information_seed": 1.9407520558676057,
+      "combined_score": 9.400690765951788e-05,
+      "bin_below_q05": 1,
+      "bin_q05_q50": 2,
+      "bin_q50_q95": 2,
+      "bin_above_q95": 6
+    },
+    {
+      "name": "EQ",
+      "statistical_accuracy": 5.843870943267326e-06,
+      "information_all": 1.446536500873181,
+      "information_seed": 1.645378944273762,
+      "combined_score": 9.615382203105308e-06,
+      "bin_below_q05": 2,
+      "bin_q05_q50": 1,
+      "bin_q50_q95": 2,
+      "bin_above_q95": 6
+    }
+  ],
+  "weights": {
+    "GL_all": {
+      "LLM Expert 1 — Regional geologist": 0.8132549916431593,
+      "LLM Expert 2 — Clay mineralogy specialist": 0.0007433661440112601,
+      "LLM Expert 3 — Rock-physics and geomechanics specialist": 0.04954395227136378,
+      "LLM Expert 4 — Cased-hole petrophysics and acoustic log specialist": 0.0009766879640054624,
+      "LLM Expert 5 — Plug and abandonment and well-integrity specialist": 0.13548100197746019
+    },
+    "EQ": {
+      "LLM Expert 1 — Regional geologist": 0.2,
+      "LLM Expert 2 — Clay mineralogy specialist": 0.2,
+      "LLM Expert 3 — Rock-physics and geomechanics specialist": 0.2,
+      "LLM Expert 4 — Cased-hole petrophysics and acoustic log specialist": 0.2,
+      "LLM Expert 5 — Plug and abandonment and well-integrity specialist": 0.2
+    }
+  },
+  "target_dm_quantiles": [
+    {
+      "dm": "LLM DM GL_all",
+      "item_id": "TQ1",
+      "q05": 23.32591528698641,
+      "q50": 62.133536995105366,
+      "q95": 90.52923541177984,
+      "unit": "%"
+    },
+    {
+      "dm": "LLM DM GL_all",
+      "item_id": "TQ2",
+      "q05": 9.486201674508287,
+      "q50": 39.50944391710639,
+      "q95": 78.83087229811912,
+      "unit": "%"
+    },
+    {
+      "dm": "LLM DM EQ",
+      "item_id": "TQ1",
+      "q05": 40.0,
+      "q50": 73.0,
+      "q95": 93.80000000000001,
+      "unit": "%"
+    },
+    {
+      "dm": "LLM DM EQ",
+      "item_id": "TQ2",
+      "q05": 9.6,
+      "q50": 39.0,
+      "q95": 78.0,
+      "unit": "%"
+    }
+  ],
+  "source": {
+    "missing_answer_policy": "No penalty imputation. Missing seed items are excluded from the LLM DM seed basis.",
+    "llm_dm_seed_basis": [
+      "SQ1",
+      "SQ2",
+      "SQ3",
+      "SQ4",
+      "SQ5",
+      "SQ6",
+      "SQ7",
+      "SQ8",
+      "SQ9",
+      "SQ10",
+      "SQ11"
+    ],
+    "llm_dropped_seed_items": [],
+    "dm_variants": [
+      "GL_all",
+      "EQ"
+    ]
+  }
+}

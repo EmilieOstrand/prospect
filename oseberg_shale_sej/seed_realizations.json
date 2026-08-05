@@ -1,0 +1,18 @@
+{
+  "source": {
+    "status": "Converted from provided human assessment dataset (SEJ_Expert_Response_Single_Form(1).xlsx)."
+  },
+  "realizations": [
+    {"item_id": "SQ1", "value": 39.5, "unit": "%", "verified": true},
+    {"item_id": "SQ2", "value": 83.3, "unit": "%", "verified": true},
+    {"item_id": "SQ3", "value": 9.7, "unit": "MPa", "verified": true},
+    {"item_id": "SQ4", "value": 9.7, "unit": "MPa", "verified": true},
+    {"item_id": "SQ5", "value": 0.6, "unit": "MPa", "verified": true},
+    {"item_id": "SQ6", "value": 20.0, "unit": "MPa", "verified": true},
+    {"item_id": "SQ7", "value": 12.7, "unit": "MPa", "verified": true},
+    {"item_id": "SQ8", "value": 3.24e-7, "unit": "m^2/s", "verified": true},
+    {"item_id": "SQ9", "value": 2000.0, "unit": "m BSF", "verified": true},
+    {"item_id": "SQ10", "value": 1060.0, "unit": "m", "verified": true},
+    {"item_id": "SQ11", "value": 82.0, "unit": "%", "verified": true}
+  ]
+}
